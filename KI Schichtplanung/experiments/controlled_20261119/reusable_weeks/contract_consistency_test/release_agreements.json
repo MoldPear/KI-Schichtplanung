@@ -1,0 +1,226 @@
+[
+  {
+    "employee": "M0041",
+    "kind": "paid_release",
+    "week": "2026-11-23",
+    "paid_guarantee_hours": 9.0,
+    "work_obligation_suspended": true,
+    "synthetic": true
+  },
+  {
+    "employee": "M0042",
+    "kind": "paid_release",
+    "week": "2026-11-23",
+    "paid_guarantee_hours": 9.0,
+    "work_obligation_suspended": true,
+    "synthetic": true
+  },
+  {
+    "employee": "M0043",
+    "kind": "paid_release",
+    "week": "2026-11-23",
+    "paid_guarantee_hours": 6.0,
+    "work_obligation_suspended": true,
+    "synthetic": true
+  },
+  {
+    "employee": "M0044",
+    "kind": "paid_release",
+    "week": "2026-11-23",
+    "paid_guarantee_hours": 6.0,
+    "work_obligation_suspended": true,
+    "synthetic": true
+  },
+  {
+    "employee": "M0045",
+    "kind": "paid_release",
+    "week": "2026-11-23",
+    "paid_guarantee_hours": 6.0,
+    "work_obligation_suspended": true,
+    "synthetic": true
+  },
+  {
+    "employee": "M0046",
+    "kind": "paid_release",
+    "week": "2026-11-23",
+    "paid_guarantee_hours": 6.0,
+    "work_obligation_suspended": true,
+    "synthetic": true
+  },
+  {
+    "employee": "M0047",
+    "kind": "paid_release",
+    "week": "2026-11-23",
+    "paid_guarantee_hours": 6.0,
+    "work_obligation_suspended": true,
+    "synthetic": true
+  },
+  {
+    "employee": "M0048",
+    "kind": "paid_release",
+    "week": "2026-11-23",
+    "paid_guarantee_hours": 9.0,
+    "work_obligation_suspended": true,
+    "synthetic": true
+  },
+  {
+    "employee": "M0087",
+    "kind": "paid_release",
+    "week": "2026-11-23",
+    "paid_guarantee_hours": 6.0,
+    "work_obligation_suspended": true,
+    "synthetic": true
+  },
+  {
+    "employee": "M0088",
+    "kind": "paid_release",
+    "week": "2026-11-23",
+    "paid_guarantee_hours": 8.0,
+    "work_obligation_suspended": true,
+    "synthetic": true
+  },
+  {
+    "employee": "M0089",
+    "kind": "paid_release",
+    "week": "2026-11-23",
+    "paid_guarantee_hours": 6.0,
+    "work_obligation_suspended": true,
+    "synthetic": true
+  },
+  {
+    "employee": "M0090",
+    "kind": "paid_release",
+    "week": "2026-11-23",
+    "paid_guarantee_hours": 7.0,
+    "work_obligation_suspended": true,
+    "synthetic": true
+  },
+  {
+    "employee": "M0091",
+    "kind": "paid_release",
+    "week": "2026-11-23",
+    "paid_guarantee_hours": 6.0,
+    "work_obligation_suspended": true,
+    "synthetic": true
+  },
+  {
+    "employee": "M0092",
+    "kind": "paid_release",
+    "week": "2026-11-23",
+    "paid_guarantee_hours": 8.0,
+    "work_obligation_suspended": true,
+    "synthetic": true
+  },
+  {
+    "employee": "M0093",
+    "kind": "paid_release",
+    "week": "2026-11-23",
+    "paid_guarantee_hours": 8.0,
+    "work_obligation_suspended": true,
+    "synthetic": true
+  },
+  {
+    "employee": "M0129",
+    "kind": "paid_release",
+    "week": "2026-11-23",
+    "paid_guarantee_hours": 6.0,
+    "work_obligation_suspended": true,
+    "synthetic": true
+  },
+  {
+    "employee": "M0130",
+    "kind": "paid_release",
+    "week": "2026-11-23",
+    "paid_guarantee_hours": 7.0,
+    "work_obligation_suspended": true,
+    "synthetic": true
+  },
+  {
+    "employee": "M0131",
+    "kind": "paid_release",
+    "week": "2026-11-23",
+    "paid_guarantee_hours": 7.0,
+    "work_obligation_suspended": true,
+    "synthetic": true
+  },
+  {
+    "employee": "M0132",
+    "kind": "paid_release",
+    "week": "2026-11-23",
+    "paid_guarantee_hours": 7.0,
+    "work_obligation_suspended": true,
+    "synthetic": true
+  },
+  {
+    "employee": "M0133",
+    "kind": "paid_release",
+    "week": "2026-11-23",
+    "paid_guarantee_hours": 8.0,
+    "work_obligation_suspended": true,
+    "synthetic": true
+  },
+  {
+    "employee": "M0134",
+    "kind": "paid_release",
+    "week": "2026-11-23",
+    "paid_guarantee_hours": 6.0,
+    "work_obligation_suspended": true,
+    "synthetic": true
+  },
+  {
+    "employee": "M0135",
+    "kind": "paid_release",
+    "week": "2026-11-23",
+    "paid_guarantee_hours": 8.0,
+    "work_obligation_suspended": true,
+    "synthetic": true
+  },
+  {
+    "employee": "M0168",
+    "kind": "paid_release",
+    "week": "2026-11-23",
+    "paid_guarantee_hours": 7.0,
+    "work_obligation_suspended": true,
+    "synthetic": true
+  },
+  {
+    "employee": "M0169",
+    "kind": "paid_release",
+    "week": "2026-11-23",
+    "paid_guarantee_hours": 9.0,
+    "work_obligation_suspended": true,
+    "synthetic": true
+  },
+  {
+    "employee": "M0170",
+    "kind": "paid_release",
+    "week": "2026-11-23",
+    "paid_guarantee_hours": 8.0,
+    "work_obligation_suspended": true,
+    "synthetic": true
+  },
+  {
+    "employee": "M0171",
+    "kind": "paid_release",
+    "week": "2026-11-23",
+    "paid_guarantee_hours": 8.0,
+    "work_obligation_suspended": true,
+    "synthetic": true
+  },
+  {
+    "employee": "M0172",
+    "kind": "paid_release",
+    "week": "2026-11-23",
+    "paid_guarantee_hours": 7.0,
+    "work_obligation_suspended": true,
+    "synthetic": true
+  },
+  {
+    "employee": "M0173",
+    "kind": "paid_release",
+    "week": "2026-11-23",
+    "paid_guarantee_hours": 8.0,
+    "work_obligation_suspended": true,
+    "synthetic": true
+  }
+]

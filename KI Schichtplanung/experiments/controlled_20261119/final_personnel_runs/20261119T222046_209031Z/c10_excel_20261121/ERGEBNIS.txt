@@ -1,0 +1,24 @@
+C10-PERSONALSTAMMDATEN: NEUE EXCEL UND NATIVER IMPORTTEST
+
+E:\NAK Sem 5 KI und Management\KI Schichtplanung\experiments\controlled_20261119\final_personnel_runs\20261119T222046_209031Z\c10_excel_20261121\Personalstammdaten_für_vier_Restaurants_C10_203_954.xlsx
+
+203 geprüfte Anpassungen mit exakt 954 veränderten Zellen umgesetzt.
+173 Mitarbeitende und alle IDs unverändert. Alle 13 Originalblätter, Spalten, 18 Formeln, Formatierungen, Filter, Fenster und Tabellen erhalten.
+Nur die bestehenden Qualifikations-/Verfügbarkeitstabellen wurden bis Zeile 929 erweitert. Keine neuen Protokollblätter oder Alt-/Neu-Spalten.
+Nativer Stammdatenimport der tatsächlichen XLSX mit bestehendem Importer.master und Original-Excel-Reader erfolgreich.
+Separate Testdatenbank: C10_native_import_test.sqlite. Keine Importfehler, keine Quarantäne, keine Fremdschlüsselverletzungen.
+Alle Mitarbeiterattribute, Detail- und Referenzzeilen exakt mit der Excel abgeglichen. Kein Importadapter verwendet.
+Die vorhandenen MASTER_SNAPSHOT-/SYNTHETIC_MASTER-Hinweise sind keine Importfehler.
+
+HINDERNISSE FÜR EINE SPÄTERE ÜBERNAHME
+Der aktuelle Stammdatenimport hat keine Semantik für die 57h gehaltene Reserve. Verfügbarkeit ist keine Reservebuchung.
+Für Qualifikationen und Verfügbarkeiten fehlen zeilenbezogene Gültigkeitsfelder und ihre Auswertung.
+Insbesondere Gültigkeit ab 16.11.2026 wird nicht automatisch übernommen; die bestehenden Abrufvertrags-Gültigkeiten lösen dieses Problem nicht.
+Generische JSON-Felder könnten Zusatzinformationen speichern, erzwingen aber weder Reservierung noch zeitliche Gültigkeit.
+C10_ERFORDERLICHE_METADATEN.json sichert die Szenariowerte, Reserve und Urlaubsgutschriften separat; der Import verarbeitet diese Datei derzeit nicht.
+Die Excel ist technisch vollständig importierbar. Der vollständige C10-Planungskontext ist durch den bestehenden Excel-Import allein nicht reproduzierbar.
+Vor Übernahme: Datenmodell/Import für Reserve und Gültigkeit ausdrücklich festlegen, Produktivprofil mit 1440-Minuten-Startabstand abgleichen, Nachbarwochen/Verträge/Zusagen/Qualifikationen prüfen.
+C10-Grundplan besitzt weiterhin Mengen-/Rollen-/Mindestlücken und weiche Vertragsunterdeckungen. Keine Produktivfreigabe und keine Garantie neuer Suchergebnisse.
+
+Originaldateien, Historie, Bestellungen, produktive Datenbank, Modelle, Solver, Streamlit und bestehende Experimentergebnisse unverändert.
+Keine neuen Schichtplanberechnungen, kein Commit und kein Push.

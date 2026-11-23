@@ -1,0 +1,37 @@
+{
+  "checked_at": "2026-11-21T13:16:46.766863+00:00",
+  "excel_sha256": "94dc020b9b7bc7721514baaa5bd9c23608edaa763c0cdc96f7c292c487623196",
+  "employees": 173,
+  "logical_changes": 203,
+  "cell_changes": 954,
+  "native_import_passed": true,
+  "quarantine_rows": 0,
+  "error_issues": 0,
+  "employee_detail_counts": {
+    "Abruf-Referenzfenster": 44,
+    "Abrufvereinbarungen": 12,
+    "Abwesenheiten": 184,
+    "Qualifikationen": 928,
+    "Schulungen": 346,
+    "Schulzeiten": 140,
+    "Standortwechsel": 692,
+    "Verfügbarkeit": 928
+  },
+  "visual_verification_passed": true,
+  "visual_ranges": [
+    "Mitarbeitende!L1:O12",
+    "Qualifikationen!A920:F929",
+    "Verfügbarkeit!A783:F798",
+    "Verfügbarkeit!A918:F929"
+  ],
+  "supersedes_pending_visual_status_in": "EXCEL_UND_IMPORT_PRUEFUNG.json",
+  "reserve_hours_secured_in_sidecar": 57,
+  "metadata_is_not_automatically_imported": true,
+  "integrity": {
+    "protected_file_count": 18209,
+    "protected_changed": [],
+    "preexisting_experiment_changed": [],
+    "git_changed": [],
+    "original_excel_unchanged": true
+  }
+}

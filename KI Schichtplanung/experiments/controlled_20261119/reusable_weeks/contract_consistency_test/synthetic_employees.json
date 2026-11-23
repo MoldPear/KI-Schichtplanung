@@ -1,0 +1,4452 @@
+{
+  "SYN_F01_01": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F01_01",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F01_01",
+      "stammfiliale_id": "F01",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 30.0,
+      "flex_untergrenze_stunden": 30.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F01_02": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F01_02",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F01_02",
+      "stammfiliale_id": "F01",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 26.0,
+      "flex_untergrenze_stunden": 26.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F01_03": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F01_03",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F01_03",
+      "stammfiliale_id": "F01",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 31.0,
+      "flex_untergrenze_stunden": 31.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F01_04": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F01_04",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F01_04",
+      "stammfiliale_id": "F01",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 21.0,
+      "flex_untergrenze_stunden": 21.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F01_05": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F01_05",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F01_05",
+      "stammfiliale_id": "F01",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 22.0,
+      "flex_untergrenze_stunden": 22.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F01_06": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F01_06",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F01_06",
+      "stammfiliale_id": "F01",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 27.0,
+      "flex_untergrenze_stunden": 27.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F01_07": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F01_07",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F01_07",
+      "stammfiliale_id": "F01",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 24.0,
+      "flex_untergrenze_stunden": 24.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F01_08": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F01_08",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F01_08",
+      "stammfiliale_id": "F01",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 14.0,
+      "flex_untergrenze_stunden": 14.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F01_09": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F01_09",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F01_09",
+      "stammfiliale_id": "F01",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 15.0,
+      "flex_untergrenze_stunden": 15.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F01_10": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F01_10",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F01_10",
+      "stammfiliale_id": "F01",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 12.0,
+      "flex_untergrenze_stunden": 12.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F01_11": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F01_11",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F01_11",
+      "stammfiliale_id": "F01",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 18.0,
+      "flex_untergrenze_stunden": 18.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F01_12": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F01_12",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F01_12",
+      "stammfiliale_id": "F01",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 18.0,
+      "flex_untergrenze_stunden": 18.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F02_01": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F02_01",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F02_01",
+      "stammfiliale_id": "F02",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 25.0,
+      "flex_untergrenze_stunden": 25.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F02_02": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F02_02",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F02_02",
+      "stammfiliale_id": "F02",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 27.0,
+      "flex_untergrenze_stunden": 27.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F02_03": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F02_03",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F02_03",
+      "stammfiliale_id": "F02",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 21.0,
+      "flex_untergrenze_stunden": 21.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F02_04": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F02_04",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F02_04",
+      "stammfiliale_id": "F02",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 19.0,
+      "flex_untergrenze_stunden": 19.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F02_05": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F02_05",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F02_05",
+      "stammfiliale_id": "F02",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 15.0,
+      "flex_untergrenze_stunden": 15.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F02_06": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F02_06",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F02_06",
+      "stammfiliale_id": "F02",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 18.0,
+      "flex_untergrenze_stunden": 18.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F02_07": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F02_07",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F02_07",
+      "stammfiliale_id": "F02",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 18.0,
+      "flex_untergrenze_stunden": 18.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F02_08": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F02_08",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F02_08",
+      "stammfiliale_id": "F02",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 18.0,
+      "flex_untergrenze_stunden": 18.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F02_09": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F02_09",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F02_09",
+      "stammfiliale_id": "F02",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 18.0,
+      "flex_untergrenze_stunden": 18.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F02_10": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F02_10",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F02_10",
+      "stammfiliale_id": "F02",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 17.0,
+      "flex_untergrenze_stunden": 17.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F02_11": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F02_11",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F02_11",
+      "stammfiliale_id": "F02",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 20.0,
+      "flex_untergrenze_stunden": 20.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F02_12": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F02_12",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F02_12",
+      "stammfiliale_id": "F02",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 17.0,
+      "flex_untergrenze_stunden": 17.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F02_13": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F02_13",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F02_13",
+      "stammfiliale_id": "F02",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 20.0,
+      "flex_untergrenze_stunden": 20.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F03_01": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F03_01",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F03_01",
+      "stammfiliale_id": "F03",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 13.0,
+      "flex_untergrenze_stunden": 13.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F03_02": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F03_02",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F03_02",
+      "stammfiliale_id": "F03",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 21.0,
+      "flex_untergrenze_stunden": 21.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F03_03": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F03_03",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F03_03",
+      "stammfiliale_id": "F03",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 23.0,
+      "flex_untergrenze_stunden": 23.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F03_04": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F03_04",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F03_04",
+      "stammfiliale_id": "F03",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 3.0,
+      "flex_untergrenze_stunden": 3.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F03_05": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F03_05",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F03_05",
+      "stammfiliale_id": "F03",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 6.0,
+      "flex_untergrenze_stunden": 6.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F03_06": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F03_06",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F03_06",
+      "stammfiliale_id": "F03",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 6.0,
+      "flex_untergrenze_stunden": 6.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F03_07": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F03_07",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F03_07",
+      "stammfiliale_id": "F03",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 4.0,
+      "flex_untergrenze_stunden": 4.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F03_08": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F03_08",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F03_08",
+      "stammfiliale_id": "F03",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 6.0,
+      "flex_untergrenze_stunden": 6.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F03_09": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F03_09",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F03_09",
+      "stammfiliale_id": "F03",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 7.0,
+      "flex_untergrenze_stunden": 7.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F03_10": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F03_10",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F03_10",
+      "stammfiliale_id": "F03",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 6.0,
+      "flex_untergrenze_stunden": 6.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F03_11": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F03_11",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F03_11",
+      "stammfiliale_id": "F03",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 10.0,
+      "flex_untergrenze_stunden": 10.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F04_01": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F04_01",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F04_01",
+      "stammfiliale_id": "F04",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 22.0,
+      "flex_untergrenze_stunden": 22.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F04_02": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F04_02",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F04_02",
+      "stammfiliale_id": "F04",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 22.0,
+      "flex_untergrenze_stunden": 22.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F04_03": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F04_03",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F04_03",
+      "stammfiliale_id": "F04",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 22.0,
+      "flex_untergrenze_stunden": 22.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F04_04": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F04_04",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F04_04",
+      "stammfiliale_id": "F04",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 18.0,
+      "flex_untergrenze_stunden": 18.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F04_05": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F04_05",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F04_05",
+      "stammfiliale_id": "F04",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 16.0,
+      "flex_untergrenze_stunden": 16.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F04_06": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F04_06",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F04_06",
+      "stammfiliale_id": "F04",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 9.0,
+      "flex_untergrenze_stunden": 9.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F04_07": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F04_07",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F04_07",
+      "stammfiliale_id": "F04",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 9.0,
+      "flex_untergrenze_stunden": 9.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F04_08": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F04_08",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F04_08",
+      "stammfiliale_id": "F04",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 9.0,
+      "flex_untergrenze_stunden": 9.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F04_09": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F04_09",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F04_09",
+      "stammfiliale_id": "F04",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 8.0,
+      "flex_untergrenze_stunden": 8.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F04_10": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F04_10",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F04_10",
+      "stammfiliale_id": "F04",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 6.0,
+      "flex_untergrenze_stunden": 6.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F04_11": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F04_11",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F04_11",
+      "stammfiliale_id": "F04",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 3.0,
+      "flex_untergrenze_stunden": 3.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F04_12": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F04_12",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F04_12",
+      "stammfiliale_id": "F04",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 3.0,
+      "flex_untergrenze_stunden": 3.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F04_13": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F04_13",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F04_13",
+      "stammfiliale_id": "F04",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 3.0,
+      "flex_untergrenze_stunden": 3.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  },
+  "SYN_F04_14": {
+    "attributes": {
+      "mitarbeiter_id": "SYN_F04_14",
+      "vorname": "SYNTHETISCH",
+      "nachname": "SYN_F04_14",
+      "stammfiliale_id": "F04",
+      "bruttostundenlohn_eur": 17.0,
+      "vertragsstunden_woche": 15.0,
+      "flex_untergrenze_stunden": 15.0,
+      "flex_obergrenze_stunden": 48,
+      "geburtsdatum": "1990-01-01",
+      "status": "Aktiv",
+      "vertrag_seit": "2026-11-22",
+      "vertrag_befristet_bis": "2026-11-29",
+      "arbeit_auf_abruf": "Nein",
+      "filialwechsel_grundsaetzlich": "Nein",
+      "wochenendverfuegbar_grundsaetzlich": "Ja",
+      "bereitschaft_nachtschicht": "Ja",
+      "scenario_only": true,
+      "contract_note": "Synthetic voluntary fixed part-time week: guaranteed hours equal exported planned hours; no on-call contract; 48h hard upper cap"
+    },
+    "details": {
+      "Qualifikationen": [
+        {
+          "qualifikation_code": "KASSE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        },
+        {
+          "qualifikation_code": "KUECHE",
+          "status": "Aktiv",
+          "niveau": 3,
+          "experiment_valid_from": "2026-11-22"
+        }
+      ],
+      "Verfügbarkeit": [
+        {
+          "wochentag": "Mo",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Di",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Mi",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Do",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Fr",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "Sa",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        },
+        {
+          "wochentag": "So",
+          "verfuegbar_ab": "00:00",
+          "verfuegbar_bis": "00:00",
+          "bis_folgetag": "Ja"
+        }
+      ]
+    },
+    "synthetic": true,
+    "assumptions": [
+      "voluntary night and weekend availability",
+      "no adjacent-week duties or external employment",
+      "qualification level 3 assumed for test",
+      "17 EUR/h assumed, excludes employer costs and premiums"
+    ]
+  }
+}

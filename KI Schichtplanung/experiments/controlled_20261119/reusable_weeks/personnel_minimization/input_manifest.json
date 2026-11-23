@@ -1,0 +1,13 @@
+{
+  "input_sha256": "40d79fd2cad5ed5410207109d4927a319a2d8118e7186475024186775dde1708",
+  "people": 223,
+  "original": 173,
+  "optional": 50,
+  "mandatory_extra": [
+    "SYN_F02_02",
+    "SYN_F02_03",
+    "SYN_F04_02",
+    "SYN_F04_05"
+  ],
+  "semantics": "Optional employment: full unchanged contract applies to each active extra; originals always retained. Locked duties force activation. If all 50 contracts are already binding, no deactivation is authorized."
+}

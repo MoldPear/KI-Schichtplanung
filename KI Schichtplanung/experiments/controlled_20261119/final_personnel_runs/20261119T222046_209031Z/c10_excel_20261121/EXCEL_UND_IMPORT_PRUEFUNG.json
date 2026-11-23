@@ -1,0 +1,82 @@
+{
+  "created_at": "2026-11-21T13:15:13.948647+00:00",
+  "source": "E:\\NAK Sem 5 KI und Management\\KI Schichtplanung\\data\\raw\\Personaldaten\\Personalstammdaten_für_vier_Restaurants.xlsx",
+  "requested_source_path_absent": "E:\\NAK Sem 5 KI und Management\\KI Schichtplanung\\data\\raw\\Personalstammdaten_für_vier_Restaurants.xlsx",
+  "source_sha256": "05fd0e215edb003e0b8d2d6d70871fdd316818936e4e2de7fe3ff90f9d6348d3",
+  "proposal_sha256": "b9d12046e1380dc9dbfe792540ef05973e0bd9a98556dbdc0ccc048c68c74e9e",
+  "excel": "E:\\NAK Sem 5 KI und Management\\KI Schichtplanung\\experiments\\controlled_20261119\\final_personnel_runs\\20261119T222046_209031Z\\c10_excel_20261121\\Personalstammdaten_für_vier_Restaurants_C10_203_954.xlsx",
+  "excel_sha256": "94dc020b9b7bc7721514baaa5bd9c23608edaa763c0cdc96f7c292c487623196",
+  "logical_changes": 203,
+  "workbook_checks": {
+    "employees": 173,
+    "employee_ids_preserved": true,
+    "sheets_preserved": 13,
+    "exactly_changed_cells": 954,
+    "formulas_preserved": 18,
+    "original_styles_filters_views_and_package_parts_preserved": true,
+    "appended_qualifications": 6,
+    "appended_availability": 142,
+    "expanded_existing_tables": [
+      "T_Qualifikationen",
+      "T_Verfuegbarkeit"
+    ]
+  },
+  "modified_OOXML_parts": [
+    "xl/worksheets/sheet2.xml",
+    "xl/worksheets/sheet3.xml",
+    "xl/worksheets/sheet4.xml",
+    "xl/tables/table3.xml",
+    "xl/tables/table2.xml"
+  ],
+  "native_import": {
+    "test_database": "E:\\NAK Sem 5 KI und Management\\KI Schichtplanung\\experiments\\controlled_20261119\\final_personnel_runs\\20261119T222046_209031Z\\c10_excel_20261121\\C10_native_import_test.sqlite",
+    "native_importer": "Importer.master",
+    "adapter_used": false,
+    "native_workbook_reader_used": true,
+    "all_personnel_attributes_and_detail_rows_exact": true,
+    "all_reference_rows_exact": true,
+    "counts": {
+      "employees": 173,
+      "branches": 4,
+      "employee_details": 3274,
+      "reference_data": 143,
+      "raw_rows": 3607,
+      "quarantine": 0
+    },
+    "error_count": 0,
+    "quarantine": [],
+    "issues": [
+      {
+        "severity": "warning",
+        "code": "MASTER_SNAPSHOT",
+        "message": "Stammdaten-Stichtag 01.11.2026: keine rückwirkende Gültigkeit von Verträgen, Qualifikationen oder Wochenmustern belegt."
+      },
+      {
+        "severity": "info",
+        "code": "SYNTHETIC_MASTER",
+        "message": "Stammdaten sind laut START-Blatt zu 100 % synthetisch."
+      }
+    ],
+    "database_integrity": "ok",
+    "foreign_key_violations": 0,
+    "scope": "Vollständiger nativer Stammdatenimport der neuen Excel. Keine Neuimporte von Historie/Bestellungen und keine Gesamtpipeline mit Modell-/Planungsschritten."
+  },
+  "metadata_support": {
+    "excel_headers_preserved": true,
+    "reserve_auto_import": false,
+    "per_row_qualification_availability_effective_from": false,
+    "call_contract_existing_gueltig_ab_unchanged": true,
+    "generic_json_storage_is_not_semantic_enforcement": true,
+    "sidecar": "C10_ERFORDERLICHE_METADATEN.json"
+  },
+  "integrity": {
+    "protected_file_count": 18209,
+    "protected_changed": [],
+    "preexisting_experiment_changed": [],
+    "git_changed": [],
+    "original_excel_unchanged": true
+  },
+  "no_planning_runs": true,
+  "no_production_write": true,
+  "visual_verification": "Pending final Artifact Tool render of affected ranges"
+}

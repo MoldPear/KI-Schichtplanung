@@ -1,0 +1,15 @@
+{
+  "original_semantics": "Not established: flex lower/contract target do not specify payable guarantee versus actual work obligation or averaging period. No contracts or per-credit justification supplied.",
+  "original_model": "When enabled: selected current-week work + held reserve + dated leave credits >= flex lower; same accounted minutes consume weekly cap. Payroll is not modeled. Disabled by default.",
+  "strict_unchanged": "Infeasible with positive individual minima and excluded minors; payroll cannot cure an unchanged actual-work obligation.",
+  "synthetic_agreement": "Explicit one-week paid release for excluded minors, suspending work obligation while preserving full original target-hour pay guarantee. Adults retain original lower bounds as hard accounted-work conditions; original credits/reserves retained, no invented time credits. Only voluntary availability is extended where needed.",
+  "payroll": "Pay-only topups are separate money obligations. They never count toward work minima, weekly resource consumption, or coverage.",
+  "reserve_agreement": "Synthetic scenario treats held reserve as binding, paid and resource-booked reserve duty credited to the agreed work account, without operational base coverage. A mere optional availability promise must not automatically be credited this way.",
+  "youth_exclusion": "Conservative C10 include_minors=false and missing confirmed youth eligibility, not a blanket statutory employment ban. School status, occupational restrictions and required evidence are not supplied; no exception assumed.",
+  "credit_basis": "Existing dated credits are scenario inputs, not independently proven legal entitlements; no general-school hours or arbitrary shortfalls converted into time credits.",
+  "sources": [
+    "https://www.gesetze-im-internet.de/bgb/__615.html",
+    "https://www.gesetze-im-internet.de/tzbfg/__12.html",
+    "https://www.gesetze-im-internet.de/jarbschg/__9.html"
+  ]
+}

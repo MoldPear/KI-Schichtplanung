@@ -1,0 +1,2731 @@
+{
+  "scenario": "C10",
+  "excel_file": "Personalstammdaten_für_vier_Restaurants_C10_203_954.xlsx",
+  "excel_sha256": "94dc020b9b7bc7721514baaa5bd9c23608edaa763c0cdc96f7c292c487623196",
+  "applicability": "Synthetic scenario for week 2026-11-16 through 2026-11-22. Not retroactive.",
+  "effective_from": "2026-11-16",
+  "effective_from_supported_by_current_import": false,
+  "qualifications_and_availability_metadata": [
+    {
+      "employee_id": "M0001",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0001",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "07:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0003",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Mo",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0003",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0003",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Mi",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0003",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0003",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Do",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0003",
+        "wochentag": "Do",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0003",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Di",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0003",
+        "wochentag": "Di",
+        "verfuegbar_ab": "21:30",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0003",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Mo",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0003",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "08:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0004",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "So",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0004",
+        "wochentag": "So",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0004",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Do",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0004",
+        "wochentag": "Do",
+        "verfuegbar_ab": "21:30",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0005",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Di",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0005",
+        "wochentag": "Di",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0005",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Fr",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0005",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "21:30",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0006",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0006",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0006",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Fr",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0006",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "21:30",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0006",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Do",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0006",
+        "wochentag": "Do",
+        "verfuegbar_ab": "21:30",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0009",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Mo",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0009",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0009",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Mi",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0009",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0009",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Di",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0009",
+        "wochentag": "Di",
+        "verfuegbar_ab": "21:30",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0010",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "So",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0010",
+        "wochentag": "So",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0012",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Do",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0012",
+        "wochentag": "Do",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "12:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0013",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Do",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0013",
+        "wochentag": "Do",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0013",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "So",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0013",
+        "wochentag": "So",
+        "verfuegbar_ab": "18:00",
+        "verfuegbar_bis": "22:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0013",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Fr",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0013",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "21:30",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0013",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Mo",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0013",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "21:30",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0014",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0014",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "14:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0015",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0015",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "07:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0016",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "So",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0016",
+        "wochentag": "So",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0017",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Di",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0017",
+        "wochentag": "Di",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0019",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0019",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0019",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Mi",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0019",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "21:30",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0024",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Di",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0024",
+        "wochentag": "Di",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0025",
+      "sheet": "Qualifikationen",
+      "action": "update",
+      "key": "KUECHE",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0025",
+        "qualifikation_code": "KUECHE",
+        "qualifikation": "Küche / Zubereitung",
+        "niveau": 2,
+        "niveau_beschreibung": "Eigenständig",
+        "status": "Aktiv",
+        "experiment_hypothetical_training": true,
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0025",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0025",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "19:30",
+        "verfuegbar_bis": "04:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0025",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Fr",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0025",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "21:30",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0025",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0025",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "21:30",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0026",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "So",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0026",
+        "wochentag": "So",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0026",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Di",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0026",
+        "wochentag": "Di",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0027",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Mi",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0027",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0027",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Do",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0027",
+        "wochentag": "Do",
+        "verfuegbar_ab": "21:30",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0027",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Mo",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0027",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "21:30",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0030",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0030",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0031",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0031",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "14:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0031",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0031",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0032",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "So",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0032",
+        "wochentag": "So",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0032",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Di",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0032",
+        "wochentag": "Di",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0033",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Fr",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0033",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "08:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0033",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Mi",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0033",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "12:00",
+        "verfuegbar_bis": "15:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0034",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0034",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0034",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "So",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0034",
+        "wochentag": "So",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "14:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0035",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Fr",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0035",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0035",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0035",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "21:30",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0035",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Mi",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0035",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "21:30",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0036",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Do",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0036",
+        "wochentag": "Do",
+        "verfuegbar_ab": "21:30",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0036",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0036",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "21:30",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0037",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "So",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0037",
+        "wochentag": "So",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0040",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Mi",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0040",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0049",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Fr",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0049",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0049",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0049",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "14:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0050",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Do",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0050",
+        "wochentag": "Do",
+        "verfuegbar_ab": "17:30",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0050",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0050",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "17:30",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0051",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Do",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0051",
+        "wochentag": "Do",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "14:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0054",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Fr",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0054",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "17:30",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0054",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Do",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0054",
+        "wochentag": "Do",
+        "verfuegbar_ab": "17:30",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0054",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Mo",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0054",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "17:30",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0055",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0055",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "17:30",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0055",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Fr",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0055",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0058",
+      "sheet": "Qualifikationen",
+      "action": "update",
+      "key": "KASSE",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0058",
+        "qualifikation_code": "KASSE",
+        "qualifikation": "Kasse & Bezahlen",
+        "niveau": 2,
+        "niveau_beschreibung": "Eigenständig",
+        "status": "Aktiv",
+        "experiment_hypothetical_training": true,
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0058",
+      "sheet": "Qualifikationen",
+      "action": "append",
+      "key": "KUECHE",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0058",
+        "qualifikation_code": "KUECHE",
+        "qualifikation": "Küche / Zubereitung",
+        "niveau": 2,
+        "niveau_beschreibung": "Eigenständig",
+        "status": "Aktiv",
+        "experiment_hypothetical_training": true,
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0058",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Do",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0058",
+        "wochentag": "Do",
+        "verfuegbar_ab": "20:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0058",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Mo",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0058",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "17:30",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0059",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "So",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0059",
+        "wochentag": "So",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0059",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Do",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0059",
+        "wochentag": "Do",
+        "verfuegbar_ab": "17:30",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0060",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Fr",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0060",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "17:30",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0060",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0060",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "17:30",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0061",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Do",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0061",
+        "wochentag": "Do",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0061",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0061",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "14:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0061",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "So",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0061",
+        "wochentag": "So",
+        "verfuegbar_ab": "17:30",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0063",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0063",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0064",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Do",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0064",
+        "wochentag": "Do",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "14:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0064",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Fr",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0064",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0065",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Do",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0065",
+        "wochentag": "Do",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0065",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0065",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "14:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0066",
+      "sheet": "Verfügbarkeit",
+      "action": "update",
+      "key": "So",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0066",
+        "wochentag": "So",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Bevorzugt",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0066",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Do",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0066",
+        "wochentag": "Do",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0066",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Fr",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0066",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "17:30",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0066",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Mi",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0066",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "17:30",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0068",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0068",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0068",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Mi",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0068",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "17:30",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0070",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Fr",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0070",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0071",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "So",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0071",
+        "wochentag": "So",
+        "verfuegbar_ab": "07:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0075",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Fr",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0075",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0075",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0075",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0078",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "So",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0078",
+        "wochentag": "So",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0078",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0078",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "17:30",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0080",
+      "sheet": "Qualifikationen",
+      "action": "update",
+      "key": "KASSE",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0080",
+        "qualifikation_code": "KASSE",
+        "qualifikation": "Kasse & Bezahlen",
+        "niveau": 2,
+        "niveau_beschreibung": "Eigenständig",
+        "status": "Aktiv",
+        "experiment_hypothetical_training": true,
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0080",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Do",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0080",
+        "wochentag": "Do",
+        "verfuegbar_ab": "17:30",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0081",
+      "sheet": "Qualifikationen",
+      "action": "append",
+      "key": "KUECHE",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0081",
+        "qualifikation_code": "KUECHE",
+        "qualifikation": "Küche / Zubereitung",
+        "niveau": 2,
+        "niveau_beschreibung": "Eigenständig",
+        "status": "Aktiv",
+        "experiment_hypothetical_training": true,
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0081",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0081",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0081",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Fr",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0081",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "17:30",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0081",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Mi",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0081",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "17:30",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0082",
+      "sheet": "Qualifikationen",
+      "action": "update",
+      "key": "KUECHE",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0082",
+        "qualifikation_code": "KUECHE",
+        "qualifikation": "Küche / Zubereitung",
+        "niveau": 2,
+        "niveau_beschreibung": "Eigenständig",
+        "status": "Aktiv",
+        "experiment_hypothetical_training": true,
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0082",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "So",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0082",
+        "wochentag": "So",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "12:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0096",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Mi",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0096",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "18:00",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0096",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0096",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0097",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "So",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0097",
+        "wochentag": "So",
+        "verfuegbar_ab": "07:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0098",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Mi",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0098",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0098",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Di",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0098",
+        "wochentag": "Di",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0099",
+      "sheet": "Verfügbarkeit",
+      "action": "update",
+      "key": "So",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0099",
+        "wochentag": "So",
+        "verfuegbar_ab": "07:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0099",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Mi",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0099",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0101",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Di",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0101",
+        "wochentag": "Di",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0101",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Di",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0101",
+        "wochentag": "Di",
+        "verfuegbar_ab": "07:00",
+        "verfuegbar_bis": "14:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0104",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Di",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0104",
+        "wochentag": "Di",
+        "verfuegbar_ab": "08:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0104",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "So",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0104",
+        "wochentag": "So",
+        "verfuegbar_ab": "07:00",
+        "verfuegbar_bis": "14:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0105",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0105",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "07:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0106",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "So",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0106",
+        "wochentag": "So",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "18:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0106",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Do",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0106",
+        "wochentag": "Do",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0108",
+      "sheet": "Qualifikationen",
+      "action": "update",
+      "key": "KASSE",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0108",
+        "qualifikation_code": "KASSE",
+        "qualifikation": "Kasse & Bezahlen",
+        "niveau": 2,
+        "niveau_beschreibung": "Eigenständig",
+        "status": "Aktiv",
+        "experiment_hypothetical_training": true,
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0108",
+      "sheet": "Qualifikationen",
+      "action": "update",
+      "key": "KUECHE",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0108",
+        "qualifikation_code": "KUECHE",
+        "qualifikation": "Küche / Zubereitung",
+        "niveau": 2,
+        "niveau_beschreibung": "Eigenständig",
+        "status": "Aktiv",
+        "experiment_hypothetical_training": true,
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0108",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Mi",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0108",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "18:00",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0115",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "So",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0115",
+        "wochentag": "So",
+        "verfuegbar_ab": "07:00",
+        "verfuegbar_bis": "14:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0117",
+      "sheet": "Qualifikationen",
+      "action": "append",
+      "key": "KASSE",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0117",
+        "qualifikation_code": "KASSE",
+        "qualifikation": "Kasse & Bezahlen",
+        "niveau": 2,
+        "niveau_beschreibung": "Eigenständig",
+        "status": "Aktiv",
+        "experiment_hypothetical_training": true,
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0117",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Di",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0117",
+        "wochentag": "Di",
+        "verfuegbar_ab": "07:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0117",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Do",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0117",
+        "wochentag": "Do",
+        "verfuegbar_ab": "07:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0123",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Mo",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0123",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "14:00",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0125",
+      "sheet": "Qualifikationen",
+      "action": "append",
+      "key": "KUECHE",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0125",
+        "qualifikation_code": "KUECHE",
+        "qualifikation": "Küche / Zubereitung",
+        "niveau": 2,
+        "niveau_beschreibung": "Eigenständig",
+        "status": "Aktiv",
+        "experiment_hypothetical_training": true,
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0127",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Mi",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0127",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0127",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Fr",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0127",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0136",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Fr",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0136",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "07:00",
+        "verfuegbar_bis": "14:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0136",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Di",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0136",
+        "wochentag": "Di",
+        "verfuegbar_ab": "07:00",
+        "verfuegbar_bis": "14:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0137",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Mi",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0137",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "15:00",
+        "verfuegbar_bis": "21:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0137",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Do",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0137",
+        "wochentag": "Do",
+        "verfuegbar_ab": "08:00",
+        "verfuegbar_bis": "12:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0138",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "So",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0138",
+        "wochentag": "So",
+        "verfuegbar_ab": "07:00",
+        "verfuegbar_bis": "14:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0141",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0141",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0141",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0141",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "16:30",
+        "verfuegbar_bis": "01:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0141",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Do",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0141",
+        "wochentag": "Do",
+        "verfuegbar_ab": "16:30",
+        "verfuegbar_bis": "01:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0143",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0143",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0144",
+      "sheet": "Qualifikationen",
+      "action": "update",
+      "key": "KASSE",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0144",
+        "qualifikation_code": "KASSE",
+        "qualifikation": "Kasse & Bezahlen",
+        "niveau": 2,
+        "niveau_beschreibung": "Eigenständig",
+        "status": "Aktiv",
+        "experiment_hypothetical_training": true,
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0145",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0145",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0145",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0145",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "16:30",
+        "verfuegbar_bis": "01:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0145",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Do",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0145",
+        "wochentag": "Do",
+        "verfuegbar_ab": "16:30",
+        "verfuegbar_bis": "01:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0146",
+      "sheet": "Qualifikationen",
+      "action": "update",
+      "key": "KUECHE",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0146",
+        "qualifikation_code": "KUECHE",
+        "qualifikation": "Küche / Zubereitung",
+        "niveau": 2,
+        "niveau_beschreibung": "Eigenständig",
+        "status": "Aktiv",
+        "experiment_hypothetical_training": true,
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0146",
+      "sheet": "Qualifikationen",
+      "action": "append",
+      "key": "KASSE",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0146",
+        "qualifikation_code": "KASSE",
+        "qualifikation": "Kasse & Bezahlen",
+        "niveau": 2,
+        "niveau_beschreibung": "Eigenständig",
+        "status": "Aktiv",
+        "experiment_hypothetical_training": true,
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0146",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0146",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "16:30",
+        "verfuegbar_bis": "01:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0148",
+      "sheet": "Qualifikationen",
+      "action": "append",
+      "key": "KUECHE",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0148",
+        "qualifikation_code": "KUECHE",
+        "qualifikation": "Küche / Zubereitung",
+        "niveau": 2,
+        "niveau_beschreibung": "Eigenständig",
+        "status": "Aktiv",
+        "experiment_hypothetical_training": true,
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0149",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0149",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0150",
+      "sheet": "Qualifikationen",
+      "action": "update",
+      "key": "KASSE",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0150",
+        "qualifikation_code": "KASSE",
+        "qualifikation": "Kasse & Bezahlen",
+        "niveau": 2,
+        "niveau_beschreibung": "Eigenständig",
+        "status": "Aktiv",
+        "experiment_hypothetical_training": true,
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0150",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "So",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0150",
+        "wochentag": "So",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0151",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "So",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0151",
+        "wochentag": "So",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0151",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0151",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "16:30",
+        "verfuegbar_bis": "01:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0152",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Do",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0152",
+        "wochentag": "Do",
+        "verfuegbar_ab": "16:30",
+        "verfuegbar_bis": "01:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0152",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0152",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "07:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0153",
+      "sheet": "Qualifikationen",
+      "action": "update",
+      "key": "KASSE",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0153",
+        "qualifikation_code": "KASSE",
+        "qualifikation": "Kasse & Bezahlen",
+        "niveau": 2,
+        "niveau_beschreibung": "Eigenständig",
+        "status": "Aktiv",
+        "experiment_hypothetical_training": true,
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0156",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0156",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "18:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0157",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0157",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "07:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0157",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "So",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0157",
+        "wochentag": "So",
+        "verfuegbar_ab": "07:00",
+        "verfuegbar_bis": "14:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0157",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Fr",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0157",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "07:00",
+        "verfuegbar_bis": "14:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0159",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "So",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0159",
+        "wochentag": "So",
+        "verfuegbar_ab": "07:00",
+        "verfuegbar_bis": "14:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0161",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Sa",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0161",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0161",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "So",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0161",
+        "wochentag": "So",
+        "verfuegbar_ab": "07:00",
+        "verfuegbar_bis": "14:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0162",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Mi",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0162",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "07:00",
+        "verfuegbar_bis": "14:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0164",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Mi",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0164",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "12:00",
+        "verfuegbar_bis": "15:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    },
+    {
+      "employee_id": "M0167",
+      "sheet": "Verfügbarkeit",
+      "action": "append",
+      "key": "Mi",
+      "full_scenario_row": {
+        "mitarbeiter_id": "M0167",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    }
+  ],
+  "held_reserve": [
+    {
+      "employee_id": "M0012",
+      "branch_id": "F01",
+      "role": "KASSE",
+      "start": "2026-11-19T06:00:00",
+      "end": "2026-11-19T12:00:00",
+      "breaks": [],
+      "net_hours": 6.0,
+      "key": "M0012|F01|KASSE|4680|5040|()"
+    },
+    {
+      "employee_id": "M0013",
+      "branch_id": "F01",
+      "role": "KUECHE",
+      "start": "2026-11-22T18:00:00",
+      "end": "2026-11-22T22:00:00",
+      "breaks": [],
+      "net_hours": 4.0,
+      "key": "M0013|F01|KUECHE|9720|9960|()"
+    },
+    {
+      "employee_id": "M0058",
+      "branch_id": "F02",
+      "role": "KASSE",
+      "start": "2026-11-19T20:00:00",
+      "end": "2026-11-20T02:00:00",
+      "breaks": [],
+      "net_hours": 6.0,
+      "key": "M0058|F02|KASSE|5520|5880|()"
+    },
+    {
+      "employee_id": "M0082",
+      "branch_id": "F02",
+      "role": "KUECHE",
+      "start": "2026-11-22T06:00:00",
+      "end": "2026-11-22T12:00:00",
+      "breaks": [],
+      "net_hours": 6.0,
+      "key": "M0082|F02|KUECHE|9000|9360|()"
+    },
+    {
+      "employee_id": "M0096",
+      "branch_id": "F03",
+      "role": "KASSE",
+      "start": "2026-11-18T18:00:00",
+      "end": "2026-11-18T23:00:00",
+      "breaks": [],
+      "net_hours": 5.0,
+      "key": "M0096|F03|KASSE|3960|4260|()"
+    },
+    {
+      "employee_id": "M0108",
+      "branch_id": "F03",
+      "role": "KASSE",
+      "start": "2026-11-22T07:00:00",
+      "end": "2026-11-22T14:30:00",
+      "breaks": [
+        [
+          "2026-11-22T10:00:00",
+          "2026-11-22T10:30:00"
+        ]
+      ],
+      "net_hours": 7.0,
+      "key": "M0108|F03|KASSE|9060|9510|((9240, 9270),)"
+    },
+    {
+      "employee_id": "M0137",
+      "branch_id": "F04",
+      "role": "KASSE",
+      "start": "2026-11-18T15:00:00",
+      "end": "2026-11-18T21:00:00",
+      "breaks": [],
+      "net_hours": 6.0,
+      "key": "M0137|F04|KASSE|3780|4140|()"
+    },
+    {
+      "employee_id": "M0137",
+      "branch_id": "F04",
+      "role": "KASSE",
+      "start": "2026-11-19T08:00:00",
+      "end": "2026-11-19T12:00:00",
+      "breaks": [],
+      "net_hours": 4.0,
+      "key": "M0137|F04|KASSE|4800|5040|()"
+    },
+    {
+      "employee_id": "M0164",
+      "branch_id": "F04",
+      "role": "KASSE",
+      "start": "2026-11-18T12:00:00",
+      "end": "2026-11-18T15:00:00",
+      "breaks": [],
+      "net_hours": 3.0,
+      "key": "M0164|F04|KASSE|3600|3780|()"
+    },
+    {
+      "employee_id": "M0146",
+      "branch_id": "F04",
+      "role": "KUECHE",
+      "start": "2026-11-18T12:00:00",
+      "end": "2026-11-18T15:00:00",
+      "breaks": [],
+      "net_hours": 3.0,
+      "key": "M0146|F04|KUECHE|3600|3780|()"
+    },
+    {
+      "employee_id": "M0033",
+      "branch_id": "F01",
+      "role": "GETRAENKE",
+      "start": "2026-11-18T12:00:00",
+      "end": "2026-11-18T15:00:00",
+      "breaks": [],
+      "net_hours": 3.0,
+      "key": "M0033|F01|GETRAENKE|3600|3780|()"
+    },
+    {
+      "employee_id": "M0167",
+      "branch_id": "F04",
+      "role": "SERVICE",
+      "start": "2026-11-18T19:00:00",
+      "end": "2026-11-18T23:00:00",
+      "breaks": [],
+      "net_hours": 4.0,
+      "key": "M0167|F04|SERVICE|4020|4260|()"
+    }
+  ],
+  "leave_credits": {
+    "M0001": 0,
+    "M0002": 0,
+    "M0003": 0,
+    "M0004": 0,
+    "M0005": 0,
+    "M0006": 0,
+    "M0007": 0,
+    "M0008": 0,
+    "M0009": 300,
+    "M0010": 0,
+    "M0011": 0,
+    "M0012": 0,
+    "M0013": 0,
+    "M0014": 0,
+    "M0015": 0,
+    "M0016": 0,
+    "M0017": 0,
+    "M0018": 0,
+    "M0019": 0,
+    "M0020": 0,
+    "M0021": 900,
+    "M0022": 0,
+    "M0023": 0,
+    "M0024": 0,
+    "M0025": 0,
+    "M0026": 0,
+    "M0027": 0,
+    "M0028": 0,
+    "M0029": 0,
+    "M0030": 0,
+    "M0031": 0,
+    "M0032": 0,
+    "M0033": 0,
+    "M0034": 0,
+    "M0035": 0,
+    "M0036": 0,
+    "M0037": 0,
+    "M0038": 0,
+    "M0039": 0,
+    "M0040": 0,
+    "M0041": 0,
+    "M0042": 0,
+    "M0043": 0,
+    "M0044": 0,
+    "M0045": 0,
+    "M0046": 0,
+    "M0047": 180,
+    "M0048": 0,
+    "M0049": 0,
+    "M0050": 0,
+    "M0051": 0,
+    "M0052": 0,
+    "M0053": 0,
+    "M0054": 480,
+    "M0055": 0,
+    "M0056": 0,
+    "M0057": 0,
+    "M0058": 0,
+    "M0059": 0,
+    "M0060": 0,
+    "M0061": 0,
+    "M0062": 0,
+    "M0063": 0,
+    "M0064": 0,
+    "M0065": 0,
+    "M0066": 0,
+    "M0067": 0,
+    "M0068": 0,
+    "M0069": 0,
+    "M0070": 0,
+    "M0071": 0,
+    "M0072": 0,
+    "M0073": 0,
+    "M0074": 0,
+    "M0075": 0,
+    "M0076": 0,
+    "M0077": 0,
+    "M0078": 0,
+    "M0079": 0,
+    "M0080": 0,
+    "M0081": 0,
+    "M0082": 0,
+    "M0083": 0,
+    "M0084": 0,
+    "M0085": 480,
+    "M0086": 0,
+    "M0087": 0,
+    "M0088": 0,
+    "M0089": 0,
+    "M0090": 0,
+    "M0091": 0,
+    "M0092": 0,
+    "M0093": 0,
+    "M0094": 0,
+    "M0095": 0,
+    "M0096": 0,
+    "M0097": 0,
+    "M0098": 0,
+    "M0099": 0,
+    "M0100": 0,
+    "M0101": 0,
+    "M0102": 0,
+    "M0103": 0,
+    "M0104": 0,
+    "M0105": 0,
+    "M0106": 0,
+    "M0107": 0,
+    "M0108": 960,
+    "M0109": 0,
+    "M0110": 0,
+    "M0111": 0,
+    "M0112": 0,
+    "M0113": 0,
+    "M0114": 0,
+    "M0115": 0,
+    "M0116": 480,
+    "M0117": 0,
+    "M0118": 0,
+    "M0119": 0,
+    "M0120": 0,
+    "M0121": 0,
+    "M0122": 0,
+    "M0123": 0,
+    "M0124": 0,
+    "M0125": 0,
+    "M0126": 480,
+    "M0127": 0,
+    "M0128": 0,
+    "M0129": 0,
+    "M0130": 0,
+    "M0131": 0,
+    "M0132": 0,
+    "M0133": 480,
+    "M0134": 0,
+    "M0135": 0,
+    "M0136": 0,
+    "M0137": 0,
+    "M0138": 0,
+    "M0139": 0,
+    "M0140": 0,
+    "M0141": 0,
+    "M0142": 0,
+    "M0143": 0,
+    "M0144": 0,
+    "M0145": 0,
+    "M0146": 0,
+    "M0147": 0,
+    "M0148": 0,
+    "M0149": 0,
+    "M0150": 1380,
+    "M0151": 0,
+    "M0152": 0,
+    "M0153": 0,
+    "M0154": 0,
+    "M0155": 0,
+    "M0156": 0,
+    "M0157": 0,
+    "M0158": 0,
+    "M0159": 0,
+    "M0160": 0,
+    "M0161": 0,
+    "M0162": 0,
+    "M0163": 0,
+    "M0164": 0,
+    "M0165": 0,
+    "M0166": 0,
+    "M0167": 0,
+    "M0168": 0,
+    "M0169": 0,
+    "M0170": 0,
+    "M0171": 0,
+    "M0172": 0,
+    "M0173": 0
+  },
+  "reserve_supported_by_current_master_import": false,
+  "current_consumer_applies_qualification_or_availability_validity": false,
+  "note": "Beigefügt zur vollständigen Dokumentation, wird vom bestehenden Excel-Stammdatenimport nicht automatisch übernommen. Keine neue Struktur in der Excel."
+}

@@ -1,0 +1,6234 @@
+[
+  {
+    "employee": "M0041",
+    "field": "effective_work_minimum_for_test_week",
+    "before": 8,
+    "after": 0,
+    "reason": "Explicit synthetic paid-release agreement, not payroll used as working-time credit"
+  },
+  {
+    "employee": "M0042",
+    "field": "effective_work_minimum_for_test_week",
+    "before": 8,
+    "after": 0,
+    "reason": "Explicit synthetic paid-release agreement, not payroll used as working-time credit"
+  },
+  {
+    "employee": "M0043",
+    "field": "effective_work_minimum_for_test_week",
+    "before": 5,
+    "after": 0,
+    "reason": "Explicit synthetic paid-release agreement, not payroll used as working-time credit"
+  },
+  {
+    "employee": "M0044",
+    "field": "effective_work_minimum_for_test_week",
+    "before": 5,
+    "after": 0,
+    "reason": "Explicit synthetic paid-release agreement, not payroll used as working-time credit"
+  },
+  {
+    "employee": "M0045",
+    "field": "effective_work_minimum_for_test_week",
+    "before": 5,
+    "after": 0,
+    "reason": "Explicit synthetic paid-release agreement, not payroll used as working-time credit"
+  },
+  {
+    "employee": "M0046",
+    "field": "effective_work_minimum_for_test_week",
+    "before": 5,
+    "after": 0,
+    "reason": "Explicit synthetic paid-release agreement, not payroll used as working-time credit"
+  },
+  {
+    "employee": "M0047",
+    "field": "effective_work_minimum_for_test_week",
+    "before": 5,
+    "after": 0,
+    "reason": "Explicit synthetic paid-release agreement, not payroll used as working-time credit"
+  },
+  {
+    "employee": "M0048",
+    "field": "effective_work_minimum_for_test_week",
+    "before": 8,
+    "after": 0,
+    "reason": "Explicit synthetic paid-release agreement, not payroll used as working-time credit"
+  },
+  {
+    "employee": "M0087",
+    "field": "effective_work_minimum_for_test_week",
+    "before": 5,
+    "after": 0,
+    "reason": "Explicit synthetic paid-release agreement, not payroll used as working-time credit"
+  },
+  {
+    "employee": "M0088",
+    "field": "effective_work_minimum_for_test_week",
+    "before": 7,
+    "after": 0,
+    "reason": "Explicit synthetic paid-release agreement, not payroll used as working-time credit"
+  },
+  {
+    "employee": "M0089",
+    "field": "effective_work_minimum_for_test_week",
+    "before": 5,
+    "after": 0,
+    "reason": "Explicit synthetic paid-release agreement, not payroll used as working-time credit"
+  },
+  {
+    "employee": "M0090",
+    "field": "effective_work_minimum_for_test_week",
+    "before": 6,
+    "after": 0,
+    "reason": "Explicit synthetic paid-release agreement, not payroll used as working-time credit"
+  },
+  {
+    "employee": "M0091",
+    "field": "effective_work_minimum_for_test_week",
+    "before": 5,
+    "after": 0,
+    "reason": "Explicit synthetic paid-release agreement, not payroll used as working-time credit"
+  },
+  {
+    "employee": "M0092",
+    "field": "effective_work_minimum_for_test_week",
+    "before": 7,
+    "after": 0,
+    "reason": "Explicit synthetic paid-release agreement, not payroll used as working-time credit"
+  },
+  {
+    "employee": "M0093",
+    "field": "effective_work_minimum_for_test_week",
+    "before": 7,
+    "after": 0,
+    "reason": "Explicit synthetic paid-release agreement, not payroll used as working-time credit"
+  },
+  {
+    "employee": "M0129",
+    "field": "effective_work_minimum_for_test_week",
+    "before": 5,
+    "after": 0,
+    "reason": "Explicit synthetic paid-release agreement, not payroll used as working-time credit"
+  },
+  {
+    "employee": "M0130",
+    "field": "effective_work_minimum_for_test_week",
+    "before": 6,
+    "after": 0,
+    "reason": "Explicit synthetic paid-release agreement, not payroll used as working-time credit"
+  },
+  {
+    "employee": "M0131",
+    "field": "effective_work_minimum_for_test_week",
+    "before": 6,
+    "after": 0,
+    "reason": "Explicit synthetic paid-release agreement, not payroll used as working-time credit"
+  },
+  {
+    "employee": "M0132",
+    "field": "effective_work_minimum_for_test_week",
+    "before": 6,
+    "after": 0,
+    "reason": "Explicit synthetic paid-release agreement, not payroll used as working-time credit"
+  },
+  {
+    "employee": "M0133",
+    "field": "effective_work_minimum_for_test_week",
+    "before": 7,
+    "after": 0,
+    "reason": "Explicit synthetic paid-release agreement, not payroll used as working-time credit"
+  },
+  {
+    "employee": "M0134",
+    "field": "effective_work_minimum_for_test_week",
+    "before": 5,
+    "after": 0,
+    "reason": "Explicit synthetic paid-release agreement, not payroll used as working-time credit"
+  },
+  {
+    "employee": "M0135",
+    "field": "effective_work_minimum_for_test_week",
+    "before": 7,
+    "after": 0,
+    "reason": "Explicit synthetic paid-release agreement, not payroll used as working-time credit"
+  },
+  {
+    "employee": "M0168",
+    "field": "effective_work_minimum_for_test_week",
+    "before": 6,
+    "after": 0,
+    "reason": "Explicit synthetic paid-release agreement, not payroll used as working-time credit"
+  },
+  {
+    "employee": "M0169",
+    "field": "effective_work_minimum_for_test_week",
+    "before": 8,
+    "after": 0,
+    "reason": "Explicit synthetic paid-release agreement, not payroll used as working-time credit"
+  },
+  {
+    "employee": "M0170",
+    "field": "effective_work_minimum_for_test_week",
+    "before": 7,
+    "after": 0,
+    "reason": "Explicit synthetic paid-release agreement, not payroll used as working-time credit"
+  },
+  {
+    "employee": "M0171",
+    "field": "effective_work_minimum_for_test_week",
+    "before": 7,
+    "after": 0,
+    "reason": "Explicit synthetic paid-release agreement, not payroll used as working-time credit"
+  },
+  {
+    "employee": "M0172",
+    "field": "effective_work_minimum_for_test_week",
+    "before": 6,
+    "after": 0,
+    "reason": "Explicit synthetic paid-release agreement, not payroll used as working-time credit"
+  },
+  {
+    "employee": "M0173",
+    "field": "effective_work_minimum_for_test_week",
+    "before": 7,
+    "after": 0,
+    "reason": "Explicit synthetic paid-release agreement, not payroll used as working-time credit"
+  },
+  {
+    "employee": "M0002",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0002",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0002",
+        "wochentag": "Di",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0002",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0002",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0002",
+        "wochentag": "So",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0003",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0003",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0003",
+        "wochentag": "Di",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0003",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0003",
+        "wochentag": "Do",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0003",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0003",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      },
+      {
+        "mitarbeiter_id": "M0003",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      },
+      {
+        "mitarbeiter_id": "M0003",
+        "wochentag": "Do",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      },
+      {
+        "mitarbeiter_id": "M0003",
+        "wochentag": "Di",
+        "verfuegbar_ab": "21:30",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      },
+      {
+        "mitarbeiter_id": "M0003",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "08:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0005",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0005",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0005",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0005",
+        "wochentag": "Do",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0005",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0005",
+        "wochentag": "So",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0005",
+        "wochentag": "Di",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      },
+      {
+        "mitarbeiter_id": "M0005",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "21:30",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0006",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0006",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0006",
+        "wochentag": "Di",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0006",
+        "wochentag": "Do",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0006",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0006",
+        "wochentag": "So",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0006",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      },
+      {
+        "mitarbeiter_id": "M0006",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "21:30",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      },
+      {
+        "mitarbeiter_id": "M0006",
+        "wochentag": "Do",
+        "verfuegbar_ab": "21:30",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0007",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0007",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0007",
+        "wochentag": "Di",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0007",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0007",
+        "wochentag": "Do",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0007",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0008",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0008",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0008",
+        "wochentag": "Di",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0008",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0008",
+        "wochentag": "Do",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0008",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0008",
+        "wochentag": "So",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0009",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0009",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0009",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0009",
+        "wochentag": "Do",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0009",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0009",
+        "wochentag": "So",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0009",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      },
+      {
+        "mitarbeiter_id": "M0009",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      },
+      {
+        "mitarbeiter_id": "M0009",
+        "wochentag": "Di",
+        "verfuegbar_ab": "21:30",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0010",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0010",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0010",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0010",
+        "wochentag": "Do",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0010",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0010",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0010",
+        "wochentag": "So",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0013",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0013",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0013",
+        "wochentag": "Di",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0013",
+        "wochentag": "Do",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0013",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0013",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0013",
+        "wochentag": "Do",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      },
+      {
+        "mitarbeiter_id": "M0013",
+        "wochentag": "So",
+        "verfuegbar_ab": "18:00",
+        "verfuegbar_bis": "22:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      },
+      {
+        "mitarbeiter_id": "M0013",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "21:30",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      },
+      {
+        "mitarbeiter_id": "M0013",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "21:30",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0016",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0016",
+        "wochentag": "Di",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0016",
+        "wochentag": "Do",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0016",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0016",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0016",
+        "wochentag": "So",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0016",
+        "wochentag": "So",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0019",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0019",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0019",
+        "wochentag": "Di",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0019",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0019",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0019",
+        "wochentag": "So",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0019",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      },
+      {
+        "mitarbeiter_id": "M0019",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "21:30",
+        "verfuegbar_bis": "06:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0020",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0020",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0020",
+        "wochentag": "Do",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0020",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0020",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0020",
+        "wochentag": "So",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0021",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0021",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0021",
+        "wochentag": "Di",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0021",
+        "wochentag": "Do",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0021",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0021",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0021",
+        "wochentag": "So",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0023",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0023",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0023",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0023",
+        "wochentag": "Do",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0023",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0023",
+        "wochentag": "So",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0024",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0024",
+        "wochentag": "Di",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0024",
+        "wochentag": "Do",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0024",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0024",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0024",
+        "wochentag": "So",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0024",
+        "wochentag": "Di",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0038",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0038",
+        "wochentag": "Do",
+        "verfuegbar_ab": "17:00",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0038",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "17:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0038",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "16:00",
+        "verfuegbar_bis": "21:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0049",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0049",
+        "wochentag": "Di",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0049",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0049",
+        "wochentag": "Do",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0049",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0049",
+        "wochentag": "So",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0049",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      },
+      {
+        "mitarbeiter_id": "M0049",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "14:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0052",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0052",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0052",
+        "wochentag": "Di",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0052",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0052",
+        "wochentag": "Do",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0052",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0052",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0054",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0054",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0054",
+        "wochentag": "Di",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0054",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0054",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0054",
+        "wochentag": "So",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0054",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "17:30",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      },
+      {
+        "mitarbeiter_id": "M0054",
+        "wochentag": "Do",
+        "verfuegbar_ab": "17:30",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      },
+      {
+        "mitarbeiter_id": "M0054",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "17:30",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0055",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0055",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0055",
+        "wochentag": "Do",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0055",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0055",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0055",
+        "wochentag": "So",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0055",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "17:30",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      },
+      {
+        "mitarbeiter_id": "M0055",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0058",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0058",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0058",
+        "wochentag": "Di",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0058",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0058",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0058",
+        "wochentag": "So",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0058",
+        "wochentag": "Do",
+        "verfuegbar_ab": "20:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      },
+      {
+        "mitarbeiter_id": "M0058",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "17:30",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0061",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0061",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0061",
+        "wochentag": "Do",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0061",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0061",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0061",
+        "wochentag": "So",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0061",
+        "wochentag": "Do",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      },
+      {
+        "mitarbeiter_id": "M0061",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "14:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      },
+      {
+        "mitarbeiter_id": "M0061",
+        "wochentag": "So",
+        "verfuegbar_ab": "17:30",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0062",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0062",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0062",
+        "wochentag": "Di",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0062",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0062",
+        "wochentag": "Do",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0062",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0062",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0063",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0063",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0063",
+        "wochentag": "Do",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0063",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0063",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0063",
+        "wochentag": "So",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0063",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0065",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0065",
+        "wochentag": "Di",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0065",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0065",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0065",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0065",
+        "wochentag": "So",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0065",
+        "wochentag": "Do",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      },
+      {
+        "mitarbeiter_id": "M0065",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "14:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0066",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0066",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0066",
+        "wochentag": "Di",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0066",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0066",
+        "wochentag": "Do",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0066",
+        "wochentag": "So",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Bevorzugt",
+        "experiment_valid_from": "2026-11-16"
+      },
+      {
+        "mitarbeiter_id": "M0066",
+        "wochentag": "Do",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      },
+      {
+        "mitarbeiter_id": "M0066",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "17:30",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      },
+      {
+        "mitarbeiter_id": "M0066",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "17:30",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0067",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0067",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0067",
+        "wochentag": "Di",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0067",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0067",
+        "wochentag": "Do",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0067",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0067",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0068",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0068",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0068",
+        "wochentag": "Di",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0068",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0068",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0068",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0068",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      },
+      {
+        "mitarbeiter_id": "M0068",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "17:30",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0073",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0073",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0073",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0073",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0084",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0084",
+        "wochentag": "Di",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0084",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0084",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "16:00",
+        "verfuegbar_bis": "21:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0084",
+        "wochentag": "So",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "17:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0097",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0097",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0097",
+        "wochentag": "Di",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0097",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0097",
+        "wochentag": "Do",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0097",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0097",
+        "wochentag": "So",
+        "verfuegbar_ab": "07:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0099",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0099",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0099",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0099",
+        "wochentag": "Do",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0099",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0099",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0099",
+        "wochentag": "So",
+        "verfuegbar_ab": "07:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      },
+      {
+        "mitarbeiter_id": "M0099",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0102",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0102",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0102",
+        "wochentag": "Di",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0102",
+        "wochentag": "Do",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0102",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0102",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0102",
+        "wochentag": "So",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0104",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0104",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0104",
+        "wochentag": "Do",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0104",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0104",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0104",
+        "wochentag": "So",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0104",
+        "wochentag": "Di",
+        "verfuegbar_ab": "08:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      },
+      {
+        "mitarbeiter_id": "M0104",
+        "wochentag": "So",
+        "verfuegbar_ab": "07:00",
+        "verfuegbar_bis": "14:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0105",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0105",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0105",
+        "wochentag": "Di",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0105",
+        "wochentag": "Do",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0105",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0105",
+        "wochentag": "So",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0105",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "07:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0107",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0107",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0107",
+        "wochentag": "Di",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0107",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0107",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0107",
+        "wochentag": "So",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0108",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0108",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0108",
+        "wochentag": "Di",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0108",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0108",
+        "wochentag": "Do",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0108",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0108",
+        "wochentag": "So",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0108",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "18:00",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0109",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0109",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0109",
+        "wochentag": "Di",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0109",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0109",
+        "wochentag": "Do",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0109",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0109",
+        "wochentag": "So",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0110",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0110",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0110",
+        "wochentag": "Di",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0110",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0110",
+        "wochentag": "Do",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0110",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0111",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0111",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0111",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0111",
+        "wochentag": "Do",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0111",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0111",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0111",
+        "wochentag": "So",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0114",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0114",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0114",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0114",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0114",
+        "wochentag": "So",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0126",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0126",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "17:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0126",
+        "wochentag": "Do",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "17:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0136",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0136",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0136",
+        "wochentag": "Di",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0136",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0136",
+        "wochentag": "Do",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0136",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0136",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "07:00",
+        "verfuegbar_bis": "14:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      },
+      {
+        "mitarbeiter_id": "M0136",
+        "wochentag": "Di",
+        "verfuegbar_ab": "07:00",
+        "verfuegbar_bis": "14:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0137",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0137",
+        "wochentag": "Di",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0137",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0137",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0137",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0137",
+        "wochentag": "So",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0137",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "15:00",
+        "verfuegbar_bis": "21:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      },
+      {
+        "mitarbeiter_id": "M0137",
+        "wochentag": "Do",
+        "verfuegbar_ab": "08:00",
+        "verfuegbar_bis": "12:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0138",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0138",
+        "wochentag": "Di",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0138",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0138",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0138",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0138",
+        "wochentag": "So",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0138",
+        "wochentag": "So",
+        "verfuegbar_ab": "07:00",
+        "verfuegbar_bis": "14:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0139",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0139",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0139",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0139",
+        "wochentag": "Do",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0139",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0139",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0140",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0140",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0140",
+        "wochentag": "Di",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0140",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0140",
+        "wochentag": "Do",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0140",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0140",
+        "wochentag": "So",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0142",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0142",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0142",
+        "wochentag": "Di",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0142",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0142",
+        "wochentag": "Do",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0142",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0142",
+        "wochentag": "So",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0143",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0143",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0143",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0143",
+        "wochentag": "Do",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0143",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0143",
+        "wochentag": "So",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0143",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "14:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0144",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0144",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0144",
+        "wochentag": "Di",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0144",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0144",
+        "wochentag": "Do",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0144",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0144",
+        "wochentag": "So",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0147",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0147",
+        "wochentag": "Di",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0147",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0147",
+        "wochentag": "Do",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0147",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0147",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "19:00",
+        "verfuegbar_bis": "02:00",
+        "bis_folgetag": "Ja",
+        "praeferenz": "Bevorzugt"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0148",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0148",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0148",
+        "wochentag": "Di",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0148",
+        "wochentag": "Do",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0148",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0148",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0148",
+        "wochentag": "So",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0150",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0150",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0150",
+        "wochentag": "Di",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0150",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0150",
+        "wochentag": "Do",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0150",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0150",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0150",
+        "wochentag": "So",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0156",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0156",
+        "wochentag": "Mo",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0156",
+        "wochentag": "Di",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0156",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0156",
+        "wochentag": "So",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0156",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "18:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0159",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0159",
+        "wochentag": "Di",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0159",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0159",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0159",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Bevorzugt"
+      },
+      {
+        "mitarbeiter_id": "M0159",
+        "wochentag": "So",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0159",
+        "wochentag": "So",
+        "verfuegbar_ab": "07:00",
+        "verfuegbar_bis": "14:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  },
+  {
+    "employee": "M0162",
+    "field": "Verfügbarkeit",
+    "before": [
+      {
+        "mitarbeiter_id": "M0162",
+        "wochentag": "Fr",
+        "verfuegbar_ab": "10:00",
+        "verfuegbar_bis": "19:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0162",
+        "wochentag": "Sa",
+        "verfuegbar_ab": "06:00",
+        "verfuegbar_bis": "15:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0162",
+        "wochentag": "So",
+        "verfuegbar_ab": "15:30",
+        "verfuegbar_bis": "23:00",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich"
+      },
+      {
+        "mitarbeiter_id": "M0162",
+        "wochentag": "Mi",
+        "verfuegbar_ab": "07:00",
+        "verfuegbar_bis": "14:30",
+        "bis_folgetag": "Nein",
+        "praeferenz": "Möglich",
+        "experiment_valid_from": "2026-11-16"
+      }
+    ],
+    "after": [
+      {
+        "wochentag": "Mo",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Di",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Mi",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Do",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Fr",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "Sa",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      },
+      {
+        "wochentag": "So",
+        "verfuegbar_ab": "00:00",
+        "verfuegbar_bis": "00:00",
+        "bis_folgetag": "Ja",
+        "experiment_valid_from": "2026-11-23"
+      }
+    ],
+    "reason": "Synthetic voluntary availability extension for this week only; night/weekend consent unchanged"
+  }
+]

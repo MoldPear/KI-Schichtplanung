@@ -1,0 +1,85 @@
+# Rohdaten werden lokal bereitgestellt, nicht mit dem Programm veroeffentlicht.
+# Bereits erfasste Rohdateien muessen zusaetzlich aus dem Git-Index genommen werden.
+/data/raw/
+
+# Importierte Daten, Auswertungszwischenstaende und vollstaendige Sicherungen
+/data/interim/
+/data/processed/
+/data/backups/
+
+# Trainierte Modelle und automatisch erzeugte Ergebnisdateien
+/models/
+/reports/*
+
+# Kuratierte, datenarme Dokumentation darf versioniert werden.
+!/reports/README.md
+!/reports/test_results.md
+
+# Experimente: Ergebnisse standardmaessig lokal lassen. Verzeichnisse bleiben
+# durchsuchbar, damit Quellcode und gepflegte Dokumentation erhalten bleiben.
+/experiments/**/*
+!/experiments/**/
+!/experiments/**/*.py
+!/experiments/**/*.ps1
+!/experiments/**/*.sh
+!/experiments/**/*.mjs
+!/experiments/**/*.md
+
+# C10: gepruefte synthetische Importquelle und erforderliche Metadaten.
+!/experiments/controlled_20261119/final_personnel_runs/20261119T222046_209031Z/c10_excel_20261121/Personalstammdaten_für_vier_Restaurants_C10_203_954.xlsx
+!/experiments/controlled_20261119/final_personnel_runs/20261119T222046_209031Z/c10_excel_20261121/C10_ERFORDERLICHE_METADATEN.json
+!/experiments/controlled_20261119/final_personnel_runs/20261119T222046_209031Z/c10_excel_20261121/ABSCHLUSSPRUEFUNG.json
+!/experiments/controlled_20261119/final_personnel_runs/20261119T222046_209031Z/c10_excel_20261121/ABSCHLUSS_SHA256.json
+!/experiments/controlled_20261119/final_personnel_runs/20261119T222046_209031Z/c10_excel_20261121/DATEIEN_SHA256.json
+!/experiments/controlled_20261119/final_personnel_runs/20261119T222046_209031Z/c10_excel_20261121/EXCEL_UND_IMPORT_PRUEFUNG.json
+!/experiments/controlled_20261119/final_personnel_runs/20261119T222046_209031Z/c10_excel_20261121/ERGEBNIS.txt
+
+# Eingefrorene Eingaben und kompakter Nachweis des 199-Personen-Szenarios.
+# search_inputs.pkl ist ein benoetigter Input (kein Solver-Ausgabecache).
+!/experiments/controlled_20261119/reusable_weeks/context_16.json
+!/experiments/controlled_20261119/reusable_weeks/context_23.json
+!/experiments/controlled_20261119/reusable_weeks/result_16.json
+!/experiments/controlled_20261119/reusable_weeks/result_23.json
+!/experiments/controlled_20261119/week_context_20261123/week_context.json
+!/experiments/controlled_20261119/fresh_search_20261121/runs/final_native_s53/result.json
+!/experiments/controlled_20261119/reusable_weeks/contract_consistency_test/search_inputs.pkl
+!/experiments/controlled_20261119/reusable_weeks/contract_consistency_test/changes.json
+!/experiments/controlled_20261119/reusable_weeks/contract_consistency_test/semantics.json
+!/experiments/controlled_20261119/reusable_weeks/contract_consistency_test/release_agreements.json
+!/experiments/controlled_20261119/reusable_weeks/contract_consistency_test/synthetic_employees.json
+!/experiments/controlled_20261119/reusable_weeks/contract_consistency_test/full_problem_snapshot.json
+!/experiments/controlled_20261119/reusable_weeks/contract_consistency_test/README.txt
+!/experiments/controlled_20261119/reusable_weeks/personnel_minimization/input_manifest.json
+!/experiments/controlled_20261119/reusable_weeks/personnel_minimization/Personalpool_und_Auswahl.json
+!/experiments/controlled_20261119/reusable_weeks/personnel_minimization/Bester_Wochenplan.json
+!/experiments/controlled_20261119/reusable_weeks/personnel_minimization/Beste_Validierung.json
+!/experiments/controlled_20261119/reusable_weeks/personnel_minimization/best_summary.json
+!/experiments/controlled_20261119/reusable_weeks/personnel_minimization/comparison.json
+!/experiments/controlled_20261119/reusable_weeks/personnel_minimization/global_bounds.json
+!/experiments/controlled_20261119/reusable_weeks/personnel_minimization/quarter_relaxation_bound.json
+!/experiments/controlled_20261119/reusable_weeks/personnel_minimization/173_original_availability.json
+!/experiments/controlled_20261119/reusable_weeks/personnel_minimization/Personalminimierung.html
+!/experiments/controlled_20261119/reusable_weeks/personnel_minimization/duties_26/validated_output.pkl
+!/experiments/controlled_20261119/reusable_weeks/personnel_minimization/duties_26/plan.json
+!/experiments/controlled_20261119/reusable_weeks/personnel_minimization/duties_26/validation.json
+!/experiments/controlled_20261119/reusable_weeks/personnel_minimization/economic/validated_output.pkl
+!/experiments/controlled_20261119/reusable_weeks/personnel_minimization/economic/plan.json
+!/experiments/controlled_20261119/reusable_weeks/personnel_minimization/economic/validation.json
+!/experiments/controlled_20261119/reusable_weeks/personnel_minimization/economic_solver.json
+
+# Keine Quellcode-Ausnahmen fuer generierte Testkopien und Cacheverzeichnisse.
+/experiments/**/pytest-*/
+/experiments/**/__pycache__/
+/experiments/**/.pytest_cache/
+/experiments/**/.venv/
+/experiments/**/node_modules/
+/experiments/**/.cache/
+/experiments/**/.tox/
+/experiments/**/.nox/
+/experiments/**/env/
+/experiments/**/venv/
+/experiments/controlled_20261119/fresh_search_20261121/corrected_repair_exports/
+
+# Grosse Solverausgaben niemals durch spaetere Ausnahmen freigeben.
+/experiments/**/solver_output.pkl
+/experiments/**/generated_input_candidates.pkl

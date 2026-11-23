@@ -1,0 +1,45 @@
+{
+  "lower_bound_additional_people": 4,
+  "lower_bound_with_retained_inactive_reserve": 5,
+  "mandatory_extra": [
+    "SYN_F02_02",
+    "SYN_F02_03",
+    "SYN_F04_02",
+    "SYN_F04_05"
+  ],
+  "branches": [
+    {
+      "branch": "F01",
+      "required_hours": 1248.0,
+      "original_capacity_if_reserve_activated": 1259.25,
+      "original_capacity_reserve_retained": 1246.25,
+      "mandatory_extra": 0,
+      "hours_lower_bound_if_reserve_retained": 1
+    },
+    {
+      "branch": "F02",
+      "required_hours": 1192.0,
+      "original_capacity_if_reserve_activated": 1222.25,
+      "original_capacity_reserve_retained": 1210.25,
+      "mandatory_extra": 2,
+      "hours_lower_bound_if_reserve_retained": 0
+    },
+    {
+      "branch": "F03",
+      "required_hours": 937.0,
+      "original_capacity_if_reserve_activated": 963.75,
+      "original_capacity_reserve_retained": 951.75,
+      "mandatory_extra": 0,
+      "hours_lower_bound_if_reserve_retained": 0
+    },
+    {
+      "branch": "F04",
+      "required_hours": 837.0,
+      "original_capacity_if_reserve_activated": 893.5,
+      "original_capacity_reserve_retained": 873.5,
+      "mandatory_extra": 2,
+      "hours_lower_bound_if_reserve_retained": 0
+    }
+  ],
+  "scope": "Optimistic hours relaxation plus immutable fixed incoming duties; does not establish attainability. Pattern-master bounds are not global bounds."
+}

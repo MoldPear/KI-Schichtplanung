@@ -1,0 +1,27 @@
+{
+  "scenario_id": "phase33_synthetic_daytime_reference",
+  "synthetic": true,
+  "description": "Konstruktiver Integrationstest, keine reale Einsatzfähigkeitsbestätigung und keine Betriebsfreigabe.",
+  "start": "2026-11-16",
+  "planning_now": "2026-11-11T12:00:00+01:00",
+  "opening_hours": {
+    "F01": [480, 960],
+    "F02": [480, 960],
+    "F03": [480, 960],
+    "F04": [480, 960]
+  },
+  "additional_availability": {
+    "population": "adults_with_existing_independent_assignment_qualification",
+    "from": "08:00",
+    "until": "16:00",
+    "weekdays": ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"]
+  },
+  "assumptions": [
+    "Alle vier Filialen sind ausschließlich in diesem Test an allen sieben Tagen 08:00–16:00 geöffnet; keine Aussage über tatsächliche Betriebszeiten.",
+    "Für Erwachsene mit bereits vorhandener aktiver Einsatzqualifikation mindestens Niveau 2 werden fehlende Zeitfenster 08:00–16:00 hypothetisch ergänzt. Einzelne Ergänzungen stehen im Änderungsprotokoll.",
+    "Qualifikationen, Abwesenheiten, Verträge, Löhne, Nacht-/Wochenendbereitschaft, Abruf- und Schulregeln bleiben unverändert. Keine Jugend- oder Mobilitätsfreigaben werden erzeugt.",
+    "Der Planungszeitpunkt wird wie im bisherigen Vergleich auf 11.11.2026 12:00 Europe/Berlin eingefroren; dies ist ein reproduzierbarer historischer Test, keine heutige Abrufankündigung.",
+    "RF wird mit veränderten Öffnungsmerkmalen unverändert verwendet. Nachfrage und Produktivität sind synthetisch/hypothetisch; die Prognosegüte für diese Öffnungen ist nicht validiert.",
+    "Vertragliche Sollstunden bleiben wie im Ausgangsprofil weiche Ziele; kein Nachweis vollständiger Beschäftigungs- oder Vergütungserfüllung."
+  ]
+}

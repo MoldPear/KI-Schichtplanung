@@ -1,0 +1,5133 @@
+{
+  "status": "INFEASIBLE",
+  "seconds": 0.0013568,
+  "people": 173,
+  "additional": 0,
+  "assumptions": "Original C10 availability restored only in separate in-memory copy. Validated scenario contract semantics/paid youth releases/qualifications retained. Synthetic incoming duties absent because their employees are not in this comparison. No source writes.",
+  "proof": "Instantaneous eligible-person upper bound ignores rest, reserves and weekly limits, hence is optimistic. A shortage under this relaxation proves no full legal plan. No time limit used as proof.",
+  "impossible_quarters": [
+    {
+      "branch": "F02",
+      "start": "2026-11-23 00:00:00",
+      "end": "2026-11-23 00:15:00",
+      "required": 2,
+      "optimistic_eligible_people": 1,
+      "eligible_ids": [
+        "M0080"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 0
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-23 00:15:00",
+      "end": "2026-11-23 00:30:00",
+      "required": 2,
+      "optimistic_eligible_people": 1,
+      "eligible_ids": [
+        "M0080"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 0
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-23 00:30:00",
+      "end": "2026-11-23 00:45:00",
+      "required": 2,
+      "optimistic_eligible_people": 1,
+      "eligible_ids": [
+        "M0080"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 0
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-23 00:45:00",
+      "end": "2026-11-23 01:00:00",
+      "required": 2,
+      "optimistic_eligible_people": 1,
+      "eligible_ids": [
+        "M0080"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 0
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-23 01:00:00",
+      "end": "2026-11-23 01:15:00",
+      "required": 2,
+      "optimistic_eligible_people": 1,
+      "eligible_ids": [
+        "M0080"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 0
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-23 01:15:00",
+      "end": "2026-11-23 01:30:00",
+      "required": 2,
+      "optimistic_eligible_people": 1,
+      "eligible_ids": [
+        "M0080"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 0
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-23 01:30:00",
+      "end": "2026-11-23 01:45:00",
+      "required": 2,
+      "optimistic_eligible_people": 1,
+      "eligible_ids": [
+        "M0080"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 0
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-23 01:45:00",
+      "end": "2026-11-23 02:00:00",
+      "required": 2,
+      "optimistic_eligible_people": 1,
+      "eligible_ids": [
+        "M0080"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 0
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-23 00:00:00",
+      "end": "2026-11-23 00:15:00",
+      "required": 2,
+      "optimistic_eligible_people": 1,
+      "eligible_ids": [
+        "M0144"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 0
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-23 00:15:00",
+      "end": "2026-11-23 00:30:00",
+      "required": 2,
+      "optimistic_eligible_people": 1,
+      "eligible_ids": [
+        "M0144"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 0
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-23 00:30:00",
+      "end": "2026-11-23 00:45:00",
+      "required": 2,
+      "optimistic_eligible_people": 1,
+      "eligible_ids": [
+        "M0144"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 0
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-23 00:45:00",
+      "end": "2026-11-23 01:00:00",
+      "required": 2,
+      "optimistic_eligible_people": 1,
+      "eligible_ids": [
+        "M0144"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 0
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-23 08:00:00",
+      "end": "2026-11-23 08:15:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0003",
+        "M0014",
+        "M0015",
+        "M0023",
+        "M0032",
+        "M0039"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 4,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-23 08:15:00",
+      "end": "2026-11-23 08:30:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0003",
+        "M0014",
+        "M0015",
+        "M0023",
+        "M0032",
+        "M0039"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 4,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-23 08:30:00",
+      "end": "2026-11-23 08:45:00",
+      "required": 7,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0014",
+        "M0015",
+        "M0023",
+        "M0032",
+        "M0039"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-23 08:45:00",
+      "end": "2026-11-23 09:00:00",
+      "required": 7,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0014",
+        "M0015",
+        "M0023",
+        "M0032",
+        "M0039"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-23 09:00:00",
+      "end": "2026-11-23 09:15:00",
+      "required": 7,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0014",
+        "M0015",
+        "M0023",
+        "M0032",
+        "M0039"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-23 09:15:00",
+      "end": "2026-11-23 09:30:00",
+      "required": 7,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0014",
+        "M0015",
+        "M0023",
+        "M0032",
+        "M0039"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-23 09:30:00",
+      "end": "2026-11-23 09:45:00",
+      "required": 7,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0014",
+        "M0015",
+        "M0023",
+        "M0032",
+        "M0039"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-23 09:45:00",
+      "end": "2026-11-23 10:00:00",
+      "required": 7,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0014",
+        "M0015",
+        "M0023",
+        "M0032",
+        "M0039"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-23 23:00:00",
+      "end": "2026-11-23 23:15:00",
+      "required": 10,
+      "optimistic_eligible_people": 4,
+      "eligible_ids": [
+        "M0003",
+        "M0009",
+        "M0013",
+        "M0027"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-23 23:15:00",
+      "end": "2026-11-23 23:30:00",
+      "required": 10,
+      "optimistic_eligible_people": 4,
+      "eligible_ids": [
+        "M0003",
+        "M0009",
+        "M0013",
+        "M0027"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-23 23:30:00",
+      "end": "2026-11-23 23:45:00",
+      "required": 10,
+      "optimistic_eligible_people": 4,
+      "eligible_ids": [
+        "M0003",
+        "M0009",
+        "M0013",
+        "M0027"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-23 23:45:00",
+      "end": "2026-11-24 00:00:00",
+      "required": 10,
+      "optimistic_eligible_people": 4,
+      "eligible_ids": [
+        "M0003",
+        "M0009",
+        "M0013",
+        "M0027"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-23 23:00:00",
+      "end": "2026-11-23 23:15:00",
+      "required": 10,
+      "optimistic_eligible_people": 3,
+      "eligible_ids": [
+        "M0058",
+        "M0060",
+        "M0066"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-23 23:15:00",
+      "end": "2026-11-23 23:30:00",
+      "required": 10,
+      "optimistic_eligible_people": 3,
+      "eligible_ids": [
+        "M0058",
+        "M0060",
+        "M0066"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-23 23:30:00",
+      "end": "2026-11-23 23:45:00",
+      "required": 10,
+      "optimistic_eligible_people": 3,
+      "eligible_ids": [
+        "M0058",
+        "M0060",
+        "M0066"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-23 23:45:00",
+      "end": "2026-11-24 00:00:00",
+      "required": 10,
+      "optimistic_eligible_people": 3,
+      "eligible_ids": [
+        "M0058",
+        "M0060",
+        "M0066"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-23 23:00:00",
+      "end": "2026-11-23 23:15:00",
+      "required": 6,
+      "optimistic_eligible_people": 4,
+      "eligible_ids": [
+        "M0143",
+        "M0149",
+        "M0153",
+        "M0163"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 2,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-23 23:15:00",
+      "end": "2026-11-23 23:30:00",
+      "required": 6,
+      "optimistic_eligible_people": 4,
+      "eligible_ids": [
+        "M0143",
+        "M0149",
+        "M0153",
+        "M0163"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 2,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-23 23:30:00",
+      "end": "2026-11-23 23:45:00",
+      "required": 6,
+      "optimistic_eligible_people": 4,
+      "eligible_ids": [
+        "M0143",
+        "M0149",
+        "M0153",
+        "M0163"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 2,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-23 23:45:00",
+      "end": "2026-11-24 00:00:00",
+      "required": 6,
+      "optimistic_eligible_people": 4,
+      "eligible_ids": [
+        "M0143",
+        "M0149",
+        "M0153",
+        "M0163"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 2,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-24 23:00:00",
+      "end": "2026-11-24 23:15:00",
+      "required": 8,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0003",
+        "M0005",
+        "M0009",
+        "M0017",
+        "M0019"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-24 23:15:00",
+      "end": "2026-11-24 23:30:00",
+      "required": 8,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0003",
+        "M0005",
+        "M0009",
+        "M0017",
+        "M0019"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-24 23:30:00",
+      "end": "2026-11-24 23:45:00",
+      "required": 8,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0003",
+        "M0005",
+        "M0009",
+        "M0017",
+        "M0019"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-24 23:45:00",
+      "end": "2026-11-25 00:00:00",
+      "required": 8,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0003",
+        "M0005",
+        "M0009",
+        "M0017",
+        "M0019"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-24 23:00:00",
+      "end": "2026-11-24 23:15:00",
+      "required": 10,
+      "optimistic_eligible_people": 3,
+      "eligible_ids": [
+        "M0058",
+        "M0060",
+        "M0066"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-24 23:15:00",
+      "end": "2026-11-24 23:30:00",
+      "required": 10,
+      "optimistic_eligible_people": 3,
+      "eligible_ids": [
+        "M0058",
+        "M0060",
+        "M0066"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-24 23:30:00",
+      "end": "2026-11-24 23:45:00",
+      "required": 10,
+      "optimistic_eligible_people": 3,
+      "eligible_ids": [
+        "M0058",
+        "M0060",
+        "M0066"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-24 23:45:00",
+      "end": "2026-11-25 00:00:00",
+      "required": 10,
+      "optimistic_eligible_people": 3,
+      "eligible_ids": [
+        "M0058",
+        "M0060",
+        "M0066"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-24 23:00:00",
+      "end": "2026-11-24 23:15:00",
+      "required": 6,
+      "optimistic_eligible_people": 2,
+      "eligible_ids": [
+        "M0144",
+        "M0160"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-24 23:15:00",
+      "end": "2026-11-24 23:30:00",
+      "required": 6,
+      "optimistic_eligible_people": 2,
+      "eligible_ids": [
+        "M0144",
+        "M0160"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-24 23:30:00",
+      "end": "2026-11-24 23:45:00",
+      "required": 6,
+      "optimistic_eligible_people": 2,
+      "eligible_ids": [
+        "M0144",
+        "M0160"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-24 23:45:00",
+      "end": "2026-11-25 00:00:00",
+      "required": 6,
+      "optimistic_eligible_people": 2,
+      "eligible_ids": [
+        "M0144",
+        "M0160"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-25 08:00:00",
+      "end": "2026-11-25 08:15:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0001",
+        "M0004",
+        "M0018",
+        "M0026",
+        "M0032",
+        "M0035"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 5,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-25 08:15:00",
+      "end": "2026-11-25 08:30:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0001",
+        "M0004",
+        "M0018",
+        "M0026",
+        "M0032",
+        "M0035"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 5,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-25 08:30:00",
+      "end": "2026-11-25 08:45:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0001",
+        "M0004",
+        "M0018",
+        "M0026",
+        "M0032",
+        "M0035"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 5,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-25 08:45:00",
+      "end": "2026-11-25 09:00:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0001",
+        "M0004",
+        "M0018",
+        "M0026",
+        "M0032",
+        "M0035"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 5,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-25 09:00:00",
+      "end": "2026-11-25 09:15:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0001",
+        "M0004",
+        "M0018",
+        "M0026",
+        "M0032",
+        "M0035"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 5,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-25 09:15:00",
+      "end": "2026-11-25 09:30:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0001",
+        "M0004",
+        "M0018",
+        "M0026",
+        "M0032",
+        "M0035"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 5,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-25 09:30:00",
+      "end": "2026-11-25 09:45:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0001",
+        "M0004",
+        "M0018",
+        "M0026",
+        "M0032",
+        "M0035"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 5,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-25 09:45:00",
+      "end": "2026-11-25 10:00:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0001",
+        "M0004",
+        "M0018",
+        "M0026",
+        "M0032",
+        "M0035"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 5,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-25 23:00:00",
+      "end": "2026-11-25 23:15:00",
+      "required": 11,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0003",
+        "M0009",
+        "M0019",
+        "M0023",
+        "M0035"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 2,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-25 23:15:00",
+      "end": "2026-11-25 23:30:00",
+      "required": 11,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0003",
+        "M0009",
+        "M0019",
+        "M0023",
+        "M0035"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 2,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-25 23:30:00",
+      "end": "2026-11-25 23:45:00",
+      "required": 11,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0003",
+        "M0009",
+        "M0019",
+        "M0023",
+        "M0035"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 2,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-25 23:45:00",
+      "end": "2026-11-26 00:00:00",
+      "required": 11,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0003",
+        "M0009",
+        "M0019",
+        "M0023",
+        "M0035"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 2,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-25 23:00:00",
+      "end": "2026-11-25 23:15:00",
+      "required": 12,
+      "optimistic_eligible_people": 4,
+      "eligible_ids": [
+        "M0050",
+        "M0066",
+        "M0068",
+        "M0081"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-25 23:15:00",
+      "end": "2026-11-25 23:30:00",
+      "required": 12,
+      "optimistic_eligible_people": 4,
+      "eligible_ids": [
+        "M0050",
+        "M0066",
+        "M0068",
+        "M0081"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-25 23:30:00",
+      "end": "2026-11-25 23:45:00",
+      "required": 12,
+      "optimistic_eligible_people": 4,
+      "eligible_ids": [
+        "M0050",
+        "M0066",
+        "M0068",
+        "M0081"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-25 23:45:00",
+      "end": "2026-11-26 00:00:00",
+      "required": 12,
+      "optimistic_eligible_people": 4,
+      "eligible_ids": [
+        "M0050",
+        "M0066",
+        "M0068",
+        "M0081"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-25 23:00:00",
+      "end": "2026-11-25 23:15:00",
+      "required": 6,
+      "optimistic_eligible_people": 2,
+      "eligible_ids": [
+        "M0147",
+        "M0153"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-25 23:15:00",
+      "end": "2026-11-25 23:30:00",
+      "required": 6,
+      "optimistic_eligible_people": 2,
+      "eligible_ids": [
+        "M0147",
+        "M0153"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-25 23:30:00",
+      "end": "2026-11-25 23:45:00",
+      "required": 6,
+      "optimistic_eligible_people": 2,
+      "eligible_ids": [
+        "M0147",
+        "M0153"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-25 23:45:00",
+      "end": "2026-11-26 00:00:00",
+      "required": 6,
+      "optimistic_eligible_people": 2,
+      "eligible_ids": [
+        "M0147",
+        "M0153"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-26 08:00:00",
+      "end": "2026-11-26 08:15:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0051",
+        "M0052",
+        "M0055",
+        "M0060",
+        "M0064",
+        "M0066"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-26 08:15:00",
+      "end": "2026-11-26 08:30:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0051",
+        "M0052",
+        "M0055",
+        "M0060",
+        "M0064",
+        "M0066"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-26 08:30:00",
+      "end": "2026-11-26 08:45:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0051",
+        "M0052",
+        "M0055",
+        "M0060",
+        "M0064",
+        "M0066"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-26 08:45:00",
+      "end": "2026-11-26 09:00:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0051",
+        "M0052",
+        "M0055",
+        "M0060",
+        "M0064",
+        "M0066"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-26 09:00:00",
+      "end": "2026-11-26 09:15:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0051",
+        "M0052",
+        "M0055",
+        "M0060",
+        "M0064",
+        "M0066"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-26 09:15:00",
+      "end": "2026-11-26 09:30:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0051",
+        "M0052",
+        "M0055",
+        "M0060",
+        "M0064",
+        "M0066"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-26 09:30:00",
+      "end": "2026-11-26 09:45:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0051",
+        "M0052",
+        "M0055",
+        "M0060",
+        "M0064",
+        "M0066"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-26 09:45:00",
+      "end": "2026-11-26 10:00:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0051",
+        "M0052",
+        "M0055",
+        "M0060",
+        "M0064",
+        "M0066"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-26 23:00:00",
+      "end": "2026-11-26 23:15:00",
+      "required": 10,
+      "optimistic_eligible_people": 7,
+      "eligible_ids": [
+        "M0003",
+        "M0004",
+        "M0006",
+        "M0013",
+        "M0017",
+        "M0027",
+        "M0036"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 4,
+        "KUECHE": 6
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-26 23:15:00",
+      "end": "2026-11-26 23:30:00",
+      "required": 10,
+      "optimistic_eligible_people": 7,
+      "eligible_ids": [
+        "M0003",
+        "M0004",
+        "M0006",
+        "M0013",
+        "M0017",
+        "M0027",
+        "M0036"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 4,
+        "KUECHE": 6
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-26 23:30:00",
+      "end": "2026-11-26 23:45:00",
+      "required": 10,
+      "optimistic_eligible_people": 7,
+      "eligible_ids": [
+        "M0003",
+        "M0004",
+        "M0006",
+        "M0013",
+        "M0017",
+        "M0027",
+        "M0036"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 4,
+        "KUECHE": 6
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-26 23:45:00",
+      "end": "2026-11-27 00:00:00",
+      "required": 10,
+      "optimistic_eligible_people": 7,
+      "eligible_ids": [
+        "M0003",
+        "M0004",
+        "M0006",
+        "M0013",
+        "M0017",
+        "M0027",
+        "M0036"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 4,
+        "KUECHE": 6
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-26 23:00:00",
+      "end": "2026-11-26 23:15:00",
+      "required": 11,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0050",
+        "M0054",
+        "M0058",
+        "M0059",
+        "M0066",
+        "M0080"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 4,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-26 23:15:00",
+      "end": "2026-11-26 23:30:00",
+      "required": 11,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0050",
+        "M0054",
+        "M0058",
+        "M0059",
+        "M0066",
+        "M0080"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 4,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-26 23:30:00",
+      "end": "2026-11-26 23:45:00",
+      "required": 11,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0050",
+        "M0054",
+        "M0058",
+        "M0059",
+        "M0066",
+        "M0080"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 4,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-26 23:45:00",
+      "end": "2026-11-27 00:00:00",
+      "required": 11,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0050",
+        "M0054",
+        "M0058",
+        "M0059",
+        "M0066",
+        "M0080"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 4,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-26 23:00:00",
+      "end": "2026-11-26 23:15:00",
+      "required": 7,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0141",
+        "M0144",
+        "M0145",
+        "M0146",
+        "M0152"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 5,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-26 23:15:00",
+      "end": "2026-11-26 23:30:00",
+      "required": 7,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0141",
+        "M0144",
+        "M0145",
+        "M0146",
+        "M0152"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 5,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-26 23:30:00",
+      "end": "2026-11-26 23:45:00",
+      "required": 7,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0141",
+        "M0144",
+        "M0145",
+        "M0146",
+        "M0152"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 5,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-26 23:45:00",
+      "end": "2026-11-27 00:00:00",
+      "required": 7,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0141",
+        "M0144",
+        "M0145",
+        "M0146",
+        "M0152"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 5,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-27 08:00:00",
+      "end": "2026-11-27 08:15:00",
+      "required": 8,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0004",
+        "M0011",
+        "M0015",
+        "M0022",
+        "M0033"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 1
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-27 08:15:00",
+      "end": "2026-11-27 08:30:00",
+      "required": 8,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0004",
+        "M0011",
+        "M0015",
+        "M0022",
+        "M0033"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 1
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-27 08:30:00",
+      "end": "2026-11-27 08:45:00",
+      "required": 8,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0004",
+        "M0011",
+        "M0015",
+        "M0022",
+        "M0033"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 1
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-27 08:45:00",
+      "end": "2026-11-27 09:00:00",
+      "required": 8,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0004",
+        "M0011",
+        "M0015",
+        "M0022",
+        "M0033"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 1
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-27 09:00:00",
+      "end": "2026-11-27 09:15:00",
+      "required": 8,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0004",
+        "M0011",
+        "M0015",
+        "M0022",
+        "M0033"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 1
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-27 09:15:00",
+      "end": "2026-11-27 09:30:00",
+      "required": 8,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0004",
+        "M0011",
+        "M0015",
+        "M0022",
+        "M0033"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 1
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-27 09:30:00",
+      "end": "2026-11-27 09:45:00",
+      "required": 8,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0004",
+        "M0011",
+        "M0015",
+        "M0022",
+        "M0033"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 1
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-27 09:45:00",
+      "end": "2026-11-27 10:00:00",
+      "required": 8,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0004",
+        "M0011",
+        "M0015",
+        "M0022",
+        "M0033"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 1
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-27 08:00:00",
+      "end": "2026-11-27 08:15:00",
+      "required": 8,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0094",
+        "M0097",
+        "M0105",
+        "M0108",
+        "M0111",
+        "M0121"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 6,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-27 08:15:00",
+      "end": "2026-11-27 08:30:00",
+      "required": 8,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0094",
+        "M0097",
+        "M0105",
+        "M0108",
+        "M0111",
+        "M0121"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 6,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-27 08:30:00",
+      "end": "2026-11-27 08:45:00",
+      "required": 8,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0094",
+        "M0097",
+        "M0105",
+        "M0108",
+        "M0111",
+        "M0121"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 6,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-27 08:45:00",
+      "end": "2026-11-27 09:00:00",
+      "required": 8,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0094",
+        "M0097",
+        "M0105",
+        "M0108",
+        "M0111",
+        "M0121"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 6,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-27 09:00:00",
+      "end": "2026-11-27 09:15:00",
+      "required": 8,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0094",
+        "M0097",
+        "M0105",
+        "M0108",
+        "M0111",
+        "M0121"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 6,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-27 09:15:00",
+      "end": "2026-11-27 09:30:00",
+      "required": 8,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0094",
+        "M0097",
+        "M0105",
+        "M0108",
+        "M0111",
+        "M0121"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 6,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-27 09:30:00",
+      "end": "2026-11-27 09:45:00",
+      "required": 8,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0094",
+        "M0097",
+        "M0105",
+        "M0108",
+        "M0111",
+        "M0121"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 6,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-27 09:45:00",
+      "end": "2026-11-27 10:00:00",
+      "required": 8,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0094",
+        "M0097",
+        "M0105",
+        "M0108",
+        "M0111",
+        "M0121"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 6,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-27 08:00:00",
+      "end": "2026-11-27 08:15:00",
+      "required": 5,
+      "optimistic_eligible_people": 3,
+      "eligible_ids": [
+        "M0136",
+        "M0138",
+        "M0157"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-27 08:15:00",
+      "end": "2026-11-27 08:30:00",
+      "required": 5,
+      "optimistic_eligible_people": 3,
+      "eligible_ids": [
+        "M0136",
+        "M0138",
+        "M0157"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-27 08:30:00",
+      "end": "2026-11-27 08:45:00",
+      "required": 5,
+      "optimistic_eligible_people": 3,
+      "eligible_ids": [
+        "M0136",
+        "M0138",
+        "M0157"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-27 08:45:00",
+      "end": "2026-11-27 09:00:00",
+      "required": 5,
+      "optimistic_eligible_people": 3,
+      "eligible_ids": [
+        "M0136",
+        "M0138",
+        "M0157"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-27 09:00:00",
+      "end": "2026-11-27 09:15:00",
+      "required": 5,
+      "optimistic_eligible_people": 3,
+      "eligible_ids": [
+        "M0136",
+        "M0138",
+        "M0157"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-27 09:15:00",
+      "end": "2026-11-27 09:30:00",
+      "required": 5,
+      "optimistic_eligible_people": 3,
+      "eligible_ids": [
+        "M0136",
+        "M0138",
+        "M0157"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-27 09:30:00",
+      "end": "2026-11-27 09:45:00",
+      "required": 5,
+      "optimistic_eligible_people": 3,
+      "eligible_ids": [
+        "M0136",
+        "M0138",
+        "M0157"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-27 09:45:00",
+      "end": "2026-11-27 10:00:00",
+      "required": 5,
+      "optimistic_eligible_people": 3,
+      "eligible_ids": [
+        "M0136",
+        "M0138",
+        "M0157"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-27 19:30:00",
+      "end": "2026-11-27 19:45:00",
+      "required": 11,
+      "optimistic_eligible_people": 9,
+      "eligible_ids": [
+        "M0098",
+        "M0099",
+        "M0102",
+        "M0104",
+        "M0106",
+        "M0112",
+        "M0119",
+        "M0124",
+        "M0127"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-27 19:45:00",
+      "end": "2026-11-27 20:00:00",
+      "required": 11,
+      "optimistic_eligible_people": 9,
+      "eligible_ids": [
+        "M0098",
+        "M0099",
+        "M0102",
+        "M0104",
+        "M0106",
+        "M0112",
+        "M0119",
+        "M0124",
+        "M0127"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-27 23:00:00",
+      "end": "2026-11-27 23:15:00",
+      "required": 12,
+      "optimistic_eligible_people": 8,
+      "eligible_ids": [
+        "M0005",
+        "M0006",
+        "M0013",
+        "M0021",
+        "M0025",
+        "M0029",
+        "M0035",
+        "M0036"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 4,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-27 23:15:00",
+      "end": "2026-11-27 23:30:00",
+      "required": 12,
+      "optimistic_eligible_people": 8,
+      "eligible_ids": [
+        "M0005",
+        "M0006",
+        "M0013",
+        "M0021",
+        "M0025",
+        "M0029",
+        "M0035",
+        "M0036"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 4,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-27 23:30:00",
+      "end": "2026-11-27 23:45:00",
+      "required": 12,
+      "optimistic_eligible_people": 8,
+      "eligible_ids": [
+        "M0005",
+        "M0006",
+        "M0013",
+        "M0021",
+        "M0025",
+        "M0029",
+        "M0035",
+        "M0036"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 4,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-27 23:45:00",
+      "end": "2026-11-28 00:00:00",
+      "required": 12,
+      "optimistic_eligible_people": 8,
+      "eligible_ids": [
+        "M0005",
+        "M0006",
+        "M0013",
+        "M0021",
+        "M0025",
+        "M0029",
+        "M0035",
+        "M0036"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 4,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-27 23:00:00",
+      "end": "2026-11-27 23:15:00",
+      "required": 13,
+      "optimistic_eligible_people": 4,
+      "eligible_ids": [
+        "M0054",
+        "M0060",
+        "M0066",
+        "M0081"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-27 23:15:00",
+      "end": "2026-11-27 23:30:00",
+      "required": 13,
+      "optimistic_eligible_people": 4,
+      "eligible_ids": [
+        "M0054",
+        "M0060",
+        "M0066",
+        "M0081"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-27 23:30:00",
+      "end": "2026-11-27 23:45:00",
+      "required": 13,
+      "optimistic_eligible_people": 4,
+      "eligible_ids": [
+        "M0054",
+        "M0060",
+        "M0066",
+        "M0081"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-27 23:45:00",
+      "end": "2026-11-28 00:00:00",
+      "required": 13,
+      "optimistic_eligible_people": 4,
+      "eligible_ids": [
+        "M0054",
+        "M0060",
+        "M0066",
+        "M0081"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-27 20:00:00",
+      "end": "2026-11-27 20:15:00",
+      "required": 10,
+      "optimistic_eligible_people": 9,
+      "eligible_ids": [
+        "M0098",
+        "M0099",
+        "M0102",
+        "M0104",
+        "M0106",
+        "M0112",
+        "M0119",
+        "M0124",
+        "M0127"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-27 20:15:00",
+      "end": "2026-11-27 20:30:00",
+      "required": 10,
+      "optimistic_eligible_people": 9,
+      "eligible_ids": [
+        "M0098",
+        "M0099",
+        "M0102",
+        "M0104",
+        "M0106",
+        "M0112",
+        "M0119",
+        "M0124",
+        "M0127"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-27 20:30:00",
+      "end": "2026-11-27 20:45:00",
+      "required": 10,
+      "optimistic_eligible_people": 9,
+      "eligible_ids": [
+        "M0098",
+        "M0099",
+        "M0102",
+        "M0104",
+        "M0106",
+        "M0112",
+        "M0119",
+        "M0124",
+        "M0127"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-27 20:45:00",
+      "end": "2026-11-27 21:00:00",
+      "required": 10,
+      "optimistic_eligible_people": 9,
+      "eligible_ids": [
+        "M0098",
+        "M0099",
+        "M0102",
+        "M0104",
+        "M0106",
+        "M0112",
+        "M0119",
+        "M0124",
+        "M0127"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-27 21:00:00",
+      "end": "2026-11-27 21:15:00",
+      "required": 10,
+      "optimistic_eligible_people": 9,
+      "eligible_ids": [
+        "M0098",
+        "M0099",
+        "M0102",
+        "M0104",
+        "M0106",
+        "M0112",
+        "M0119",
+        "M0124",
+        "M0127"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-27 21:15:00",
+      "end": "2026-11-27 21:30:00",
+      "required": 10,
+      "optimistic_eligible_people": 9,
+      "eligible_ids": [
+        "M0098",
+        "M0099",
+        "M0102",
+        "M0104",
+        "M0106",
+        "M0112",
+        "M0119",
+        "M0124",
+        "M0127"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-27 21:30:00",
+      "end": "2026-11-27 21:45:00",
+      "required": 10,
+      "optimistic_eligible_people": 8,
+      "eligible_ids": [
+        "M0098",
+        "M0099",
+        "M0102",
+        "M0104",
+        "M0106",
+        "M0112",
+        "M0119",
+        "M0127"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-27 21:45:00",
+      "end": "2026-11-27 22:00:00",
+      "required": 10,
+      "optimistic_eligible_people": 8,
+      "eligible_ids": [
+        "M0098",
+        "M0099",
+        "M0102",
+        "M0104",
+        "M0106",
+        "M0112",
+        "M0119",
+        "M0127"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-27 22:00:00",
+      "end": "2026-11-27 22:15:00",
+      "required": 10,
+      "optimistic_eligible_people": 8,
+      "eligible_ids": [
+        "M0098",
+        "M0099",
+        "M0102",
+        "M0104",
+        "M0106",
+        "M0112",
+        "M0119",
+        "M0127"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-27 22:15:00",
+      "end": "2026-11-27 22:30:00",
+      "required": 10,
+      "optimistic_eligible_people": 8,
+      "eligible_ids": [
+        "M0098",
+        "M0099",
+        "M0102",
+        "M0104",
+        "M0106",
+        "M0112",
+        "M0119",
+        "M0127"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-27 22:30:00",
+      "end": "2026-11-27 22:45:00",
+      "required": 10,
+      "optimistic_eligible_people": 8,
+      "eligible_ids": [
+        "M0098",
+        "M0099",
+        "M0102",
+        "M0104",
+        "M0106",
+        "M0112",
+        "M0119",
+        "M0127"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-27 22:45:00",
+      "end": "2026-11-27 23:00:00",
+      "required": 10,
+      "optimistic_eligible_people": 8,
+      "eligible_ids": [
+        "M0098",
+        "M0099",
+        "M0102",
+        "M0104",
+        "M0106",
+        "M0112",
+        "M0119",
+        "M0127"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-27 23:00:00",
+      "end": "2026-11-27 23:15:00",
+      "required": 7,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0144",
+        "M0146",
+        "M0149",
+        "M0151",
+        "M0163"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-27 23:15:00",
+      "end": "2026-11-27 23:30:00",
+      "required": 7,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0144",
+        "M0146",
+        "M0149",
+        "M0151",
+        "M0163"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-27 23:30:00",
+      "end": "2026-11-27 23:45:00",
+      "required": 7,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0144",
+        "M0146",
+        "M0149",
+        "M0151",
+        "M0163"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-27 23:45:00",
+      "end": "2026-11-28 00:00:00",
+      "required": 7,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0144",
+        "M0146",
+        "M0149",
+        "M0151",
+        "M0163"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-28 08:00:00",
+      "end": "2026-11-28 08:15:00",
+      "required": 9,
+      "optimistic_eligible_people": 8,
+      "eligible_ids": [
+        "M0001",
+        "M0012",
+        "M0014",
+        "M0015",
+        "M0020",
+        "M0024",
+        "M0031",
+        "M0034"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 4,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-28 08:15:00",
+      "end": "2026-11-28 08:30:00",
+      "required": 9,
+      "optimistic_eligible_people": 8,
+      "eligible_ids": [
+        "M0001",
+        "M0012",
+        "M0014",
+        "M0015",
+        "M0020",
+        "M0024",
+        "M0031",
+        "M0034"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 4,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-28 08:30:00",
+      "end": "2026-11-28 08:45:00",
+      "required": 9,
+      "optimistic_eligible_people": 8,
+      "eligible_ids": [
+        "M0001",
+        "M0012",
+        "M0014",
+        "M0015",
+        "M0020",
+        "M0024",
+        "M0031",
+        "M0034"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 4,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-28 08:45:00",
+      "end": "2026-11-28 09:00:00",
+      "required": 9,
+      "optimistic_eligible_people": 8,
+      "eligible_ids": [
+        "M0001",
+        "M0012",
+        "M0014",
+        "M0015",
+        "M0020",
+        "M0024",
+        "M0031",
+        "M0034"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 4,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-28 09:00:00",
+      "end": "2026-11-28 09:15:00",
+      "required": 9,
+      "optimistic_eligible_people": 8,
+      "eligible_ids": [
+        "M0001",
+        "M0012",
+        "M0014",
+        "M0015",
+        "M0020",
+        "M0024",
+        "M0031",
+        "M0034"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 4,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-28 09:15:00",
+      "end": "2026-11-28 09:30:00",
+      "required": 9,
+      "optimistic_eligible_people": 8,
+      "eligible_ids": [
+        "M0001",
+        "M0012",
+        "M0014",
+        "M0015",
+        "M0020",
+        "M0024",
+        "M0031",
+        "M0034"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 4,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-28 09:30:00",
+      "end": "2026-11-28 09:45:00",
+      "required": 9,
+      "optimistic_eligible_people": 8,
+      "eligible_ids": [
+        "M0001",
+        "M0012",
+        "M0014",
+        "M0015",
+        "M0020",
+        "M0024",
+        "M0031",
+        "M0034"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 4,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-28 09:45:00",
+      "end": "2026-11-28 10:00:00",
+      "required": 9,
+      "optimistic_eligible_people": 8,
+      "eligible_ids": [
+        "M0001",
+        "M0012",
+        "M0014",
+        "M0015",
+        "M0020",
+        "M0024",
+        "M0031",
+        "M0034"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 4,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-28 08:00:00",
+      "end": "2026-11-28 08:15:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0099",
+        "M0103",
+        "M0105",
+        "M0112",
+        "M0114",
+        "M0118"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-28 08:15:00",
+      "end": "2026-11-28 08:30:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0099",
+        "M0103",
+        "M0105",
+        "M0112",
+        "M0114",
+        "M0118"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-28 08:30:00",
+      "end": "2026-11-28 08:45:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0099",
+        "M0103",
+        "M0105",
+        "M0112",
+        "M0114",
+        "M0118"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-28 08:45:00",
+      "end": "2026-11-28 09:00:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0099",
+        "M0103",
+        "M0105",
+        "M0112",
+        "M0114",
+        "M0118"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-28 09:00:00",
+      "end": "2026-11-28 09:15:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0099",
+        "M0103",
+        "M0105",
+        "M0112",
+        "M0114",
+        "M0118"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-28 09:15:00",
+      "end": "2026-11-28 09:30:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0099",
+        "M0103",
+        "M0105",
+        "M0112",
+        "M0114",
+        "M0118"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-28 09:30:00",
+      "end": "2026-11-28 09:45:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0099",
+        "M0103",
+        "M0105",
+        "M0112",
+        "M0114",
+        "M0118"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-28 09:45:00",
+      "end": "2026-11-28 10:00:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0099",
+        "M0103",
+        "M0105",
+        "M0112",
+        "M0114",
+        "M0118"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-28 16:00:00",
+      "end": "2026-11-28 16:15:00",
+      "required": 12,
+      "optimistic_eligible_people": 10,
+      "eligible_ids": [
+        "M0141",
+        "M0143",
+        "M0145",
+        "M0149",
+        "M0150",
+        "M0156",
+        "M0159",
+        "M0161",
+        "M0164",
+        "M0167"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 6,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-28 16:15:00",
+      "end": "2026-11-28 16:30:00",
+      "required": 12,
+      "optimistic_eligible_people": 10,
+      "eligible_ids": [
+        "M0141",
+        "M0143",
+        "M0145",
+        "M0149",
+        "M0150",
+        "M0156",
+        "M0159",
+        "M0161",
+        "M0164",
+        "M0167"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 6,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-28 17:00:00",
+      "end": "2026-11-28 17:15:00",
+      "required": 12,
+      "optimistic_eligible_people": 11,
+      "eligible_ids": [
+        "M0141",
+        "M0143",
+        "M0145",
+        "M0146",
+        "M0149",
+        "M0150",
+        "M0151",
+        "M0156",
+        "M0159",
+        "M0161",
+        "M0167"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 6,
+        "KUECHE": 6
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-28 17:15:00",
+      "end": "2026-11-28 17:30:00",
+      "required": 12,
+      "optimistic_eligible_people": 11,
+      "eligible_ids": [
+        "M0141",
+        "M0143",
+        "M0145",
+        "M0146",
+        "M0149",
+        "M0150",
+        "M0151",
+        "M0156",
+        "M0159",
+        "M0161",
+        "M0167"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 6,
+        "KUECHE": 6
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-28 17:30:00",
+      "end": "2026-11-28 17:45:00",
+      "required": 12,
+      "optimistic_eligible_people": 11,
+      "eligible_ids": [
+        "M0141",
+        "M0143",
+        "M0145",
+        "M0146",
+        "M0149",
+        "M0150",
+        "M0151",
+        "M0156",
+        "M0159",
+        "M0161",
+        "M0167"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 6,
+        "KUECHE": 6
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-28 17:45:00",
+      "end": "2026-11-28 18:00:00",
+      "required": 12,
+      "optimistic_eligible_people": 11,
+      "eligible_ids": [
+        "M0141",
+        "M0143",
+        "M0145",
+        "M0146",
+        "M0149",
+        "M0150",
+        "M0151",
+        "M0156",
+        "M0159",
+        "M0161",
+        "M0167"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 6,
+        "KUECHE": 6
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-28 18:00:00",
+      "end": "2026-11-28 18:15:00",
+      "required": 12,
+      "optimistic_eligible_people": 11,
+      "eligible_ids": [
+        "M0141",
+        "M0143",
+        "M0145",
+        "M0146",
+        "M0149",
+        "M0150",
+        "M0151",
+        "M0156",
+        "M0159",
+        "M0161",
+        "M0167"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 6,
+        "KUECHE": 6
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-28 18:15:00",
+      "end": "2026-11-28 18:30:00",
+      "required": 12,
+      "optimistic_eligible_people": 11,
+      "eligible_ids": [
+        "M0141",
+        "M0143",
+        "M0145",
+        "M0146",
+        "M0149",
+        "M0150",
+        "M0151",
+        "M0156",
+        "M0159",
+        "M0161",
+        "M0167"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 6,
+        "KUECHE": 6
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-28 18:30:00",
+      "end": "2026-11-28 18:45:00",
+      "required": 12,
+      "optimistic_eligible_people": 10,
+      "eligible_ids": [
+        "M0141",
+        "M0143",
+        "M0145",
+        "M0146",
+        "M0149",
+        "M0150",
+        "M0151",
+        "M0159",
+        "M0161",
+        "M0167"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 6,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-28 18:45:00",
+      "end": "2026-11-28 19:00:00",
+      "required": 12,
+      "optimistic_eligible_people": 10,
+      "eligible_ids": [
+        "M0141",
+        "M0143",
+        "M0145",
+        "M0146",
+        "M0149",
+        "M0150",
+        "M0151",
+        "M0159",
+        "M0161",
+        "M0167"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 6,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-28 23:00:00",
+      "end": "2026-11-28 23:15:00",
+      "required": 13,
+      "optimistic_eligible_people": 7,
+      "eligible_ids": [
+        "M0006",
+        "M0009",
+        "M0016",
+        "M0022",
+        "M0025",
+        "M0035",
+        "M0036"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 2,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-28 23:15:00",
+      "end": "2026-11-28 23:30:00",
+      "required": 13,
+      "optimistic_eligible_people": 7,
+      "eligible_ids": [
+        "M0006",
+        "M0009",
+        "M0016",
+        "M0022",
+        "M0025",
+        "M0035",
+        "M0036"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 2,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-28 23:30:00",
+      "end": "2026-11-28 23:45:00",
+      "required": 13,
+      "optimistic_eligible_people": 7,
+      "eligible_ids": [
+        "M0006",
+        "M0009",
+        "M0016",
+        "M0022",
+        "M0025",
+        "M0035",
+        "M0036"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 2,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-28 23:45:00",
+      "end": "2026-11-29 00:00:00",
+      "required": 13,
+      "optimistic_eligible_people": 7,
+      "eligible_ids": [
+        "M0006",
+        "M0009",
+        "M0016",
+        "M0022",
+        "M0025",
+        "M0035",
+        "M0036"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 2,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-28 23:00:00",
+      "end": "2026-11-28 23:15:00",
+      "required": 14,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0050",
+        "M0054",
+        "M0055",
+        "M0060",
+        "M0078",
+        "M0079"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-28 23:15:00",
+      "end": "2026-11-28 23:30:00",
+      "required": 14,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0050",
+        "M0054",
+        "M0055",
+        "M0060",
+        "M0078",
+        "M0079"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-28 23:30:00",
+      "end": "2026-11-28 23:45:00",
+      "required": 14,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0050",
+        "M0054",
+        "M0055",
+        "M0060",
+        "M0078",
+        "M0079"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-28 23:45:00",
+      "end": "2026-11-29 00:00:00",
+      "required": 14,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0050",
+        "M0054",
+        "M0055",
+        "M0060",
+        "M0078",
+        "M0079"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-28 23:00:00",
+      "end": "2026-11-28 23:15:00",
+      "required": 11,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0140",
+        "M0141",
+        "M0145",
+        "M0146",
+        "M0147",
+        "M0151"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 4,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-28 23:15:00",
+      "end": "2026-11-28 23:30:00",
+      "required": 11,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0140",
+        "M0141",
+        "M0145",
+        "M0146",
+        "M0147",
+        "M0151"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 4,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-28 23:30:00",
+      "end": "2026-11-28 23:45:00",
+      "required": 11,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0140",
+        "M0141",
+        "M0145",
+        "M0146",
+        "M0147",
+        "M0151"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 4,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-28 23:45:00",
+      "end": "2026-11-29 00:00:00",
+      "required": 11,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0140",
+        "M0141",
+        "M0145",
+        "M0146",
+        "M0147",
+        "M0151"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 4,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-29 08:00:00",
+      "end": "2026-11-29 08:15:00",
+      "required": 8,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0005",
+        "M0011",
+        "M0021",
+        "M0028",
+        "M0034"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-29 08:15:00",
+      "end": "2026-11-29 08:30:00",
+      "required": 8,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0005",
+        "M0011",
+        "M0021",
+        "M0028",
+        "M0034"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-29 08:30:00",
+      "end": "2026-11-29 08:45:00",
+      "required": 8,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0005",
+        "M0011",
+        "M0021",
+        "M0028",
+        "M0034"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-29 08:45:00",
+      "end": "2026-11-29 09:00:00",
+      "required": 8,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0005",
+        "M0011",
+        "M0021",
+        "M0028",
+        "M0034"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-29 09:00:00",
+      "end": "2026-11-29 09:15:00",
+      "required": 8,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0005",
+        "M0011",
+        "M0021",
+        "M0028",
+        "M0034"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-29 09:15:00",
+      "end": "2026-11-29 09:30:00",
+      "required": 8,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0005",
+        "M0011",
+        "M0021",
+        "M0028",
+        "M0034"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-29 09:30:00",
+      "end": "2026-11-29 09:45:00",
+      "required": 8,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0005",
+        "M0011",
+        "M0021",
+        "M0028",
+        "M0034"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-29 09:45:00",
+      "end": "2026-11-29 10:00:00",
+      "required": 8,
+      "optimistic_eligible_people": 5,
+      "eligible_ids": [
+        "M0005",
+        "M0011",
+        "M0021",
+        "M0028",
+        "M0034"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 3,
+        "KUECHE": 3
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-29 08:00:00",
+      "end": "2026-11-29 08:15:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0138",
+        "M0141",
+        "M0145",
+        "M0157",
+        "M0159",
+        "M0161"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 5,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-29 08:15:00",
+      "end": "2026-11-29 08:30:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0138",
+        "M0141",
+        "M0145",
+        "M0157",
+        "M0159",
+        "M0161"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 5,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-29 08:30:00",
+      "end": "2026-11-29 08:45:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0138",
+        "M0141",
+        "M0145",
+        "M0157",
+        "M0159",
+        "M0161"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 5,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-29 08:45:00",
+      "end": "2026-11-29 09:00:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0138",
+        "M0141",
+        "M0145",
+        "M0157",
+        "M0159",
+        "M0161"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 5,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-29 09:00:00",
+      "end": "2026-11-29 09:15:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0138",
+        "M0141",
+        "M0145",
+        "M0157",
+        "M0159",
+        "M0161"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 5,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-29 09:15:00",
+      "end": "2026-11-29 09:30:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0138",
+        "M0141",
+        "M0145",
+        "M0157",
+        "M0159",
+        "M0161"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 5,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-29 09:30:00",
+      "end": "2026-11-29 09:45:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0138",
+        "M0141",
+        "M0145",
+        "M0157",
+        "M0159",
+        "M0161"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 5,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-29 09:45:00",
+      "end": "2026-11-29 10:00:00",
+      "required": 7,
+      "optimistic_eligible_people": 6,
+      "eligible_ids": [
+        "M0138",
+        "M0141",
+        "M0145",
+        "M0157",
+        "M0159",
+        "M0161"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 5,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-29 14:30:00",
+      "end": "2026-11-29 14:45:00",
+      "required": 8,
+      "optimistic_eligible_people": 7,
+      "eligible_ids": [
+        "M0097",
+        "M0099",
+        "M0101",
+        "M0103",
+        "M0106",
+        "M0107",
+        "M0108"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 4,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-29 14:45:00",
+      "end": "2026-11-29 15:00:00",
+      "required": 8,
+      "optimistic_eligible_people": 7,
+      "eligible_ids": [
+        "M0097",
+        "M0099",
+        "M0101",
+        "M0103",
+        "M0106",
+        "M0107",
+        "M0108"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 4,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-29 15:00:00",
+      "end": "2026-11-29 15:15:00",
+      "required": 8,
+      "optimistic_eligible_people": 7,
+      "eligible_ids": [
+        "M0097",
+        "M0099",
+        "M0101",
+        "M0103",
+        "M0106",
+        "M0107",
+        "M0108"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 4,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F03",
+      "start": "2026-11-29 15:15:00",
+      "end": "2026-11-29 15:30:00",
+      "required": 8,
+      "optimistic_eligible_people": 7,
+      "eligible_ids": [
+        "M0097",
+        "M0099",
+        "M0101",
+        "M0103",
+        "M0106",
+        "M0107",
+        "M0108"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 4,
+        "KUECHE": 4
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-29 14:30:00",
+      "end": "2026-11-29 14:45:00",
+      "required": 10,
+      "optimistic_eligible_people": 9,
+      "eligible_ids": [
+        "M0141",
+        "M0142",
+        "M0145",
+        "M0146",
+        "M0149",
+        "M0155",
+        "M0159",
+        "M0160",
+        "M0164"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 6,
+        "KUECHE": 6
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-29 14:45:00",
+      "end": "2026-11-29 15:00:00",
+      "required": 10,
+      "optimistic_eligible_people": 9,
+      "eligible_ids": [
+        "M0141",
+        "M0142",
+        "M0145",
+        "M0146",
+        "M0149",
+        "M0155",
+        "M0159",
+        "M0160",
+        "M0164"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 6,
+        "KUECHE": 6
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-29 15:00:00",
+      "end": "2026-11-29 15:15:00",
+      "required": 10,
+      "optimistic_eligible_people": 9,
+      "eligible_ids": [
+        "M0141",
+        "M0142",
+        "M0145",
+        "M0146",
+        "M0149",
+        "M0155",
+        "M0159",
+        "M0160",
+        "M0164"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 6,
+        "KUECHE": 6
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-29 15:15:00",
+      "end": "2026-11-29 15:30:00",
+      "required": 10,
+      "optimistic_eligible_people": 9,
+      "eligible_ids": [
+        "M0141",
+        "M0142",
+        "M0145",
+        "M0146",
+        "M0149",
+        "M0155",
+        "M0159",
+        "M0160",
+        "M0164"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 6,
+        "KUECHE": 6
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-29 19:30:00",
+      "end": "2026-11-29 19:45:00",
+      "required": 13,
+      "optimistic_eligible_people": 12,
+      "eligible_ids": [
+        "M0004",
+        "M0010",
+        "M0012",
+        "M0013",
+        "M0016",
+        "M0019",
+        "M0022",
+        "M0023",
+        "M0026",
+        "M0032",
+        "M0036",
+        "M0037"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 6,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-29 19:45:00",
+      "end": "2026-11-29 20:00:00",
+      "required": 13,
+      "optimistic_eligible_people": 12,
+      "eligible_ids": [
+        "M0004",
+        "M0010",
+        "M0012",
+        "M0013",
+        "M0016",
+        "M0019",
+        "M0022",
+        "M0023",
+        "M0026",
+        "M0032",
+        "M0036",
+        "M0037"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 6,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-29 19:30:00",
+      "end": "2026-11-29 19:45:00",
+      "required": 13,
+      "optimistic_eligible_people": 12,
+      "eligible_ids": [
+        "M0050",
+        "M0059",
+        "M0061",
+        "M0063",
+        "M0064",
+        "M0066",
+        "M0069",
+        "M0074",
+        "M0078",
+        "M0080",
+        "M0083",
+        "M0086"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 6,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-29 19:45:00",
+      "end": "2026-11-29 20:00:00",
+      "required": 13,
+      "optimistic_eligible_people": 12,
+      "eligible_ids": [
+        "M0050",
+        "M0059",
+        "M0061",
+        "M0063",
+        "M0064",
+        "M0066",
+        "M0069",
+        "M0074",
+        "M0078",
+        "M0080",
+        "M0083",
+        "M0086"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 6,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-29 23:00:00",
+      "end": "2026-11-29 23:15:00",
+      "required": 11,
+      "optimistic_eligible_people": 3,
+      "eligible_ids": [
+        "M0004",
+        "M0016",
+        "M0022"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-29 23:15:00",
+      "end": "2026-11-29 23:30:00",
+      "required": 11,
+      "optimistic_eligible_people": 3,
+      "eligible_ids": [
+        "M0004",
+        "M0016",
+        "M0022"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-29 23:30:00",
+      "end": "2026-11-29 23:45:00",
+      "required": 11,
+      "optimistic_eligible_people": 3,
+      "eligible_ids": [
+        "M0004",
+        "M0016",
+        "M0022"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F01",
+      "start": "2026-11-29 23:45:00",
+      "end": "2026-11-30 00:00:00",
+      "required": 11,
+      "optimistic_eligible_people": 3,
+      "eligible_ids": [
+        "M0004",
+        "M0016",
+        "M0022"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 2
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-29 20:00:00",
+      "end": "2026-11-29 20:15:00",
+      "required": 13,
+      "optimistic_eligible_people": 12,
+      "eligible_ids": [
+        "M0050",
+        "M0059",
+        "M0061",
+        "M0063",
+        "M0064",
+        "M0066",
+        "M0069",
+        "M0074",
+        "M0078",
+        "M0080",
+        "M0083",
+        "M0086"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 6,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-29 20:15:00",
+      "end": "2026-11-29 20:30:00",
+      "required": 13,
+      "optimistic_eligible_people": 12,
+      "eligible_ids": [
+        "M0050",
+        "M0059",
+        "M0061",
+        "M0063",
+        "M0064",
+        "M0066",
+        "M0069",
+        "M0074",
+        "M0078",
+        "M0080",
+        "M0083",
+        "M0086"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 6,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-29 20:30:00",
+      "end": "2026-11-29 20:45:00",
+      "required": 13,
+      "optimistic_eligible_people": 12,
+      "eligible_ids": [
+        "M0050",
+        "M0059",
+        "M0061",
+        "M0063",
+        "M0064",
+        "M0066",
+        "M0069",
+        "M0074",
+        "M0078",
+        "M0080",
+        "M0083",
+        "M0086"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 6,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-29 20:45:00",
+      "end": "2026-11-29 21:00:00",
+      "required": 13,
+      "optimistic_eligible_people": 12,
+      "eligible_ids": [
+        "M0050",
+        "M0059",
+        "M0061",
+        "M0063",
+        "M0064",
+        "M0066",
+        "M0069",
+        "M0074",
+        "M0078",
+        "M0080",
+        "M0083",
+        "M0086"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 6,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-29 21:00:00",
+      "end": "2026-11-29 21:15:00",
+      "required": 13,
+      "optimistic_eligible_people": 12,
+      "eligible_ids": [
+        "M0050",
+        "M0059",
+        "M0061",
+        "M0063",
+        "M0064",
+        "M0066",
+        "M0069",
+        "M0074",
+        "M0078",
+        "M0080",
+        "M0083",
+        "M0086"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 6,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-29 21:15:00",
+      "end": "2026-11-29 21:30:00",
+      "required": 13,
+      "optimistic_eligible_people": 12,
+      "eligible_ids": [
+        "M0050",
+        "M0059",
+        "M0061",
+        "M0063",
+        "M0064",
+        "M0066",
+        "M0069",
+        "M0074",
+        "M0078",
+        "M0080",
+        "M0083",
+        "M0086"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 6,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-29 21:30:00",
+      "end": "2026-11-29 21:45:00",
+      "required": 13,
+      "optimistic_eligible_people": 11,
+      "eligible_ids": [
+        "M0050",
+        "M0059",
+        "M0061",
+        "M0063",
+        "M0064",
+        "M0066",
+        "M0069",
+        "M0074",
+        "M0078",
+        "M0080",
+        "M0086"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 5,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-29 21:45:00",
+      "end": "2026-11-29 22:00:00",
+      "required": 13,
+      "optimistic_eligible_people": 11,
+      "eligible_ids": [
+        "M0050",
+        "M0059",
+        "M0061",
+        "M0063",
+        "M0064",
+        "M0066",
+        "M0069",
+        "M0074",
+        "M0078",
+        "M0080",
+        "M0086"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 5,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-29 22:00:00",
+      "end": "2026-11-29 22:15:00",
+      "required": 13,
+      "optimistic_eligible_people": 11,
+      "eligible_ids": [
+        "M0050",
+        "M0059",
+        "M0061",
+        "M0063",
+        "M0064",
+        "M0066",
+        "M0069",
+        "M0074",
+        "M0078",
+        "M0080",
+        "M0086"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 5,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-29 22:15:00",
+      "end": "2026-11-29 22:30:00",
+      "required": 13,
+      "optimistic_eligible_people": 11,
+      "eligible_ids": [
+        "M0050",
+        "M0059",
+        "M0061",
+        "M0063",
+        "M0064",
+        "M0066",
+        "M0069",
+        "M0074",
+        "M0078",
+        "M0080",
+        "M0086"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 5,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-29 22:30:00",
+      "end": "2026-11-29 22:45:00",
+      "required": 13,
+      "optimistic_eligible_people": 11,
+      "eligible_ids": [
+        "M0050",
+        "M0059",
+        "M0061",
+        "M0063",
+        "M0064",
+        "M0066",
+        "M0069",
+        "M0074",
+        "M0078",
+        "M0080",
+        "M0086"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 5,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-29 22:45:00",
+      "end": "2026-11-29 23:00:00",
+      "required": 13,
+      "optimistic_eligible_people": 11,
+      "eligible_ids": [
+        "M0050",
+        "M0059",
+        "M0061",
+        "M0063",
+        "M0064",
+        "M0066",
+        "M0069",
+        "M0074",
+        "M0078",
+        "M0080",
+        "M0086"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 5,
+        "KUECHE": 5
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-29 23:00:00",
+      "end": "2026-11-29 23:15:00",
+      "required": 13,
+      "optimistic_eligible_people": 3,
+      "eligible_ids": [
+        "M0061",
+        "M0066",
+        "M0080"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-29 23:15:00",
+      "end": "2026-11-29 23:30:00",
+      "required": 13,
+      "optimistic_eligible_people": 3,
+      "eligible_ids": [
+        "M0061",
+        "M0066",
+        "M0080"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-29 23:30:00",
+      "end": "2026-11-29 23:45:00",
+      "required": 13,
+      "optimistic_eligible_people": 3,
+      "eligible_ids": [
+        "M0061",
+        "M0066",
+        "M0080"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      }
+    },
+    {
+      "branch": "F02",
+      "start": "2026-11-29 23:45:00",
+      "end": "2026-11-30 00:00:00",
+      "required": 13,
+      "optimistic_eligible_people": 3,
+      "eligible_ids": [
+        "M0061",
+        "M0066",
+        "M0080"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-29 23:00:00",
+      "end": "2026-11-29 23:15:00",
+      "required": 10,
+      "optimistic_eligible_people": 2,
+      "eligible_ids": [
+        "M0144",
+        "M0151"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-29 23:15:00",
+      "end": "2026-11-29 23:30:00",
+      "required": 10,
+      "optimistic_eligible_people": 2,
+      "eligible_ids": [
+        "M0144",
+        "M0151"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-29 23:30:00",
+      "end": "2026-11-29 23:45:00",
+      "required": 10,
+      "optimistic_eligible_people": 2,
+      "eligible_ids": [
+        "M0144",
+        "M0151"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      }
+    },
+    {
+      "branch": "F04",
+      "start": "2026-11-29 23:45:00",
+      "end": "2026-11-30 00:00:00",
+      "required": 10,
+      "optimistic_eligible_people": 2,
+      "eligible_ids": [
+        "M0144",
+        "M0151"
+      ],
+      "required_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      },
+      "optimistic_eligible_roles": {
+        "KASSE": 1,
+        "KUECHE": 1
+      }
+    }
+  ],
+  "global_infeasibility_proven": true
+}

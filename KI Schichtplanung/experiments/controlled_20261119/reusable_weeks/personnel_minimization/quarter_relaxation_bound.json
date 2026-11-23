@@ -1,0 +1,38 @@
+{
+  "branches": [
+    {
+      "branch": "F01",
+      "status": "OPTIMAL",
+      "fractional_extra_lower_bound": 0.0,
+      "integer_extra_lower_bound": 0,
+      "milliseconds": 5985,
+      "variables": 41580
+    },
+    {
+      "branch": "F02",
+      "status": "OPTIMAL",
+      "fractional_extra_lower_bound": 6.0,
+      "integer_extra_lower_bound": 6,
+      "milliseconds": 2044,
+      "variables": 36301
+    },
+    {
+      "branch": "F03",
+      "status": "OPTIMAL",
+      "fractional_extra_lower_bound": 0.0,
+      "integer_extra_lower_bound": 0,
+      "milliseconds": 1733,
+      "variables": 26301
+    },
+    {
+      "branch": "F04",
+      "status": "OPTIMAL",
+      "fractional_extra_lower_bound": 3.9999999999999996,
+      "integer_extra_lower_bound": 4,
+      "milliseconds": 1728,
+      "variables": 32242
+    }
+  ],
+  "additional_people_lower_bound": 10,
+  "scope": "Global optimistic continuous allocation, including optional reserve activation. No shift, pause, rest or minimum-contract restrictions. No mobility allowed by unchanged input. Bound does not establish attainability."
+}
