@@ -215,6 +215,7 @@ def test_ui_default_scenarios():
     from streamlit.testing.v1 import AppTest
     app=AppTest.from_file(str(ROOT/'app.py'),default_timeout=60).run()
     app.sidebar.radio[0].set_value('Automatische Schichtplanung').run()
+    next(x for x in app.selectbox if x.label=='Planungsmodus').set_value('Erweiterte Planung / bisherige Funktionen').run()
     assert not app.exception
     capacity=next(x for x in app.selectbox if x.label=='Bestellungen pro Mitarbeiterstunde')
     assert capacity.value==6 and capacity.options==['5','6','7','8']

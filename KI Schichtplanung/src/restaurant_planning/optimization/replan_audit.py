@@ -90,7 +90,7 @@ def personnel_errors(state,chosen,check_contract=True):
     if policy.get('strategy')=='c10_v1':
         from .c10_audit import errors as resource_errors
         errors=resource_errors(p,chosen,absences=state['absences'],original_keys=state['original_by_key'],
-            incident=state['now_aware'],fixed=state['boundary'],check_contract=check_contract)
+            incident=state['now_aware'],fixed=state['boundary']+list(p['context'].locked),check_contract=check_contract)
         chosen_by={a.key:a for a in chosen}
         for key,a in state['fixed_by_key'].items():
             if chosen_by.get(key)!=a: errors.append('protected_assignment_changed')
@@ -198,8 +198,9 @@ def comparison(state,chosen):
     effective=sum(utc_minute(min(b,p['end']))-utc_minute(max(a,p['start']))
                   for item in list(chosen)+state['boundary'] for a,b in effective_work(item,absences)
                   if overlap(a,b,p['start'],p['end']))/60
-    original_cost=round(sum(minutes(a)*p['employees'][a.employee].wage_cents/6000 for a in old+state['boundary']),2)
-    cost=round(sum(minutes(a)*p['employees'][a.employee].wage_cents/6000 for a in list(chosen)+state['boundary']),2)
+    # Integer cent-minutes match the base plan even at half-cent boundaries.
+    original_cost=round(sum(minutes(a)*p['employees'][a.employee].wage_cents for a in old+state['boundary'])/60)/100
+    cost=round(sum(minutes(a)*p['employees'][a.employee].wage_cents for a in list(chosen)+state['boundary'])/60)/100
     metrics=dict(required_staff_hours=required,
         original_uncovered_hours=hours('original_shortage'),
         original_covered_hours=required-hours('original_shortage'),

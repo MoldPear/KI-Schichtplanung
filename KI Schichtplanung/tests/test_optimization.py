@@ -236,6 +236,8 @@ def test_planning_ui_and_infeasible_export():
     from restaurant_planning.pipeline import ROOT
     app=AppTest.from_file(str(ROOT/'app.py'),default_timeout=240).run()
     app.sidebar.radio[0].set_value('Automatische Schichtplanung').run()
+    next(x for x in app.selectbox if x.label=='Planungsmodus').set_value('Erweiterte Planung / bisherige Funktionen').run()
+    next(x for x in app.checkbox if x.label=='Testwoche mit simuliertem Planungszeitpunkt wiederholen').check().run()
     assert not app.exception and not app.error
     next(x for x in app.selectbox if x.label=='Planungsrestaurant').set_value('F03')
     next(x for x in app.selectbox if x.label=='Bedarfsmethode').set_value('random_forest')

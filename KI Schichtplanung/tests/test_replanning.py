@@ -30,6 +30,36 @@ def state_for(fixture,**kwargs):
                           START+timedelta(hours=7),**kwargs)
 
 
+def test_context_commitment_in_original_is_fixed_and_counted_once(repair_problem):
+    p,old=repair_problem
+    p['context'].locked=[old[1]]
+    state=state_for(repair_problem)
+    assert not state['boundary']
+    assert state['fixed_by_key'][old[1].key]==old[1]
+    result=solve_replan(state)
+    assert result['metrics']['original_staff_hours']==8
+    assert not audit_replan(state,result)['errors']
+    assert old[1] in result['assignments']
+    with pytest.raises(ValueError,match='Randdienst doppelt'):
+        state_for(repair_problem,boundary=[old[1]])
+
+
+def test_incoming_c10_commitment_remains_valid_during_sickness(repair_problem):
+    from restaurant_planning.optimization.c10_rules import profile
+    p,old=repair_problem
+    p['policy']=profile(p['policy'])
+    incoming=Assignment('E3',shift(START-timedelta(days=1),hour=23,length=3),'KASSE')
+    p['context'].locked=[incoming]
+    p['assignments'].append(incoming)
+    old.append(incoming)
+    state=state_for(repair_problem)
+    assert not state['boundary']
+    result=solve_replan(state)
+    assert result['metrics']['original_staff_hours']==10
+    assert incoming in result['assignments']
+    assert not audit_replan(state,result)['errors']
+
+
 def test_partial_interval_preserves_unaffected_work_and_original(repair_problem):
     p,old=repair_problem; before=deepcopy((p,old))
     state=state_for(repair_problem,protected_keys=[old[1].key])

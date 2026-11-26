@@ -5,11 +5,49 @@ import streamlit as st
 from restaurant_planning.pipeline import ROOT
 
 
+def select_scenario():
+    from restaurant_planning.optimization.scenarios import SCENARIOS
+    chosen = st.sidebar.selectbox('Planungsszenario',list(SCENARIOS),format_func=SCENARIOS.get,key='scenario_selector')
+    previous = st.session_state.get('active_scenario')
+    if previous != chosen:
+        states = st.session_state.setdefault('scenario_workspaces',{})
+        keys = ['planning_result','phase4_loaded','phase4_result']
+        if previous:
+            workspace=states.setdefault(previous,{})
+            for key in keys:
+                if key in st.session_state:
+                    workspace[key]=st.session_state[key]
+                else:
+                    workspace.pop(key,None)
+            for k in st.session_state:
+                if k.startswith('p4_'):workspace[k]=st.session_state[k]
+        for key in list(st.session_state):
+            if key in keys or key.startswith('p4_'):
+                st.session_state.pop(key,None)
+        for key,value in states.get(chosen,{}).items():
+            st.session_state[key] = value
+        st.session_state['active_scenario'] = chosen
+    st.sidebar.caption('Getrennte Plan- und Neuplanungszustände je Szenario. Originalquellen bleiben unverändert.')
+    return chosen
+
+
 def main():
-    st.set_page_config(page_title='Restaurantplanung · Phase 5', page_icon='🍽️', layout='wide')
-    st.title('Restaurantplanung · Datenbasis')
-    st.caption('Hochschulprototyp · vier Restaurants · Phase 5')
-    st.warning('Synthetische Daten: Personal, historische Beispielpläne und Bestellzahlen. Planbesetzung ist kein bestätigter optimaler Personalbedarf.')
+    st.set_page_config(page_title='Restaurantplanung | Planungsstudio', page_icon='🍽️', layout='wide')
+    st.markdown('''<style>
+    .stApp {background: #f6f8fc; color: #15283f;}
+    [data-testid="stSidebar"] {background: #eaf0f7;}
+    .block-container {padding-top: 2.2rem; max-width: 1600px;}
+    h1,h2,h3 {letter-spacing: -.025em;}
+    [data-testid="stMetric"] {background:white; border:1px solid #dce4ee;
+      padding:1.1rem; border-radius:16px; box-shadow:0 3px 12px #17314d06;}
+    .stButton button,.stDownloadButton button {border-radius:10px;}
+    [data-testid="stDataFrame"] {border-radius:12px;}
+    </style>''',unsafe_allow_html=True)
+    st.caption('OPERATIONS LAB / HOCHSCHULPROJEKT')
+    st.title('Restaurantplanung')
+    st.caption('Nachfrage verstehen. Schichten planen. Auf Ausfälle reagieren.')
+    st.sidebar.title('Planungsstudio')
+    st.sidebar.markdown('**01** Nachfrageprognose → **02** Schichtplan → **03** Neuplanung')
     path = ROOT/'data/processed/planning.sqlite'
     if not path.exists():
         st.info('Noch keine Datenbank vorhanden. Zuerst: python -m restaurant_planning.pipeline')
@@ -19,17 +57,48 @@ def main():
             def query(sql, params=()): return pd.read_sql_query(sql, db, params=params)
             branches = query('SELECT filiale_id,filialname FROM branches ORDER BY filiale_id')
             selected = st.sidebar.selectbox('Restaurant', ['Alle']+branches.filiale_id.tolist())
+            scenario_id = select_scenario()
+            from restaurant_planning.optimization.scenarios import SCENARIOS, scenario_people
+            st.caption(SCENARIOS[scenario_id]+' · vier Restaurants · synthetische Projektdaten')
             section = st.sidebar.radio('Ansicht', ['Dashboard','Mitarbeitende','Historische Schichtpläne','Bestellzahlen','Nachfrageprognose','Automatische Schichtplanung','Ausfall-Neuplanung','Evaluation','Datenqualität'])
             st.sidebar.caption('Prognose · hypothetischer Bedarf · CP-SAT-Szenarioplanung')
+            if section in ('Historische Schichtpläne','Bestellzahlen','Evaluation','Datenqualität'):
+                st.caption('Originalquellen und bisherige Auswertungen · gemeinsame Referenzbasis aller drei Szenarien. Diese Ansicht zeigt keine neu berechneten Szenariopläne.')
             if section == 'Dashboard':
+                st.subheader('Planung im Überblick')
+                a,b,c=st.columns(3)
+                a.metric('Personalbestand',199 if scenario_id=='demo199' else 173)
+                b.metric('Restaurants',4)
+                cached=st.session_state.get('planning_result')
+                c.metric('Aktueller Wochenplan','Berechnet' if cached else 'Noch offen')
+                st.info('Starten Sie mit der Nachfrageprognose oder erstellen Sie direkt einen C10-Wochenplan. Abdeckung, Kosten und Engpässe werden aus dem berechneten Plan ermittelt.')
+                st.caption('Personalbestand des gewählten Szenarios; historische Schichten und Importbericht stammen aus den unveränderten Originalquellen.')
+                from .scenario_overview import show_scenario_comparison
+                show_scenario_comparison()
                 for column, (_, branch) in zip(st.columns(max(1,len(branches))), branches.iterrows()):
                     with column:
                         st.subheader(branch.filialname)
-                        st.metric('Mitarbeitende', int(query('SELECT COUNT(*) n FROM employees WHERE stammfiliale_id=?',(branch.filiale_id,)).iloc[0,0]))
+                        count=int(query('SELECT COUNT(*) n FROM employees WHERE stammfiliale_id=?',(branch.filiale_id,)).iloc[0,0])
+                        if scenario_id!='original173':
+                            count=sum(p['attributes']['stammfiliale_id']==branch.filiale_id for p in scenario_people(scenario_id).values())
+                        st.metric('Mitarbeitende', count)
                         st.metric('Geplante Schichten', int(query("SELECT COUNT(*) n FROM historical_entries WHERE branch_id=? AND kind='shift'",(branch.filiale_id,)).iloc[0,0]))
                 st.info('Stammdaten: Stichtag 01.11.2026. Historische Schichten: November 2025 bis Oktober 2026. Rückwirkende Gültigkeit ist nicht belegt.')
                 st.dataframe(query('SELECT name AS Kennzahl,value AS Wert FROM import_summary'), hide_index=True)
             elif section == 'Mitarbeitende':
+                if scenario_id!='original173':
+                    personnel=scenario_people(scenario_id)
+                    st.subheader(SCENARIOS[scenario_id])
+                    st.caption('Angepasste synthetische Personalbasis ausschließlich für dieses Szenario. Die historischen Ansichten zeigen weiterhin Originalquellen.')
+                    people=[dict(v['attributes'],Testkraft=k.startswith('SYN_')) for k,v in personnel.items() if selected=='Alle' or v['attributes']['stammfiliale_id']==selected]
+                    search=st.text_input('Name oder ID suchen')
+                    frame=pd.DataFrame(people)
+                    if search: frame=frame[frame.astype(str).apply(lambda col:col.str.contains(search,case=False,regex=False)).any(axis=1)]
+                    st.dataframe(frame,hide_index=True)
+                    if not frame.empty:
+                        emp=st.selectbox('Mitarbeiterdetails',frame.mitarbeiter_id.tolist())
+                        st.json(personnel[emp])
+                    return
                 frame = query('SELECT * FROM employees' + (' WHERE stammfiliale_id=?' if selected != 'Alle' else ''), () if selected=='Alle' else (selected,))
                 st.subheader('Mitarbeitende und Verträge')
                 search = st.text_input('Name oder ID suchen')
@@ -94,5 +163,5 @@ def main():
                 for name in ('validation.md','validation.csv','validation.json','reconciliation.json','reconciliation_monthly.csv','reconciliation_differences.csv','pdf_pages.csv','investigation.md','investigation.csv','investigation.json'):
                     file = ROOT/'reports'/name
                     if file.exists(): st.download_button(name,file.read_bytes(),name)
-    except sqlite3.Error as error:
+    except (sqlite3.Error, OSError, ValueError) as error:
         st.error(f'Datenbank nicht lesbar: {error}. Import erneut ausführen.')

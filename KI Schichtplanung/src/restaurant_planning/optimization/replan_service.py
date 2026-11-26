@@ -103,6 +103,8 @@ def payload(state,result):
             'policy':state['problem']['policy'],
             'data_fingerprint':state['problem'].get('data_fingerprint'),
             'forecast_method':state['problem'].get('forecast_method'),
+              'scenario_id':state['problem'].get('scenario_id','legacy'),
+              'personnel_basis':state['problem'].get('personnel_basis'),
             'provenance':state['problem'].get('original_provenance',{'source':'in_memory_plan'})}
 
 

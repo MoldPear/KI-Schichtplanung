@@ -24,6 +24,32 @@ def future_frame(path,modified,days):
 def render_forecast(selected):
     st.header('Nachfrageprognose & hypothetischer Personalbedarf')
     st.warning('Kapazität und Mindestbesetzung sind hypothetische Szenarioparameter. Sie wurden nicht anhand realer Produktivitätsdaten validiert.')
+    with st.expander('Freie Wochenprognose für die Planung', expanded=True):
+        from datetime import date
+        from restaurant_planning.optimization.scenarios import forecast_week
+        tomorrow=date.today()+timedelta(days=1)
+        monday=tomorrow+timedelta(days=(-tomorrow.weekday())%7)
+        week=st.date_input('Prognosewoche (Montag)',value=monday)
+        st.caption('Die Nachfragebasis ist für beide Personalbestände identisch. Jenseits von 31 Tagen ab Modellstichtag: synthetische rekursive Extrapolation.')
+        paths=[ROOT/'models/demand_production.joblib',ROOT/'data/processed/planning.sqlite']
+        token=(str(week),tuple(p.stat().st_mtime_ns if p.exists() else None for p in paths))
+        if st.button('Wochenprognose berechnen'):
+            try:
+                if week.weekday(): raise ValueError('Bitte einen Montag wählen')
+                with st.spinner('Nachfrage für die gewählte Woche berechnen …'):
+                    frame,_,_=forecast_week(week)
+                st.session_state['weekly_forecast']=(token,frame)
+            except (ValueError,OSError) as error:
+                st.session_state.pop('weekly_forecast',None)
+                st.error(f'Wochenprognose nicht möglich: {error}')
+        cached=st.session_state.get('weekly_forecast')
+        if cached and cached[0]==token:
+            frame=cached[1]
+            if selected!='Alle': frame=frame[frame.branch_id==selected]
+            if frame.simulation_extrapolation.any(): st.warning('Simulation außerhalb des validierten Prognosehorizonts.')
+            st.line_chart(frame.pivot(index='timestamp',columns='branch_id',values='predicted_orders'))
+            st.dataframe(frame[['timestamp','branch_id','predicted_orders','open_hours','simulation_extrapolation']],hide_index=True)
+            st.download_button('Wochenprognose als CSV',frame.to_csv(index=False).encode('utf-8-sig'),f'prognose_{week}.csv','text/csv')
     artifact=ROOT/'models/demand_production.joblib'
     output=ROOT/'reports/phase2'
     if not artifact.exists() or not (output/'metadata.json').exists():

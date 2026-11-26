@@ -13,6 +13,7 @@ from restaurant_planning.optimization.replan_audit import coverage
 from restaurant_planning.optimization.replan_service import load_existing,annotated_plan,payload,write_scenario
 from restaurant_planning.optimization.reporting32 import read_assignments
 from .planning import input_revision,show_c10_metrics
+from .state import remember_result
 
 
 def compute_repair(problem,original,absences,now,protected_keys,boundary,boundary_complete,strategy='stable_v2'):
@@ -22,20 +23,28 @@ def compute_repair(problem,original,absences,now,protected_keys,boundary,boundar
 
 
 def render_replanning(selected):
-    st.header('Ausfall-Neuplanung · Phase 4')
+    owner=st.session_state.get('active_scenario','original173')
+    st.header('Krankheit & Ausfall-Neuplanung')
     st.warning('Synthetische Simulation, keine Betriebsfreigabe. Bestehende Besetzungslücken bleiben sichtbar. Rohdaten, Modelle und historische Pläne werden nicht verändert.')
-    choices=['Gespeicherter Phase-3.2-Plan']
+    choices=['Gespeicherter Phase-3.2-Plan'] if owner=='original173' else []
     cached=st.session_state.get('planning_result')
     if cached and cached[2].get('assignments'): choices.append('Aktueller Plan aus der Schichtplanung')
-    source=st.selectbox('Ausgangsplan',choices)
+    if not choices:
+        st.info('Zuerst im ausgewählten Szenario einen Schichtplan erstellen.'); return
+    source=st.selectbox('Ausgangsplan',choices,key='p4_source')
     try:
-        preview_database=cached[1].get('personnel_basis',{}).get('database') if cached and source!=choices[0] else None
+        current=source=='Aktueller Plan aus der Schichtplanung'
+        preview_database=cached[1].get('personnel_basis',{}).get('database') if cached and current else None
         revision=input_revision(preview_database)
-        if source==choices[0]:
+        if not current:
             path=ROOT/'reports/phase3_2/cp_sat/result.json'
             token=(source,revision,hashlib.sha256(path.read_bytes()).hexdigest())
         else:
             if cached[0][-1]!=revision: raise ValueError('Der aktuelle Plan ist veraltet. Bitte erneut erstellen.')
+            if cached[1].get('scenario_id'):
+                from restaurant_planning.optimization.scenarios import scenario_revision
+                if cached[0][-2]!=scenario_revision(owner):
+                    raise ValueError('Die Szenario-Eingaben wurden geändert. Bitte den Schichtplan erneut erstellen.')
             token=(source,cached[0],revision,tuple(sorted(a.key for a in cached[2]['assignments'])))
     except (OSError,ValueError) as error:
         st.session_state.pop('phase4_result',None); st.session_state.pop('phase4_loaded',None)
@@ -46,12 +55,14 @@ def render_replanning(selected):
     if st.button('Ausgangsplan laden'):
         try:
             with st.spinner('Bestehenden Plan und unveränderte Prognosebasis prüfen …'):
-                if source==choices[0]:
+                if not current:
                     with ThreadPoolExecutor(max_workers=1) as pool: problem,original=pool.submit(load_existing).result()
                 else: problem,original=cached[1],list(cached[2]['assignments'])
-            loaded=(token,problem,original); st.session_state['phase4_loaded']=loaded
+            loaded=(token,problem,original)
+            if not remember_result(st.session_state,owner,'phase4_loaded',loaded):return
             st.session_state.pop('phase4_result',None)
         except (ValueError,OSError,RuntimeError,KeyError) as error:
+            if st.session_state.get('active_scenario',owner)!=owner:return
             st.session_state.pop('phase4_loaded',None); st.session_state.pop('phase4_result',None)
             st.error(f'Ausgangsplan nicht verwendbar: {error}'); return
     if not loaded:
@@ -73,16 +84,16 @@ def render_replanning(selected):
     end_day=a.date_input('Ausfall bis Datum',value=(day+timedelta(days=1)).date(),key='p4_end_day')
     end_time=b.time_input('Ausfall bis Uhrzeit',value=datetime.min.replace(hour=12).time(),step=timedelta(minutes=15),key='p4_end_time')
     now=datetime.combine(notice_day,notice_time); begin=datetime.combine(start_day,start_time); end=datetime.combine(end_day,end_time)
-    mode=st.radio('Ausfallszenario',['Ein Personalausfall','Mehrere gleichzeitige Ausfälle'],horizontal=True)
+    mode=st.radio('Ausfallszenario',['Ein Personalausfall','Mehrere gleichzeitige Ausfälle'],horizontal=True,key='p4_mode')
     ids=sorted({a.employee for a in original if selected=='Alle' or a.shift.branch==selected})
     if not ids: st.info('Im ausgewählten Restaurant gibt es keine zugewiesenen Dienste.'); return
     def person(identifier):
         e=problem['employees'][identifier]
         return f"{identifier} · {e.attributes['vorname']} {e.attributes['nachname']} · {e.home}"
     if mode=='Ein Personalausfall':
-        selected_ids=[st.selectbox('Ausgefallene Person',ids,format_func=person)]
+        selected_ids=[st.selectbox('Ausgefallene Person',ids,format_func=person,key='p4_person')]
     else:
-        selected_ids=st.multiselect('Gleichzeitig ausgefallene Personen',ids,default=ids[:3],format_func=person)
+        selected_ids=st.multiselect('Gleichzeitig ausgefallene Personen',ids,default=ids[:3],format_func=person,key='p4_people')
     future={a.key:a for a in original if a.shift.start>now}
     promises=st.multiselect('Fest zugesagte Dienste zusätzlich schützen',sorted(future),
         format_func=lambda k:f"{future[k].employee} · {future[k].shift.start:%d.%m. %H:%M} · {future[k].role}")
@@ -120,8 +131,10 @@ def render_replanning(selected):
             with st.spinner('Zulässigen Ersatz suchen, Änderungen begrenzen und unabhängig prüfen …'):
                 with ThreadPoolExecutor(max_workers=1) as pool:
                     state,warm,result=pool.submit(compute_repair,problem,original,absent,now,promises,boundary,complete_context,strategy).result()
-            previous=(signature,state,warm,result); st.session_state['phase4_result']=previous
+            previous=(signature,state,warm,result)
+            if not remember_result(st.session_state,owner,'phase4_result',previous):return
         except (ValueError,OSError,RuntimeError,KeyError) as error:
+            if st.session_state.get('active_scenario',owner)!=owner:return
             st.session_state.pop('phase4_result',None); st.error(f'Neuplanung nicht möglich: {error}'); return
     if not previous: return
     _,state,warm,result=previous
@@ -159,10 +172,11 @@ def render_replanning(selected):
     with st.expander('Solverstatus und unabhängige Regelprüfung'):
         st.json(dict(search_strategy=result['search_scope'] if c10 else result['search_strategy'],solver_status=result['solver_status'],stages=result['stage_diagnostics'],audit=result['audit'],
                      release_blockers=result['release_blockers']))
+    export_prefix=f"{problem['scenario_id']}_{problem['start']:%Y-%m-%d}" if 'scenario_id' in problem else 'phase4'
     st.download_button('Neuplanung als JSON herunterladen',json.dumps(payload(state,result),ensure_ascii=False,indent=2),
-                       'phase4_neuplanung.json','application/json')
+                       f'{export_prefix}_neuplanung.json','application/json')
     st.download_button('Lückenvergleich als CSV herunterladen',pd.DataFrame(result['coverage']).to_csv(index=False).encode('utf-8-sig'),
-                       'phase4_luecken.csv','text/csv')
+                       f'{export_prefix}_luecken.csv','text/csv')
     if st.button('Vergleich unter reports/phase4 speichern'):
         target=ROOT/'reports/phase4'/datetime.now(timezone.utc).strftime('ui_%Y%m%dT%H%M%S%fZ')
         try:

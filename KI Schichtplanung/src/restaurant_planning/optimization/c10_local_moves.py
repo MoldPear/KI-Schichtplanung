@@ -2,6 +2,7 @@
 from collections import defaultdict,Counter
 from datetime import timedelta
 from time import perf_counter
+import logging
 from ortools.sat.python import cp_model
 from .domain import Assignment,Shift
 from .eligibility import eligibility
@@ -111,6 +112,8 @@ def move_duties(problem,chosen,branch,*,radius_hours=12,max_move_minutes=60,seco
     solver.parameters.num_search_workers=4;solver.parameters.random_seed=53
     solver.parameters.stop_after_first_solution=True
     status=solver.Solve(model);good=status in (cp_model.FEASIBLE,cp_model.OPTIMAL)
+    logging.getLogger(__name__).info('C10 duty moves %s: %s, days=%s, length=%s, candidates=%s',
+        branch,solver.StatusName(status),day_relocations,length_change_minutes,len(candidates))
     trial=fixed+[a for i,a in enumerate(candidates) if solver.Value(x[i])] if good else list(chosen)
     if good:
         issues=errors(problem,trial,check_contract=True)

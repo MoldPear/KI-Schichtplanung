@@ -1,5 +1,13 @@
 # KI-gestützte Personal- und Schichtplanung
 
+**Drei getrennte Planungsszenarien in Streamlit** – Originalbestand mit 173,
+angepasste C10-Personalversion mit 173 und erweitertes synthetisches Szenario mit
+199 Mitarbeitenden. Das Dashboard erläutert die geprüften Referenzwerte
+79,91 %, 90,56 % und 100 % für 23.–29.11.2026. Angepasstes C10 verwendet nur
+seinen vorhandenen datierten Wochenkontext; Original173 und 199 behalten die
+freie Wochenwahl. Alle drei bieten neue Planung und Krankheits-Neuplanung.
+[Bedienung, Annahmen und End-to-End-Tests](docs/dual_scenarios.md).
+
 Dieses Hochschulprojekt zeigt, wie vier Restaurants ihre Schichtplanung mit
 Python unterstützen können. Es liest Bestellungen und Personaldaten ein,
 prognostiziert die Nachfrage und erstellt daraus einen Vorschlag für einen

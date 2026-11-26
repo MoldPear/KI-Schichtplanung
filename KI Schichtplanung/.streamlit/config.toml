@@ -6,4 +6,9 @@ headless = true
 gatherUsageStats = false
 
 [theme]
+base = "light"
 primaryColor = "#147D75"
+backgroundColor = "#f6f8fc"
+secondaryBackgroundColor = "#eaf0f7"
+textColor = "#15283f"
+font = "sans serif"

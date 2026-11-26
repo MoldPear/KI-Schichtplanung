@@ -241,10 +241,11 @@ def test_import_refuses_overwrite_activation_and_bad_hash(tmp_path,versioned_dat
     with pytest.raises(ValueError,match='Hash'): import_c10(EXCEL,bad,tmp_path/'bad.sqlite',versioned_database)
 
 
-def test_streamlit_default_stays_legacy():
+def test_streamlit_legacy_remains_available_without_implicit_activation():
     from streamlit.testing.v1 import AppTest
     app=AppTest.from_file(str(ROOT/'app.py'),default_timeout=60).run()
     app.sidebar.radio[0].set_value('Automatische Schichtplanung').run()
+    next(x for x in app.selectbox if x.label=='Planungsmodus').set_value('Erweiterte Planung / bisherige Funktionen').run()
     select=next(x for x in app.selectbox if x.label=='Planungsstrategie')
     assert select.value=='Bisherige Strategie'
     select.set_value('C10 – isolierte Vorschau').run()

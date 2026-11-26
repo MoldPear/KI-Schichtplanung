@@ -45,13 +45,23 @@ def prepare_replan(problem,original,absences,now,protected_keys=(),boundary=(),b
     universe={a.key:a for a in problem['assignments']}
     if any(universe.get(a.key)!=a for a in original):
         raise ValueError('Originalplan gehört nicht zum geprüften Kandidatenraum')
-    boundary=list(boundary)+list(problem['context'].locked)
+    # Incoming commitments can already be visible rows in a freshly computed
+    # roster. Keep that one row fixed rather than counting it again as boundary.
+    # Explicitly uploaded duplicate rows remain invalid.
+    boundary=list(boundary)
+    if {a.key for a in boundary}&set(original_by_key):
+        raise ValueError('Randdienst doppelt im Originalplan')
+    commitments={a.key:a for a in problem['context'].locked}
+    for key,a in commitments.items():
+        if key in original_by_key:
+            if original_by_key[key]!=a:raise ValueError('Fester Randdienst im Originalplan verändert')
+        else:boundary.append(a)
     boundary_by_key={a.key:a for a in boundary}
     if len(boundary_by_key)!=len(boundary): raise ValueError('Doppelte Randdienste')
     if set(boundary_by_key)&set(original_by_key): raise ValueError('Randdienst doppelt im Originalplan')
     affected={a.key for a in original if effective_work(a,windows)!=a.shift.work}
     affected_branches={a.shift.branch for a in original if a.key in affected}
-    fixed={a.key:a for a in original if a.shift.start<=moment or a.key in protected_keys or a.key in affected
+    fixed={a.key:a for a in original if a.shift.start<=moment or a.key in commitments or a.key in protected_keys or a.key in affected
            or a.shift.branch not in affected_branches}
     if problem['policy'].get('strategy')=='c10_v1':
         fixed.update({a.key:a for a in original if problem['employees'][a.employee].attributes.get('arbeit_auf_abruf')=='Ja'})

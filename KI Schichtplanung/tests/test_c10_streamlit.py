@@ -25,6 +25,8 @@ def preview(monkeypatch):
     run(app)
     widget(app.radio, 'Ansicht').set_value('Automatische Schichtplanung')
     run(app)
+    widget(app.selectbox, 'Planungsmodus').select('Erweiterte Planung / bisherige Funktionen')
+    run(app)
     strategy = widget(app.selectbox, 'Planungsstrategie')
     assert strategy.value == 'Bisherige Strategie'
     strategy.select('C10 – isolierte Vorschau')

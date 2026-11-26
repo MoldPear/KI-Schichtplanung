@@ -142,12 +142,20 @@ def week_rows(problem,result):
             day=problem['start'].date()+timedelta(days=d)
             duties=[]
             for a in sorted(items,key=lambda a:a.shift.start):
-                if a.shift.start.date()!=day: continue
+                if a.shift.start.date()!=day:
+                    if d==0 and a.shift.start<problem['start']<a.shift.end:
+                        s=a.shift
+                        duties.append(f"{s.start:%d.%m. %H:%M}–{s.end:%d.%m. %H:%M} {a.role} [{s.branch}]; eingehender Randdienst")
+                    continue
                 s=a.shift; suffix=' (+1)' if s.end.date()>day else ''
                 pause=sum((b-a).total_seconds()/60 for a,b in s.breaks)
                 duties.append(f"{s.start:%H:%M}–{s.end:%H:%M}{suffix} {a.role} [{s.branch}]; Pause {pause:g} min")
             row[f'{label} {day:%d.%m.}']='\n'.join(duties) or '—'
         row['Netto-Stunden']=sum(a.shift.minutes for a in items)/60
+        if problem.get('scenario_id'):
+            from .c10_rules import footprint
+            row['Netto-Stunden']=sum(n for a in items for day,n in footprint(a).items()
+                                    if problem['start'].date()<=day<problem['end'].date())/60
         rows.append(row)
     return rows
 

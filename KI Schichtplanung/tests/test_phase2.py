@@ -154,13 +154,13 @@ def test_new_ui_capacity_and_future_dates():
     app=AppTest.from_file(str(ROOT/'app.py'),default_timeout=60).run()
     app.sidebar.radio[0].set_value('Nachfrageprognose').run()
     assert not app.exception and not app.error
-    assert len(app.number_input)==2 and len(app.date_input)==2
+    assert len(app.number_input)==2 and len(app.date_input)==3
     app.sidebar.selectbox[0].set_value('F02').run()
     app.number_input[0].set_value(10.0).run()
     assert not app.exception and not app.error
-    app.date_input[0].set_value(date(2026,11,29))
-    app.date_input[1].set_value(date(2026,12,1)).run()
+    next(x for x in app.date_input if x.label=='Prognose ab').set_value(date(2026,11,29))
+    next(x for x in app.date_input if x.label=='Prognose bis einschließlich').set_value(date(2026,12,1)).run()
     assert not app.exception and not app.error
-    app.date_input[0].set_value(date(2026,11,10))
-    app.date_input[1].set_value(date(2026,11,1)).run()
+    next(x for x in app.date_input if x.label=='Prognose ab').set_value(date(2026,11,10))
+    next(x for x in app.date_input if x.label=='Prognose bis einschließlich').set_value(date(2026,11,1)).run()
     assert not app.exception and app.error
