@@ -1,4 +1,5 @@
 """Reproduzierbare Ursachenanalyse; keine Freigaben oder Rohdatenänderungen."""
+from restaurant_planning.paths import planning_database
 from collections import Counter,defaultdict
 from datetime import datetime,timedelta,time
 from pathlib import Path
@@ -221,7 +222,7 @@ def run(output=None):
     fit_rows=template_fit(problem)
     write_table(directory/'template_fit.csv',fit_rows)
     # Explizite Quellbelege der Öffnungszeiten, fehlender Wochentage und Grenzen.
-    with sqlite3.connect(ROOT/'data/processed/planning.sqlite') as db:
+    with sqlite3.connect(planning_database()) as db:
         opening_sources=[dict(source_path=r[0],source_kind=r[1],sheet='FILIALEN_ANNAHMEN',**json.loads(r[2])) for r in db.execute(
             "SELECT s.path,s.kind,r.attributes FROM reference_data r JOIN sources s ON s.id=r.source_id WHERE r.category='FILIALEN_ANNAHMEN'")]
         definitions=[json.loads(r[0]) for r in db.execute("SELECT attributes FROM reference_data WHERE category='Datenwörterbuch'")]

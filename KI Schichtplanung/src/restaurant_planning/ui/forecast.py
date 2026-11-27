@@ -1,4 +1,5 @@
 """Phase-2-Oberfläche ohne Training während einer Browseranfrage."""
+from restaurant_planning.paths import planning_database
 from datetime import timedelta
 import json
 import joblib
@@ -31,7 +32,7 @@ def render_forecast(selected):
         monday=tomorrow+timedelta(days=(-tomorrow.weekday())%7)
         week=st.date_input('Prognosewoche (Montag)',value=monday)
         st.caption('Die Nachfragebasis ist für beide Personalbestände identisch. Jenseits von 31 Tagen ab Modellstichtag: synthetische rekursive Extrapolation.')
-        paths=[ROOT/'models/demand_production.joblib',ROOT/'data/processed/planning.sqlite']
+        paths=[ROOT/'models/demand_production.joblib',planning_database()]
         token=(str(week),tuple(p.stat().st_mtime_ns if p.exists() else None for p in paths))
         if st.button('Wochenprognose berechnen'):
             try:
@@ -53,11 +54,11 @@ def render_forecast(selected):
     artifact=ROOT/'models/demand_production.joblib'
     output=ROOT/'reports/phase2'
     if not artifact.exists() or not (output/'metadata.json').exists():
-        st.info('Zuerst trainieren: python -m restaurant_planning.forecasting.training')
+        st.info('Demo-Dateien fehlen. Bitte den vollständigen Repository-Stand beziehen; siehe README.')
         return
     try:
         bundle=load_bundle(str(artifact),artifact.stat().st_mtime_ns)
-        current,schedule=load_data(ROOT/'data/processed/planning.sqlite')
+        current,schedule=load_data(planning_database())
         if fingerprint(current,schedule)!=bundle['data_fingerprint']:
             st.error('Datenbasis seit dem Training verändert. Modell und Evaluation erneut erstellen.'); return
         meta=json.loads((output/'metadata.json').read_text(encoding='utf-8'))

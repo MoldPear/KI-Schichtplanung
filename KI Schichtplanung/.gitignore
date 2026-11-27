@@ -7,8 +7,17 @@
 /data/processed/
 /data/backups/
 
-# Trainierte Modelle und automatisch erzeugte Ergebnisdateien
-/models/
+# Nur die kuratierten synthetischen Demo-Eingaben freigeben.
+/data/demo/*
+!/data/demo/planning.sqlite
+!/data/demo/c10.sqlite
+!/data/demo/manifest.json
+!/data/demo/README.md
+
+# Nur die zwei geprueften RF-Artefakte veroeffentlichen; weitere Modelle bleiben lokal.
+/models/*
+!/models/demand_production.joblib
+!/models/demand_evaluation.joblib
 /reports/*
 
 # Kuratierte, datenarme Dokumentation darf versioniert werden.
@@ -83,3 +92,44 @@
 # Grosse Solverausgaben niemals durch spaetere Ausnahmen freigeben.
 /experiments/**/solver_output.pkl
 /experiments/**/generated_input_candidates.pkl
+
+# Explizite Demo-Auswertungen fuer saemtliche Streamlit-Ansichten.
+!/reports/phase2/
+!/reports/phase2/analysis/
+!/reports/phase5/
+!/reports/phase5/evaluation_20261118/
+!/reports/phase3_2/
+!/reports/phase3_2/cp_sat/
+
+/reports/phase2/**/*
+!/reports/phase2/analysis/
+/reports/phase5/**/*
+!/reports/phase5/evaluation_20261118/
+/reports/phase3_2/**/*
+!/reports/phase3_2/cp_sat/
+!/reports/phase2/metadata.json
+!/reports/phase2/metrics.csv
+!/reports/phase2/evaluation_predictions.csv
+!/reports/phase2/feature_importance.csv
+!/reports/phase2/staffing_vs_historical_plan.csv
+!/reports/phase2/analysis/demand_analysis.png
+!/reports/phase2/analysis/restaurants.csv
+!/reports/phase2/analysis/weekend.csv
+!/reports/phase2/analysis/monthly.csv
+!/reports/phase2/analysis/weekday_hour.csv
+!/reports/phase2/analysis/peaks.csv
+!/reports/phase2/analysis/quality.json
+!/reports/phase5/evaluation_20261118/manifest.json
+!/reports/phase5/evaluation_20261118/forecast_comparison.csv
+!/reports/phase5/evaluation_20261118/planning_summary.csv
+!/reports/phase5/evaluation_20261118/illness_summary.csv
+!/reports/phase5/evaluation_20261118/illness_runs.csv
+!/reports/phase5/evaluation_20261118/quality_assurance.json
+!/reports/phase5/evaluation_20261118/forecast_errors.png
+!/reports/phase5/evaluation_20261118/planning_coverage.png
+!/reports/phase5/evaluation_20261118/illness_restoration.png
+!/reports/phase5/evaluation_20261118/runtime.png
+!/reports/phase5/evaluation_20261118/report.md
+!/reports/phase5/evaluation_20261118/planning_runs.csv
+!/reports/phase5/evaluation_20261118/planning_runtime.csv
+!/reports/phase3_2/cp_sat/result.json

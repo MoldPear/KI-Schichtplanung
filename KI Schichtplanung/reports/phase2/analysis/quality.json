@@ -1,0 +1,12 @@
+{
+  "rows": 8760,
+  "missing_values": 0,
+  "duplicate_windows": 0,
+  "negative_orders": 0,
+  "orders_while_closed": 0,
+  "closed_windows": 365,
+  "min_orders": 0,
+  "max_orders": 356,
+  "p99": 289.0,
+  "note": "Vollständiges 4h-Raster bei Datenladung geprüft. 99%-Quantil und Spitzen sind deskriptiv, keine bestätigten Ausreißerfehler. Keine extern validierte obere Bestellgrenze vorhanden."
+}

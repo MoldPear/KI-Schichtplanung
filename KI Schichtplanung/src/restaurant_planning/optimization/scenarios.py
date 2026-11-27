@@ -1,4 +1,5 @@
 """Independent scenario inputs. No solved roster or mutable database is loaded."""
+from restaurant_planning.paths import planning_database, c10_database
 import copy
 import hashlib
 import json
@@ -24,7 +25,7 @@ SCENARIOS = {'original173': 'Originaler Personalbestand · 173 Mitarbeitende',
              'c10_173': 'Angepasstes C10 · 173 Mitarbeitende',
              'demo199': 'Synthetischer Demo-Modus · 199 Mitarbeitende'}
 REFERENCE = ROOT / 'experiments/controlled_20261119'
-DATABASE = REFERENCE / 'integration_20261121/run_final_30s/c10_test.sqlite'
+DATABASE = c10_database()
 DEMO = ROOT / 'config/demo199.json'
 C10_CONTEXT = REFERENCE / 'reusable_weeks/context_23.json'
 
@@ -49,7 +50,7 @@ def scenario_revision(scenario_id):
 
 def forecast_week(start, method='random_forest'):
     """Recurse without observed target values; label extrapolation beyond 31 days."""
-    data, schedule = load_data(ROOT / 'data/processed/planning.sqlite')
+    data, schedule = load_data(planning_database())
     bundle = joblib.load(ROOT / 'models/demand_production.joblib')
     if fingerprint(data, schedule) != bundle['data_fingerprint']:
         raise ValueError('Prognosemodell ist veraltet; erneut trainieren')
@@ -131,7 +132,7 @@ def prepare_scenario(start, scenario_id, *, method='random_forest', capacity=6.,
     else:
         # Main scenario means the actual original tables, not the 96 modified
         # qualification/consent records of the optional C10 personnel preview.
-        employees = load_employees(ROOT/'data/processed/planning.sqlite')
+        employees = load_employees(planning_database())
         context = PlanningContext()
         adjacent = []
     predicted, schedule, data_hash = forecast_week(start, method)
@@ -151,8 +152,8 @@ def prepare_scenario(start, scenario_id, *, method='random_forest', capacity=6.,
                    original_provenance=dict(source='fresh_c10_scenario',scenario_id=scenario_id,
                                             scenario_inputs_sha256=hashlib.sha256(DEMO.read_bytes()).hexdigest() if scenario_id=='demo199' else None),
                    data_fingerprint=data_hash, personnel_basis=dict(name=SCENARIOS[scenario_id],
-                   effective_from=str(start.date()), database=str(ROOT/'data/processed/planning.sqlite'),
-                   personnel_source=str(DEMO if scenario_id=='demo199' else ROOT/'data/processed/planning.sqlite'), personnel_count=len(employees),
+                   effective_from=str(start.date()), database=str(planning_database()),
+                   personnel_source=str(DEMO if scenario_id=='demo199' else planning_database()), personnel_count=len(employees),
                    reserve_hours=sum(a.shift.minutes for a in context.reserve)/60,
                    boundary_complete=False, activated=False, template_week=doc['reference_week'],
                    extrapolation=bool(predicted.simulation_extrapolation.any())))

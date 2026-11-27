@@ -1,3 +1,4 @@
+from restaurant_planning.paths import planning_database
 import json
 import sqlite3
 import pandas as pd
@@ -48,9 +49,9 @@ def main():
     st.caption('Nachfrage verstehen. Schichten planen. Auf Ausfälle reagieren.')
     st.sidebar.title('Planungsstudio')
     st.sidebar.markdown('**01** Nachfrageprognose → **02** Schichtplan → **03** Neuplanung')
-    path = ROOT/'data/processed/planning.sqlite'
+    path = planning_database()
     if not path.exists():
-        st.info('Noch keine Datenbank vorhanden. Zuerst: python -m restaurant_planning.pipeline')
+        st.info('Demo-Datenbank fehlt. Bitte den vollständigen Repository-Stand beziehen; siehe README.')
         st.stop()
     try:
         with sqlite3.connect(f'{path.as_uri()}?mode=ro', uri=True) as db:
@@ -145,6 +146,10 @@ def main():
                 render_evaluation(selected)
             else:
                 st.subheader('Datenqualitätsbericht')
+                if path == ROOT/'data/demo/planning.sqlite':
+                    st.info('Die Demo enthält normalisierte synthetische Daten. Rohimport-Zeilen, '
+                            'Fehlerprotokolle und PDF-Prüfseiten sind nicht enthalten. Leere Tabellen '
+                            'in dieser Ansicht sind kein Nachweis eines fehlerfreien Originalimports.')
                 st.dataframe(query('SELECT severity,code,COUNT(*) Anzahl FROM issues GROUP BY severity,code'),hide_index=True)
                 level = st.selectbox('Schweregrad', ['Alle','error','warning','info'])
                 st.dataframe(query('SELECT * FROM issues'+(' WHERE severity=?' if level!='Alle' else ''),() if level=='Alle' else (level,)),hide_index=True)

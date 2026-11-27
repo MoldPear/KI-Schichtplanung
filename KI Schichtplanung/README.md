@@ -67,10 +67,14 @@ Excel ist die maßgebliche historische Schichtquelle. Dieselben Schichten in den
 PDFs werden nicht noch einmal als zusätzliche Schichten gezählt. Historische
 Pläne sind keine bestätigten Beispiele für eine optimale Besetzung.
 
-Rohdaten, Datenbank, trainierte Modelle und vollständige Laufartefakte werden
-nicht mit Git veröffentlicht. Ein Git-Clone allein enthält diese lokalen
-Dateien daher nicht. Sie müssen aus dem bereitgestellten Datenbestand ergänzt
-werden. Die Quellen werden weder erfunden noch zum Bestehen der Tests verändert.
+Für die Streamlit-Demo sind diese Rohdateien nicht erforderlich. Der vorbereitete
+Repository-Stand enthält zwei vorhandene trainierte Modelle, normalisierte
+synthetische Daten unter `data/demo/` und ausgewählte Berichte für die Oberfläche.
+Details und Prüfsummen: [Demo-Dateien](data/demo/README.md).
+Drei synthetische Excel-Quelldateien sind bereits versioniert und bleiben
+unverändert. Die zusätzlichen PDF-/ZIP-Quellen, vollständigen Importdatenbanken
+und Laufarchive bleiben lokal und werden nur für Import-Reproduktion und
+historische Integrationstests benötigt.
 
 ## Modell und Bedarf
 
@@ -137,31 +141,61 @@ zusätzlich Schnittstellen und Datenprüfungen; sie sind keine Caches.
 
 ## Programm starten
 
-Die Befehle werden in PowerShell im Ordner `KI Schichtplanung` ausgeführt.
-Das Projekt benötigt Python ab Version 3.11; der vorhandene Stand wurde mit
-Python 3.12 ausgeführt.
+Für Gruppenmitglieder wird **Python 3.12 (64 Bit)** empfohlen; damit wurde
+die separate Clone-Umgebung geprüft. Internetzugang wird einmal zur Installation
+der Python-Pakete benötigt. Ein GitHub-Clone des **veröffentlichten neuen Stands**
+enthält danach alle Eingaben für die Streamlit-Demo. Kein Import, kein Training,
+kein Git LFS und kein manuelles Kopieren privater Dateien ist nötig.
 
-Falls noch keine Umgebung vorhanden ist:
+PowerShell, zunächst in einem beliebigen übergeordneten Ordner:
 
 ```powershell
-python -m venv .venv
+git clone https://github.com/MoldPear/KI-Schichtplanung.git
+cd "KI-Schichtplanung/KI Schichtplanung"
+py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements-lock.txt
 .\.venv\Scripts\python.exe -m pip install -e ".[test]"
-```
-
-Die letzte Zeile installiert das eigene Projekt und seine Testabhängigkeiten.
-Sie erneuert auch die automatisch erzeugten Paketmetadaten. Die vorhandene
-Umgebung muss für den normalen Start nicht neu installiert werden.
-
-Wenn die lokale Datenbank und die Modelle bereits vorhanden sind:
-
-```powershell
+.\.venv\Scripts\python.exe -m pip check
 .\.venv\Scripts\python.exe -m streamlit run app.py --server.address 127.0.0.1
 ```
 
-Anschließend die angezeigte lokale Adresse öffnen, normalerweise
-`http://127.0.0.1:8501`. Alternativ startet `scripts/start_app.ps1` die Oberfläche.
-Beenden: `Strg+C` im Startterminal.
+Falls `py` nicht vorhanden ist, für die venv-Erstellung `python -m venv .venv`
+mit einem Python-3.12-Interpreter verwenden. Eine Aktivierung der Umgebung und
+Änderungen an der PowerShell-Ausführungsrichtlinie sind nicht erforderlich.
+Unter macOS/Linux heißen die entsprechenden Programme `python3.12` und
+`.venv/bin/python`; diese Plattformen wurden hier nicht separat ausgeführt.
+
+Anschließend `http://127.0.0.1:8501` öffnen. Alternativ startet
+`scripts/start_app.ps1` die bereits installierte Umgebung. Beenden: `Strg+C`.
+Der Projektpfad darf Leerzeichen enthalten. Nach Verschieben des Repositories
+die virtuelle Umgebung neu erstellen und das Paket erneut installieren.
+
+Die Seitenleiste bietet **Original173**, **Angepasstes C10** und **Demo199**.
+Für den dokumentierten Vergleich die Ansicht **Automatische Schichtplanung**
+öffnen und die Testwoche mit simuliertem Planungszeitpunkt verwenden:
+
+- **Original173:** unveränderte synthetische Personalprofile; Woche 23.–29.11.2026
+  wählen. Die freie Wahl zukünftiger Montage bleibt verfügbar.
+- **Angepasstes C10:** vorhandene angepasste Personalversion mit 173 Personen;
+  Woche 23.–29.11.2026 und deren bestätigter Kontext sind fest vorgegeben.
+- **Demo199:** erweiterte synthetische Personalbasis mit 26 zusätzlichen
+  Testkräften; Testwoche ist vorbelegt, andere Montage sind auswählbar.
+
+**Schichtplan erstellen** berechnet einen neuen Plan. Original173 und C10 können
+mehrere Minuten benötigen; der vorhandene vollständige 199er-Testlauf benötigte
+allein für die Planung rund 25 Minuten. Je nach PC kann es länger dauern.
+Danach lassen sich Excel exportieren und unter **Ausfall-Neuplanung**
+der aktuelle Plan laden, ein Ausfall angeben und Ersatz suchen. Die dokumentierten
+Deckungswerte sind Referenzmessungen; ein neuer Lauf kann abweichen. Teilpläne
+mit offenen Stellen werden ausdrücklich ausgewiesen. Die Ansichten für Historie,
+Bestellzahlen und gespeicherte Evaluation sind eine gemeinsame Referenzbasis.
+
+Die Anwendung bevorzugt vorhandene lokale Importdatenbanken und verwendet
+sonst `data/demo/planning.sqlite` und `data/demo/c10.sqlite`. In einem frischen
+Clone wird automatisch die Demo gewählt. Die gespeicherten Modelle sind an
+`scikit-learn==1.9.1` gebunden; deshalb zuerst die Versionsliste installieren.
+Bei fehlenden Demo-Dateien den vollständigen veröffentlichten Stand beziehen;
+Neutraining ist keine Voraussetzung für den Start.
 
 ## Daten und Ergebnisse neu erzeugen
 
@@ -190,6 +224,24 @@ nach der autorisierten Testwartung darf dieser alte Austauschbericht nicht
 einfach über den aktuellen Stand neu geschrieben werden.
 
 ## Tests ausführen
+
+Der folgende Smoke-Test benötigt ausschließlich die Demo-Dateien und prüft
+beide Modelle, Eingabeaufbau aller drei Szenarien, sämtliche Streamlit-Ansichten
+und das Laden des gespeicherten Beispielplans:
+
+```powershell
+.\.venv\Scripts\python.exe -m pytest -q tests/test_clone_demo.py tests/test_git_hygiene.py
+```
+
+Ein vollständiger Bedienablauf mit echten Planberechnungen, Excel-Export,
+Krankheits-Neuplanung und unabhängigen Prüfungen für alle drei Szenarien:
+
+```powershell
+.\.venv\Scripts\python.exe -m pytest -q tests/test_dual_scenarios_e2e.py
+```
+
+Für diesen vollständigen Lauf ungefähr eine halbe Stunde oder mehr einplanen.
+Für die gesamte historische Testsuite:
 
 ```powershell
 .\.venv\Scripts\python.exe -m pytest -q
@@ -270,10 +322,18 @@ Modelle und Berichte bleiben erhalten.
 
 ## Was gehört in Git?
 
-Quellcode, Konfigurationen, Tests, Skripte und Dokumentation können versioniert
-werden. Lokale Rohdaten, Datenbank, Modelle, generierte Berichte, vollständige
-Backups, Caches und Geheimnisdateien werden ausgeschlossen. Unter `reports/`
-bleiben die bewusst gepflegten Dateien `README.md` und `test_results.md` sichtbar.
+Quellcode, Konfigurationen, Tests, Skripte und Dokumentation sowie die vier
+benannten Demo-/Modell-Binärdateien werden mit normalem Git versioniert.
+Die größte neue Datei ist etwa 13,2 MB groß; Git LFS ist nicht nötig.
+Ausgewählte Phase-2-/Phase-5-Ansichtsdateien und der Phase-3.2-Beispielplan
+sind ausdrücklich in `.gitignore` freigegeben. Alle benötigten Dateien müssen
+in einer späteren Veröffentlichung gemeinsam enthalten sein.
+Weitere lokale Rohdaten, vollständige Importdatenbanken, weitere Modelle und
+Berichte, Backups, Caches und Geheimnisdateien bleiben ausgeschlossen. Die drei
+bereits versionierten synthetischen Excel-Quellen sind weiterhin im Git-Index;
+`.gitignore` entfernt sie nicht rückwirkend. Es wurden keine zusätzlichen
+Original-Rohdateien für diese Änderung freigegeben.
+Der [Clone-Prüfbericht](docs/clone_readiness.md) dokumentiert den geprüften Stand.
 
 Bereits früher erfasste Dateien werden durch eine `.gitignore` nicht automatisch
 aus der Versionsverwaltung genommen. Ein Entfernen aus dem Git-Index lässt die

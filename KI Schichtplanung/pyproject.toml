@@ -7,7 +7,7 @@ name = "restaurant-planning"
 version = "0.1.0"
 description = "Restaurantplanung: Datenimport, Nachfrageprognose und CP-SAT-Szenarien"
 requires-python = ">=3.11"
-dependencies = ["pandas>=2.2,<4", "openpyxl>=3.1,<4", "PyMuPDF>=1.24,<3", "streamlit>=1.40,<2", "tzdata>=2024.1", "scikit-learn>=1.5,<2", "scipy>=1.9,<2", "matplotlib>=3.9,<4", "joblib>=1.4,<2", "ortools>=9.10,<10"]
+dependencies = ["pandas>=2.2,<4", "openpyxl>=3.1,<4", "PyMuPDF>=1.24,<3", "streamlit>=1.40,<2", "tzdata>=2024.1", "scikit-learn==1.9.1", "scipy>=1.9,<2", "matplotlib>=3.9,<4", "joblib>=1.4,<2", "ortools>=9.10,<10"]
 
 [project.optional-dependencies]
 test = ["pytest>=8,<10", "psutil>=5.9,<8", "threadpoolctl>=3,<4"]

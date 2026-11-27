@@ -14,8 +14,9 @@ def test_gitignore_protects_local_artifacts_and_keeps_project_files_visible():
         'data/raw/new_orders.xlsx','data/raw/nested/personnel.csv',
         'data/interim/probe','data/processed/planning.sqlite',
         'data/processed/pytest.xml','data/backups/probe/old.py',
-        'models/demand_production.joblib','models/arbitrary.bin',
-        'reports/phase2/metadata.json','reports/phase3_2/cp_sat/plan.xlsx',
+        'data/demo/unreviewed.sqlite',
+        'models/arbitrary.bin',
+        'reports/phase2/unreviewed.csv','reports/phase3_2/cp_sat/plan.xlsx',
         'reports/maintenance_tests.xml','reports/phase3_3/qa/node_modules/probe',
         '.streamlit/secrets.toml','.env','.env.production','private.key','run.log'])
     visible={'.gitignore','README.md'}
@@ -23,6 +24,9 @@ def test_gitignore_protects_local_artifacts_and_keeps_project_files_visible():
         '.gitignore','README.md','pyproject.toml','requirements-lock.txt','app.py',
         'src/restaurant_planning/__init__.py','src/restaurant_planning/ui/planning.py',
         'config/planning.json','config/reference_phase33.json','tests/test_git_hygiene.py',
+        'models/demand_production.joblib','models/demand_evaluation.joblib',
+        'data/demo/planning.sqlite','data/demo/c10.sqlite','data/demo/manifest.json',
+        'data/demo/README.md','reports/phase2/metadata.json',
         'scripts/start_app.ps1','docs/test_maintenance.md',
         'reports/README.md','reports/test_results.md','.streamlit/config.toml','.env.example'])
     # --no-index checks the rules even for the raw files historically tracked

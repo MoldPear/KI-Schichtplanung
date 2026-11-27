@@ -20,6 +20,13 @@ ein Ergebnisplan wird nicht als Startlösung eingelesen. Vorwochenbuchungen sind
 ausschließlich Randbedingungen. Die Krankheits-Neuplanung verwendet den soeben
 berechneten Plan, nicht den historischen Phase-3.2-Plan des Originals.
 
+Für einen frischen Clone liefert `data/demo/c10.sqlite` eine bereinigte Kopie
+derselben vorhandenen C10-Personalversion. Ohne lokale Importdatenbank verwendet
+Original173 `data/demo/planning.sqlite`; Demo199 liest seine zusätzliche
+Personalvorlage weiterhin aus `config/demo199.json`. Die vorhandenen trainierten
+Modelle und ausgewählte Ansichtsberichte gehören zum vorbereiteten Git-Stand.
+Installation und Start stehen in der [README](../README.md#programm-starten).
+
 Original173 und 199 behalten ihre bisherige freie Wochenwahl. Grundplan,
 Neuplanung und Parameter werden für alle drei Modi getrennt verwaltet.
 Personalansichten zeigen jeweils die ausgewählte Personalversion; historische

@@ -1,0 +1,81 @@
+{
+  "seed": 42,
+  "selected_parameters": {
+    "n_estimators": 160,
+    "max_depth": null,
+    "min_samples_leaf": 8,
+    "max_features": 1.0
+  },
+  "candidates": [
+    {
+      "parameters": {
+        "n_estimators": 160,
+        "max_depth": 16,
+        "min_samples_leaf": 3,
+        "max_features": 1.0
+      },
+      "validation_mae": 13.0318500917024
+    },
+    {
+      "parameters": {
+        "n_estimators": 160,
+        "max_depth": null,
+        "min_samples_leaf": 8,
+        "max_features": 1.0
+      },
+      "validation_mae": 12.956054620338243
+    }
+  ],
+  "data_fingerprint": "fd3a2857fd2798a17211ef39868af3f6bab2f48f3ef439faa5299804f2fe70e3",
+  "source": "synthetic",
+  "python": "3.12.14",
+  "sklearn": "1.9.1",
+  "numpy": "2.5.4",
+  "pandas": "3.1.1",
+  "split_windows": {
+    "train": 7296,
+    "validation": 720,
+    "test": 744
+  },
+  "training_feature_rows": 6624,
+  "production_feature_rows": 8088,
+  "training_target_min": "2025-11-29 00:00:00",
+  "training_target_max": "2026-08-31 20:00:00",
+  "evaluation_model_trained_until": "2026-08-31",
+  "production_model_trained_until": "2026-10-31",
+  "forecast_origin": "2026-11-01",
+  "forecast_end_exclusive": "2026-12-02",
+  "max_horizon_days": 31,
+  "protocol": "Frozen origin per month; recursive weekly lags; no observed targets inside forecast horizon; choose configuration only on September MAE; October used once for final evaluation.",
+  "features": [
+    "branch_F01",
+    "branch_F02",
+    "branch_F03",
+    "branch_F04",
+    "weekday",
+    "hour",
+    "month",
+    "day_of_month",
+    "weekend",
+    "day_of_year_sin",
+    "day_of_year_cos",
+    "scheduled_open_hours",
+    "lag_7d",
+    "lag_14d",
+    "lag_21d",
+    "lag_28d",
+    "mean_previous_4_weeks"
+  ],
+  "model_sha256": "38c85ba6589bfcc4982d151a19711872cc330323e501e6ba10da4fef3034d833",
+  "capacity_defaults": {
+    "orders_per_employee_hour": 6.0,
+    "minimum_staff": 2,
+    "validated": false
+  },
+  "plan_comparison": {
+    "windows": 744,
+    "uncertain_windows": 12,
+    "average_derived_equivalent": 6.060483870967742,
+    "average_plan_equivalent": 5.725580601092896
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "description": "Synthetic normalized demo inputs. Models copied byte-for-byte, no retraining. Raw import rows, observations, quarantine, issues and PDF audit pages omitted; source paths anonymized. Historical normalized shifts retained for UI and plan comparison.",
+  "sha256": {
+    "models/demand_evaluation.joblib": "4209c2df2c4828f7648745a04bac3d7164b5a7080969c5933b482ae796d17439",
+    "models/demand_production.joblib": "38c85ba6589bfcc4982d151a19711872cc330323e501e6ba10da4fef3034d833",
+    "data/demo/c10.sqlite": "a712dbb56c1f7ec2216742dff002fb979e8b26975302cd171b64441c6d3b5ecb",
+    "data/demo/planning.sqlite": "565327b3d3de7c327132e03c9ec8c21a9c8a9fb993de0d80f654d62b7b69241e"
+  }
+}

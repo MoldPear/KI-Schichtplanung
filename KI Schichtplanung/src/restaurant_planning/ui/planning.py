@@ -1,4 +1,5 @@
 """Interaktive Wochenplanung; keine stillen Lockerungen bei Unlösbarkeit."""
+from restaurant_planning.paths import planning_database, c10_database
 from datetime import datetime,timedelta
 from zoneinfo import ZoneInfo
 import json
@@ -16,7 +17,7 @@ from restaurant_planning.pipeline import ROOT
 from .state import remember_result
 
 REFERENCE_ROOT = ROOT / 'experiments/controlled_20261119'
-REFERENCE_DATABASE = REFERENCE_ROOT / 'integration_20261121/run_final_30s/c10_test.sqlite'
+REFERENCE_DATABASE = c10_database()
 REFERENCE_CONTEXT = REFERENCE_ROOT / 'reusable_weeks/context_23.json'
 
 
@@ -39,7 +40,7 @@ def show_c10_metrics(problem, result):
 
 def input_revision(database=None):
     """Invalidate in-memory plans after import, retraining or policy changes."""
-    paths=[ROOT/'data/processed/planning.sqlite',ROOT/'models/demand_production.joblib',ROOT/'config/planning.json']
+    paths=[planning_database(),ROOT/'models/demand_production.joblib',ROOT/'config/planning.json']
     if database: paths.append(Path(database))
     return tuple(hashlib.sha256(p.read_bytes()).hexdigest() for p in paths)
 
@@ -248,7 +249,7 @@ def render_planning(selected):
     st.caption('Die erste Berechnung kann mehrere Minuten dauern. Angepasstes C10 bleibt an seine geprüften Eingaben gebunden; Original173 und 199 behalten die freie Wochenwahl.')
     try:
         from restaurant_planning.optimization.scenarios import DATABASE
-        revision = input_revision(DATABASE if adjusted else ROOT/'data/processed/planning.sqlite')
+        revision = input_revision(DATABASE if adjusted else planning_database())
         signature = (scenario_id,str(start),method,capacity,minimum,strict,replay,scenario_revision(scenario_id),revision)
     except OSError as error:
         st.error(f'Szenario-Eingaben fehlen: {error}'); return

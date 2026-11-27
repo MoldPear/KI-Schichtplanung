@@ -1,4 +1,5 @@
 """Bestehende Pläne lesen und neue, getrennte Phase-4-Läufe dokumentieren."""
+from restaurant_planning.paths import planning_database
 from datetime import datetime,timedelta,timezone
 from pathlib import Path
 from time import perf_counter
@@ -26,7 +27,7 @@ def protected_inputs(exclude=None):
     paths=[p for name in ['data/raw','models','config','reports'] for p in (ROOT/name).rglob('*')
            if p.is_file() and 'node_modules' not in p.parts and '__pycache__' not in p.parts
            and (exclude is None or not p.is_relative_to(exclude))]
-    paths.append(ROOT/'data/processed/planning.sqlite')
+    paths.append(planning_database())
     return {p.relative_to(ROOT).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(set(paths))}
 
 

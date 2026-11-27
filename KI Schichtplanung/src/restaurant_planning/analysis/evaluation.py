@@ -1,4 +1,5 @@
 """Phase 5: repeat existing algorithms, audit exports, preserve all prior inputs."""
+from restaurant_planning.paths import planning_database
 from datetime import datetime, timezone
 from pathlib import Path
 from time import perf_counter
@@ -73,7 +74,7 @@ def evaluation_bundle(data, schedule):
 
 
 def evaluate_forecast(output, repeats):
-    data, schedule = load_data(ROOT/'data/processed/planning.sqlite')
+    data, schedule = load_data(planning_database())
     bundle, metadata = evaluation_bundle(data, schedule)
     scores, timings, predictions = [], [], []
     for split, origin, days in [('validation', '2026-09-01', 30), ('test', '2026-10-01', 31)]:

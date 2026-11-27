@@ -10,6 +10,7 @@ import pytest
 from streamlit.testing.v1 import AppTest
 
 from restaurant_planning.pipeline import ROOT
+from restaurant_planning.paths import planning_database
 from restaurant_planning.optimization.scenarios import DATABASE, DEMO, SCENARIOS
 from restaurant_planning.optimization.c10_audit import errors, verify_rows
 from restaurant_planning.optimization.service import export_excel
@@ -52,7 +53,7 @@ def check_metrics(app, problem, result):
         assert widget(app.metric,label).value==f'{gap:.2f}'
 
 
-@pytest.mark.parametrize('scenario_id',['demo199','original173'])
+@pytest.mark.parametrize('scenario_id',['demo199','original173','c10_173'])
 def test_plan_sickness_and_scenario_isolation(scenario_id):
     before=hashes()
     app=AppTest.from_file(str(ROOT/'app.py'))
@@ -66,9 +67,11 @@ def test_plan_sickness_and_scenario_isolation(scenario_id):
     assert not app.error
     widget(app.radio,'Ansicht').set_value('Automatische Schichtplanung')
     run(app)
-    widget(app.checkbox,'Testwoche mit simuliertem Planungszeitpunkt wiederholen').check()
+    if scenario_id != 'c10_173':
+        widget(app.checkbox,'Testwoche mit simuliertem Planungszeitpunkt wiederholen').check()
     run(app)
-    widget(app.date_input,'Wochenbeginn (Montag)').set_value(date(2026,11,23))
+    if scenario_id != 'c10_173':
+        widget(app.date_input,'Wochenbeginn (Montag)').set_value(date(2026,11,23))
     run(app)
     widget(app.button,'Schichtplan erstellen').click()
     run(app)
@@ -79,6 +82,7 @@ def test_plan_sickness_and_scenario_isolation(scenario_id):
     # This file is never an input to the application or a subsequent E2E run.
     import pickle
     diagnostic=ROOT/'.pytest_cache'/f'{scenario_id}_fresh_diagnostic.pkl'
+    diagnostic.parent.mkdir(parents=True, exist_ok=True)
     with diagnostic.open('wb') as output:
         pickle.dump((dict(problem,assignments=result.get('assignments',[])),result),output)
     assert len(problem['employees'])==(199 if scenario_id=='demo199' else 173)
@@ -92,12 +96,16 @@ def test_plan_sickness_and_scenario_isolation(scenario_id):
     assert export_excel(problem,result)[:2]==b'PK'
     if scenario_id=='demo199':
         assert sum(k.startswith('SYN_') for k in problem['employees'])==26
-    else:
+    elif scenario_id == 'original173':
         assert result['metrics']['coverage_ratio']<1
         assert not any(k.startswith('SYN_') for k in problem['employees'])
         from restaurant_planning.optimization.problem import load_employees
-        assert problem['employees']==load_employees(ROOT/'data/processed/planning.sqlite')
+        assert problem['employees']==load_employees(planning_database())
         assert not problem['context'].reserve and not problem['context'].leave_credits
+    else:
+        assert problem['personnel_basis']['name'] == 'C10'
+        assert problem['context'].reserve and problem['context'].leave_credits
+        assert not any(k.startswith('SYN_') for k in problem['employees'])
     other='original173' if scenario_id=='demo199' else 'demo199'
     widget(app.selectbox,'Planungsszenario').select(other)
     run(app)

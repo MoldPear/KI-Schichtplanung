@@ -1,4 +1,5 @@
 """Quelleninventar und nachvollziehbarer Bericht über echte Planungskonflikte."""
+from restaurant_planning.paths import planning_database
 from collections import Counter
 import json
 import sqlite3
@@ -9,8 +10,8 @@ from .domain import load_policy
 
 def document():
     output=ROOT/'reports/phase3'; output.mkdir(exist_ok=True)
-    employees=load_employees(ROOT/'data/processed/planning.sqlite')
-    with sqlite3.connect(ROOT/'data/processed/planning.sqlite') as db:
+    employees=load_employees(planning_database())
+    with sqlite3.connect(planning_database()) as db:
         rules=[json.loads(r[0]) for r in db.execute("SELECT attributes FROM reference_data WHERE category='Regeln'")]
     inventory=dict(source_rules=rules,employee_count=len(employees),
         detail_counts=dict(Counter({category:sum(len(e.details.get(category,[])) for e in employees.values()) for category in

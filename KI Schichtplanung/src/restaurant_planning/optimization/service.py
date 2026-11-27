@@ -1,4 +1,5 @@
 """Wochenplanung, unveränderliche Szenarioartefakte und Excel-Export."""
+from restaurant_planning.paths import planning_database
 from dataclasses import asdict
 from datetime import datetime,timedelta
 from pathlib import Path
@@ -55,11 +56,11 @@ def prepare(start,branches,method='random_forest',policy=None,now=None,context=N
     if start.date()<=now.astimezone(ZoneInfo('Europe/Berlin')).date(): raise ValueError('Neue Wochenpläne müssen nach dem heutigen Tag beginnen')
     if start.weekday()!=0: raise ValueError('Planungsbeginn muss ein Montag sein')
     end=start+timedelta(days=7)
-    database=Path(database or ROOT/'data/processed/planning.sqlite').resolve()
+    database=Path(database or planning_database()).resolve()
     weekly=None
     if week_document is not None:
         from .week_context import load_week
-        if policy.get('strategy')!='c10_v1' or database==(ROOT/'data/processed/planning.sqlite').resolve():
+        if policy.get('strategy')!='c10_v1' or database==(planning_database()).resolve():
             raise ValueError('Datierter Kontext benötigt eine separate C10-Personalbasis')
         weekly=load_week(database,start,branches,week_document)
     data,schedule=load_data(database)
@@ -89,7 +90,7 @@ def prepare(start,branches,method='random_forest',policy=None,now=None,context=N
     basis=None
     if policy.get('strategy')=='c10_v1':
         from .personnel_basis import version_context
-        if database==(ROOT/'data/processed/planning.sqlite').resolve(): raise ValueError('C10 benötigt eine separate Testdatenbank; keine Aktivierung')
+        if database==(planning_database()).resolve(): raise ValueError('C10 benötigt eine separate Testdatenbank; keine Aktivierung')
         supplied,basis=weekly[:2] if weekly is not None else version_context(database,start,branches)
         if weekly is not None:
             basis['week_context_sha256']=hashlib.sha256(json.dumps(week_document,sort_keys=True).encode()).hexdigest()

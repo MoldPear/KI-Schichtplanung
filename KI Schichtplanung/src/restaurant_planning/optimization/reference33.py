@@ -1,4 +1,5 @@
 """Isolierter synthetischer Phase-3.3-Test; niemals Originaldaten schreiben."""
+from restaurant_planning.paths import planning_database
 from collections import Counter
 from copy import deepcopy
 from datetime import datetime,timedelta
@@ -29,7 +30,7 @@ SCENARIO_PATH=ROOT/'config/reference_phase33.json'
 def protected_inputs():
     """Relative Prüfsummen der Quellen, Modelle, Originalprofile und Altberichte."""
     paths=list((ROOT/'data/raw').rglob('*'))+list((ROOT/'models').glob('*.joblib'))
-    paths+=[ROOT/'data/processed/planning.sqlite',ROOT/'config/planning.json',ROOT/'config/planning_phase3_original.json']
+    paths+=[planning_database(),ROOT/'config/planning.json',ROOT/'config/planning_phase3_original.json']
     paths += [p for p in (ROOT/'reports').rglob('*')
               if 'phase3_3' not in p.relative_to(ROOT/'reports').parts
               and 'node_modules' not in p.parts and '__pycache__' not in p.parts]
@@ -64,7 +65,7 @@ def prepare_reference(path=None):
     changes=[]
     # Opening deltas are against the unchanged imported assumptions.
     from restaurant_planning.forecasting.data import load_data
-    _,original_schedule=load_data((ROOT/'data/processed/planning.sqlite').resolve())
+    _,original_schedule=load_data((planning_database()).resolve())
     for branch,hours in scenario['opening_hours'].items():
         changes.append(dict(kind='opening_hours',entity=branch,before=list(original_schedule[branch]),after=hours,
                             reason='Hypothetischer Tagesbetrieb, alle sieben Tage',synthetic=True))

@@ -1,0 +1,38 @@
+{
+  "tests": {
+    "passed": 281,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 634.255,
+    "junit": "data/processed/phase5_checks_20261118/full_1/tests.xml",
+    "junit_sha256": "09ea1493019fca6833af426959fa13231f034c5fb59bcf5798af54ffa35c7bd4"
+  },
+  "process": {
+    "label": "full_1",
+    "kind": "full",
+    "exit_code": 0,
+    "timed_out": false,
+    "started_at_utc": "2026-11-18T10:15:36.934384+00:00",
+    "ended_at_utc": "2026-11-18T10:26:14.160831+00:00",
+    "elapsed_seconds": 637.2340000000004,
+    "controller_cpu_seconds": 9.28125,
+    "peak_child_rss_bytes": 813346816,
+    "max_controller_gap_seconds": 2.1090000000003783,
+    "interruption_suspected": false,
+    "input_files_unchanged": true
+  },
+  "integrity": {
+    "checked_files": 510,
+    "changed_files": [],
+    "unchanged": true
+  },
+  "benchmark_sources_unchanged": {
+    "checked_files": 79,
+    "changed_files": [],
+    "unchanged": true
+  },
+  "test_sources_unchanged": true,
+  "branch_benchmark_sources_unchanged": true,
+  "original_tests_unchanged": true
+}
