@@ -15,6 +15,7 @@ from restaurant_planning.optimization.service import prepare,export_excel,plan_r
 from restaurant_planning.optimization.solver import solve,baseline
 from restaurant_planning.pipeline import ROOT
 from .state import remember_result
+from .scenario_overview import SCENARIO_LABELS
 
 REFERENCE_ROOT = ROOT / 'experiments/controlled_20261119'
 REFERENCE_DATABASE = c10_database()
@@ -57,9 +58,12 @@ def compute_plan(start,branches,method,policy,now,scenario,database=None,week_do
 
 
 def render_legacy_planning(selected):
-    st.header('Automatische Schichtplanung')
+    st.subheader('3. Woche und Eingaben festlegen')
+    st.caption('Erweiterte Einstellungen für die Standardplanung oder eine getrennte Personalvorschau.')
     st.warning('Synthetischer Planungstest, keine rechtlich freigegebene Einsatzplanung. Kapazität und Rollenbesetzung sind Szenarioannahmen. Fehlende Bestätigungen werden nicht erfunden.')
-    strategy=st.selectbox('Planungsstrategie',['Bisherige Strategie','C10 – isolierte Vorschau'])
+    strategy=st.selectbox('Planungsstrategie',['Bisherige Strategie','C10 – isolierte Vorschau'],
+                          format_func=lambda value: 'Standardplanung' if value=='Bisherige Strategie' else 'Angepasste Personaldaten separat testen (C10)',
+                          help='Die separate Vorschau benötigt eine eigene Testdatenbank und bestätigte Wochenangaben.')
     database=None; replay=False; week_bytes=None
     if strategy!='Bisherige Strategie':
         st.info('C10-Vorschau: keine Aktivierung der produktiven Datenbasis. 173 Mitarbeitende, getrennte Personalversion und gehaltene Reserve.')
@@ -114,11 +118,15 @@ def render_legacy_planning(selected):
         restaurant='Alle vier Restaurants'
         method='random_forest'
     else:
-        method=st.selectbox('Bedarfsmethode',['random_forest','historical_mean'],format_func=lambda value:'Random Forest' if value=='random_forest' else 'Historischer Durchschnitt')
+        method=st.selectbox('Bedarfsmethode',['random_forest','historical_mean'],format_func=lambda value:'Modellprognose (Random Forest)' if value=='random_forest' else 'Historischer Durchschnitt',
+                            help='Verfahren zur Schätzung der erwarteten Bestellungen. Daraus wird der Personalbedarf berechnet.')
     a,b=st.columns(2)
-    capacity=a.selectbox('Bestellungen pro Mitarbeiterstunde',[5,6,7,8],index=1)
-    minimum=b.number_input('Verbindliche Mindestbesetzung (Szenario)',min_value=2,value=2,step=1)
-    strict=st.checkbox('Vertragliche Wochen-Untergrenzen zwingend erreichen',value=False)
+    capacity=a.selectbox('Bestellungen pro Mitarbeiterstunde',[5,6,7,8],index=1,
+                         help='Annahme: Wie viele Bestellungen bearbeitet eine Person pro Arbeitsstunde? Ein kleinerer Wert erhöht den errechneten Personalbedarf.')
+    minimum=b.number_input('Verbindliche Mindestbesetzung (Szenario)',min_value=2,value=2,step=1,
+                           help='Mindestens benötigte Personen je geöffnetem Restaurant und Zeitabschnitt.')
+    strict=st.checkbox('Vertragliche Wochen-Untergrenzen zwingend erreichen',value=False,
+                       help='Wenn aktiviert, muss jede Person ihre vertragliche Mindeststundenzahl erreichen. Das kann eine Lösung verhindern.')
     st.caption('Standard: Vertragsstunden sind Sollziele, Obergrenzen bleiben zwingend. Unterplanung wird ausgewiesen. Strenger Modus kann aufgrund der Datenlage unlösbar sein.')
     with st.expander('Regelprofil und Einschränkungen'):
         shown=load_policy()
@@ -140,6 +148,9 @@ def render_legacy_planning(selected):
         st.session_state.pop('planning_result',None)
         st.info('Datenbasis oder Modell fehlt. Zuerst Import und Training ausführen.'); return
     signature=(restaurant,str(start),method,float(capacity),int(minimum),strict,test_enabled,test_json,strategy,database,replay,hashlib.sha256(week_bytes or b'').hexdigest(),revision)
+    st.divider()
+    st.subheader('4. Planung starten')
+    st.caption('Die Berechnung verwendet die oben gewählten Eingaben und kann mehrere Minuten dauern.')
     if st.button('Schichtplan erstellen',type='primary'):
         try:
             policy=load_policy(); policy['orders_per_employee_hour']=float(capacity); policy['minimum_staff']=int(minimum); policy['enforce_contract_minimum']=strict
@@ -147,7 +158,7 @@ def render_legacy_planning(selected):
                 from restaurant_planning.optimization.c10_rules import profile
                 policy=profile(policy)
             branches=['F01','F02','F03','F04'] if restaurant=='Alle vier Restaurants' else [restaurant]
-            with st.spinner('Kandidaten prüfen, CP-SAT lösen und Baseline vergleichen …'):
+            with st.spinner('Schichtplan berechnen und mit einem Vergleichsplan prüfen …'):
                 scenario=json.loads(test_json) if test_enabled else None
                 with ThreadPoolExecutor(max_workers=1,thread_name_prefix='restaurant-planner') as executor:
                     problem,result,reference=executor.submit(compute_plan,start,branches,method,policy,now,scenario,database,document if database else None).result()
@@ -196,57 +207,78 @@ def render_legacy_planning(selected):
 
 
 def render_planning(selected):
-    from restaurant_planning.optimization.scenarios import SCENARIOS, compute_scenario, scenario_revision
+    from restaurant_planning.optimization.scenarios import compute_scenario, scenario_revision
     scenario_id = st.session_state.get('active_scenario', 'original173')
     preferences=st.session_state.setdefault('scenario_preferences',{}).setdefault(scenario_id,{})
     modes=['C10 · automatische Wochenplanung', 'Erweiterte Planung / bisherige Funktionen']
-    mode = st.selectbox('Planungsmodus',modes,index=modes.index(preferences.get('mode',modes[0])),key=f'{scenario_id}_mode')
+    mode_labels = {modes[0]: 'Automatische Wochenplanung', modes[1]: 'Erweiterte Planung (Original173)'}
+    with st.container(border=True):
+        st.subheader('2. Planungsmodus wählen')
+        st.caption('Der Modus legt fest, welche Planungsfunktion Sie nutzen möchten. Die gewählte Datenbasis bleibt oben sichtbar.')
+        mode = st.selectbox('Planungsmodus',modes,index=modes.index(preferences.get('mode',modes[0])),
+                            key=f'{scenario_id}_mode',format_func=mode_labels.get,
+                            help='Automatische Wochenplanung: einen neuen Plan für das gewählte Szenario berechnen. Erweiterte Planung: zusätzliche Einstellungen und eine separate Personalvorschau; verfügbar unter Original173.')
+        if mode == modes[0]:
+            st.caption(f'Neuer Wochenplan für {SCENARIO_LABELS[scenario_id]} · alle vier Restaurants.')
+        else:
+            st.caption('Zusätzliche Planungs- und Vergleichseinstellungen; nur mit dem Planungsszenario Original173 verfügbar.')
     preferences['mode']=mode
     if mode != 'C10 · automatische Wochenplanung':
         if scenario_id != 'original173':
-            st.info('Die erweiterten Import- und Vergleichsfunktionen stehen im Original-Szenario bereit.')
+            st.info('Wählen Sie oben das Planungsszenario „Original173“, um die erweiterte Planung zu nutzen. Für das aktuell gewählte Szenario steht die „Automatische Wochenplanung“ zur Verfügung.')
             return
         render_legacy_planning(selected)
         return
-    st.header('Automatische Schichtplanung')
-    st.caption(SCENARIOS[scenario_id] + ' · alle vier Restaurants · unabhängig berechneter C10-Plan')
     demo = scenario_id == 'demo199'
     adjusted = scenario_id == 'c10_173'
-    if demo:
-        st.info('Demo-Annahmen: 173 bestehende IDs mit den dokumentierten synthetischen C10-Qualifikationen und Einwilligungen + 26 Testkräfte. Dazu freiwillige Verfügbarkeiten, bezahlte Freistellung ausgeschlossener Minderjähriger, Zeitkonten, 57 h gehaltene Reserve und vier eingehende Randdienste. Diese Eingaben werden als synthetische Wochenvorlage neu datiert.')
-        with st.expander('Dokumentierte Szenarioannahmen'):
+    with st.expander('Personaldaten und Annahmen des gewählten Szenarios'):
+        if demo:
+            st.write('Demo199 ergänzt die 173 bestehenden Mitarbeitenden um 26 Testkräfte. Für den Test sind Qualifikationen, Einwilligungen und freiwillige Verfügbarkeiten angepasst. Hinzu kommen bezahlte Freistellungen für ausgeschlossene Minderjährige, Zeitkonten und 57 Stunden Personalreserve. Vier Schichten aus der Vorwoche reichen in die Planwoche hinein. Die Wochenvorlage wird auf die gewählte Woche datiert.')
             doc = json.loads((ROOT/'config/demo199.json').read_text(encoding='utf8'))
+            st.caption('Dokumentierte Vereinbarungen und Änderungen im Detail:')
             st.json(doc['agreements'])
             st.dataframe(pd.DataFrame([{k:json.dumps(v,ensure_ascii=False) if isinstance(v,(list,dict)) else str(v) for k,v in row.items()} for row in doc['changes']]), hide_index=True)
-    elif adjusted:
-        st.info('Angepasstes C10: dieselben 173 IDs, aber 96 dokumentiert veränderte Profile (Verfügbarkeit, Qualifikation, Nacht-/Wochenendfreigaben und Stundenobergrenzen). Datierter Kontext: 57 h gehaltene Reserve, 110,25 h Zeitgutschriften und bekannte Vorwoche. Keine zusätzlichen Mitarbeitenden. Die 90,56 % sind das frühere Prüfergebnis; der Button berechnet einen neuen Plan.')
-        st.caption('Dieser Modus verwendet ausschließlich die vorhandene geprüfte Woche 23.–29.11.2026. Kontext und Personalversion werden nicht auf andere Wochen übertragen.')
-    else:
-        st.info('173 Mitarbeitende aus den unveränderten Original-Stammdaten. C10 plant mit diesen tatsächlichen Qualifikationen und Verfügbarkeiten. Keine zusätzlichen Kräfte, Demo-Freigaben oder erfundenen Reserve- und Zeitbuchungen. Die bisherige separate C10-Personalvorschau bleibt unter den erweiterten Funktionen verfügbar.')
-    replay = st.checkbox('Testwoche mit simuliertem Planungszeitpunkt wiederholen',value=True if adjusted else preferences.get('replay',demo),disabled=adjusted,key=f'{scenario_id}_replay')
-    preferences['replay']=replay
-    today = datetime.now(ZoneInfo('Europe/Berlin')).date()
-    tomorrow = today+timedelta(days=1)
-    monday = tomorrow+timedelta(days=(-tomorrow.weekday())%7)
-    initial_week=preferences.get('week',datetime(2026,11,23).date() if replay else monday)
-    start = st.date_input('Wochenbeginn (Montag)', value=initial_week,
-                          min_value=datetime(2026,11,2).date() if replay else min(tomorrow,initial_week),disabled=adjusted,key=f'{scenario_id}_week',format='DD.MM.YYYY')
-    preferences['week']=start
-    if start.weekday():
-        st.error('Bitte einen Montag als Wochenbeginn wählen.'); return
-    now = datetime.combine(start-timedelta(days=5),datetime.min.time(),tzinfo=ZoneInfo('Europe/Berlin'))+timedelta(hours=12) if replay else datetime.now(ZoneInfo('Europe/Berlin'))
-    if replay: st.caption(f'Simulierter Planungszeitpunkt: {now:%d.%m.%Y %H:%M}.')
-    if not adjusted:
-        st.caption('Freie Wochenwahl. Über den validierten 31-Tage-Horizont hinaus wird die Nachfrage rekursiv aus Modellwerten extrapoliert und als Simulation gekennzeichnet. Eine 100-%-Deckung wird ausschließlich aus den tatsächlich zugewiesenen Diensten ermittelt.')
-    a,b,c = st.columns(3)
-    methods=['random_forest','historical_mean']; capacities=[5,6,7,8]
-    method = a.selectbox('Bedarfsmethode',methods,index=methods.index(preferences.get('method','random_forest')), disabled=adjusted,format_func=lambda x: 'Random Forest' if x=='random_forest' else 'Historischer Durchschnitt', key=f'{scenario_id}_method')
-    capacity = b.selectbox('Bestellungen pro Mitarbeiterstunde',capacities,index=capacities.index(preferences.get('capacity',6)),disabled=adjusted,key=f'{scenario_id}_capacity')
-    minimum = c.number_input('Verbindliche Mindestbesetzung (Szenario)', min_value=2,value=preferences.get('minimum',2),step=1,disabled=adjusted,key=f'{scenario_id}_minimum')
-    strict = st.checkbox('Vertragliche Wochen-Untergrenzen zwingend erreichen', value=preferences.get('strict',demo),disabled=adjusted,key=f'{scenario_id}_strict')
-    preferences.update(method=method,capacity=capacity,minimum=minimum,strict=strict)
-    st.caption('Obergrenzen, Qualifikationen, Pausen, Ruhezeiten und Schultagssperren gelten zwingend. Die Nachoptimierung darf Dienste auf andere Wochentage verschieben. Zeitlimits garantieren keine Vollbesetzung für jede Woche oder Parameterwahl.')
-    st.caption('Die erste Berechnung kann mehrere Minuten dauern. Angepasstes C10 bleibt an seine geprüften Eingaben gebunden; Original173 und 199 behalten die freie Wochenwahl.')
+        elif adjusted:
+            st.write('Angepasstes C10 verwendet dieselben 173 Mitarbeitenden wie Original173. Bei 96 Personen wurden Verfügbarkeiten, Qualifikationen, Freigaben für Nacht- und Wochenendarbeit oder Stundenobergrenzen angepasst. Berücksichtigt werden außerdem 57 Stunden Personalreserve, 110,25 Stunden Zeitgutschriften und bekannte Schichten der Vorwoche.')
+            st.caption('Die dokumentierte Personalabdeckung von 90,56 % stammt aus einem früheren Prüflauf. „Schichtplan erstellen“ berechnet einen neuen Plan.')
+        else:
+            st.write('Original173 verwendet die unveränderten Qualifikationen und Verfügbarkeiten der Original-Personaldaten. Zusätzliche Testkräfte, Reserve und Zeitgutschriften werden nicht ergänzt. Eine separate Vorschau mit angepassten Personaldaten ist über die erweiterte Planung erreichbar.')
+    with st.container(border=True):
+        st.subheader('3. Woche und Eingaben festlegen')
+        if adjusted:
+            st.info('Für Angepasstes C10 sind die Woche 23.–29.11.2026 und die geprüften Eingaben fest vorgegeben. Deshalb sind diese Felder gesperrt.')
+        else:
+            st.caption('Wählen Sie die Planwoche und die Annahmen für den Personalbedarf.')
+        replay = st.checkbox('Testwoche mit simuliertem Planungszeitpunkt wiederholen',value=True if adjusted else preferences.get('replay',demo),disabled=adjusted,key=f'{scenario_id}_replay',
+                             help='Für einen wiederholbaren Test wird so geplant, als wäre es fünf Tage vor dem gewählten Montag, um 12 Uhr.')
+        preferences['replay']=replay
+        today = datetime.now(ZoneInfo('Europe/Berlin')).date()
+        tomorrow = today+timedelta(days=1)
+        monday = tomorrow+timedelta(days=(-tomorrow.weekday())%7)
+        initial_week=preferences.get('week',datetime(2026,11,23).date() if replay else monday)
+        start = st.date_input('Wochenbeginn (Montag)', value=initial_week,
+                              min_value=datetime(2026,11,2).date() if replay else min(tomorrow,initial_week),disabled=adjusted,key=f'{scenario_id}_week',format='DD.MM.YYYY')
+        preferences['week']=start
+        if start.weekday():
+            st.error('Bitte einen Montag als Wochenbeginn wählen.'); return
+        now = datetime.combine(start-timedelta(days=5),datetime.min.time(),tzinfo=ZoneInfo('Europe/Berlin'))+timedelta(hours=12) if replay else datetime.now(ZoneInfo('Europe/Berlin'))
+        if replay: st.caption(f'Simulierter Planungszeitpunkt: {now:%d.%m.%Y %H:%M}.')
+        if not adjusted:
+            st.caption('Original173 und Demo199 erlauben eine freie Wochenwahl. Für Zeiträume außerhalb des geprüften Prognosezeitraums von 31 Tagen werden Modellwerte fortgeschrieben; solche Ergebnisse gelten als Simulation.')
+        st.markdown('**Annahmen zum Personalbedarf**')
+        a,b,c = st.columns(3)
+        methods=['random_forest','historical_mean']; capacities=[5,6,7,8]
+        method = a.selectbox('Bedarfsmethode',methods,index=methods.index(preferences.get('method','random_forest')), disabled=adjusted,format_func=lambda x: 'Modellprognose (Random Forest)' if x=='random_forest' else 'Historischer Durchschnitt', key=f'{scenario_id}_method',
+                             help='Verfahren zur Schätzung der erwarteten Bestellungen. Daraus wird der Personalbedarf berechnet.')
+        capacity = b.selectbox('Bestellungen pro Mitarbeiterstunde',capacities,index=capacities.index(preferences.get('capacity',6)),disabled=adjusted,key=f'{scenario_id}_capacity',
+                               help='Annahme: Wie viele Bestellungen bearbeitet eine Person pro Arbeitsstunde? Ein kleinerer Wert erhöht den errechneten Personalbedarf.')
+        minimum = c.number_input('Verbindliche Mindestbesetzung (Szenario)', min_value=2,value=preferences.get('minimum',2),step=1,disabled=adjusted,key=f'{scenario_id}_minimum',
+                                 help='Mindestens benötigte Personen je geöffnetem Restaurant und Zeitabschnitt.')
+        strict = st.checkbox('Vertragliche Wochen-Untergrenzen zwingend erreichen', value=preferences.get('strict',demo),disabled=adjusted,key=f'{scenario_id}_strict',
+                             help='Wenn aktiviert, muss jede Person ihre vertragliche Mindeststundenzahl erreichen. Andernfalls sind diese Stunden ein Planungsziel. Stundenobergrenzen gelten immer.')
+        preferences.update(method=method,capacity=capacity,minimum=minimum,strict=strict)
+        with st.expander('Welche Regeln werden berücksichtigt?'):
+            st.write('Stundenobergrenzen, Qualifikationen, Pausen, Ruhezeiten und gesperrte Schultage sind verbindlich. Bei der Verbesserung des Plans können Dienste auf andere Wochentage verschoben werden. Eine vollständige Besetzung ist nicht für jede Woche oder Eingabe garantiert.')
     try:
         from restaurant_planning.optimization.scenarios import DATABASE
         revision = input_revision(DATABASE if adjusted else planning_database())
@@ -257,9 +289,14 @@ def render_planning(selected):
     if cached and cached[0] != signature:
         st.session_state.pop('planning_result',None)
         cached = None
-    if st.button('Schichtplan erstellen',type='primary'):
+    with st.container(border=True):
+        st.subheader('4. Planung starten')
+        st.write(f'{SCENARIO_LABELS[scenario_id]} · {start:%d.%m.%Y} bis {start+timedelta(days=6):%d.%m.%Y} · alle vier Restaurants')
+        st.caption('Die Berechnung kann mehrere Minuten dauern. Anschließend sehen Sie den Wochenplan, die Personalabdeckung und mögliche Engpässe.')
+        start_planning = st.button('Schichtplan erstellen',type='primary')
+    if start_planning:
         try:
-            with st.spinner('Nachfrage prognostizieren, C10 planen und Wochentage nachoptimieren …'):
+            with st.spinner('Nachfrage schätzen, Schichtplan berechnen und Besetzung verbessern …'):
                 with ThreadPoolExecutor(max_workers=1) as executor:
                     problem,result,reference = executor.submit(compute_scenario,start,scenario_id,method=method,capacity=capacity,minimum=minimum,strict=strict,now=now).result()
             cached = (signature,problem,result,reference)
@@ -269,10 +306,10 @@ def render_planning(selected):
             st.session_state.pop('planning_result',None)
             st.error(f'Planung nicht möglich: {error}'); return
     if not cached:
-        st.info('Woche und Parameter wählen, anschließend Schichtplan erstellen.'); return
+        st.caption('Es wurde noch kein Plan für diese Eingaben berechnet. Starten Sie die Berechnung mit „Schichtplan erstellen“.'); return
     _,problem,result,reference = cached
     if problem['personnel_basis']['extrapolation']:
-        st.warning('Nachfrage außerhalb des validierten 31-Tage-Horizonts: rekursive synthetische Extrapolation, keine validierte Zukunftsprognose.')
+        st.warning('Die Planwoche liegt außerhalb des geprüften Prognosezeitraums von 31 Tagen. Die Nachfrage wurde aus Modellwerten fortgeschrieben; das Ergebnis ist eine Simulation.')
     if not result.get('metrics'):
         st.error(f"Kein gültiger Plan gefunden: {result['status']}. Vertragsuntergrenzen oder Eingaben prüfen.")
         return

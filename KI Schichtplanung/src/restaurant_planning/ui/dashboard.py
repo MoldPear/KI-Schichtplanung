@@ -4,11 +4,14 @@ import sqlite3
 import pandas as pd
 import streamlit as st
 from restaurant_planning.pipeline import ROOT
+from .scenario_overview import SCENARIO_LABELS, SCENARIO_DESCRIPTIONS
 
 
-def select_scenario():
+def select_scenario(location=None):
     from restaurant_planning.optimization.scenarios import SCENARIOS
-    chosen = st.sidebar.selectbox('Planungsszenario',list(SCENARIOS),format_func=SCENARIOS.get,key='scenario_selector')
+    location = st.sidebar if location is None else location
+    chosen = location.selectbox('Planungsszenario',list(SCENARIOS),format_func=SCENARIO_LABELS.get,key='scenario_selector',
+                                help='Legt die Datenbasis und den Personalbestand fest. Die gewünschte Planungsfunktion wählen Sie anschließend im Planungsmodus.')
     previous = st.session_state.get('active_scenario')
     if previous != chosen:
         states = st.session_state.setdefault('scenario_workspaces',{})
@@ -28,12 +31,12 @@ def select_scenario():
         for key,value in states.get(chosen,{}).items():
             st.session_state[key] = value
         st.session_state['active_scenario'] = chosen
-    st.sidebar.caption('Getrennte Plan- und Neuplanungszustände je Szenario. Originalquellen bleiben unverändert.')
+    location.caption(SCENARIO_DESCRIPTIONS[chosen])
     return chosen
 
 
 def main():
-    st.set_page_config(page_title='Restaurantplanung | Planungsstudio', page_icon='🍽️', layout='wide')
+    st.set_page_config(page_title='Restaurantplanung', page_icon='🍽️', layout='wide')
     st.markdown('''<style>
     .stApp {background: #f6f8fc; color: #15283f;}
     [data-testid="stSidebar"] {background: #eaf0f7;}
@@ -43,12 +46,20 @@ def main():
       padding:1.1rem; border-radius:16px; box-shadow:0 3px 12px #17314d06;}
     .stButton button,.stDownloadButton button {border-radius:10px;}
     [data-testid="stDataFrame"] {border-radius:12px;}
+    [data-testid="stVerticalBlockBorderWrapper"] > div {border-color:#dce4ee; border-radius:12px;}
+    [data-testid="stVerticalBlockBorderWrapper"] {margin-bottom:.6rem;}
     </style>''',unsafe_allow_html=True)
-    st.caption('OPERATIONS LAB / HOCHSCHULPROJEKT')
-    st.title('Restaurantplanung')
-    st.caption('Nachfrage verstehen. Schichten planen. Auf Ausfälle reagieren.')
-    st.sidebar.title('Planungsstudio')
-    st.sidebar.markdown('**01** Nachfrageprognose → **02** Schichtplan → **03** Neuplanung')
+    st.sidebar.title('Restaurantplanung')
+    section = st.sidebar.radio('Ansicht', ['Dashboard','Mitarbeitende','Historische Schichtpläne','Bestellzahlen','Nachfrageprognose','Automatische Schichtplanung','Ausfall-Neuplanung','Evaluation','Datenqualität'])
+    st.sidebar.divider()
+    st.sidebar.caption('Die Datenbasis wählen Sie im Hauptbereich unter „Planungsszenario“.')
+    if section == 'Automatische Schichtplanung':
+        st.title('Automatische Schichtplanung')
+        st.write('Erstellen Sie einen Wochenplan auf Grundlage des gewählten Personalbestands und des erwarteten Personalbedarfs.')
+        st.caption('Ablauf: 1. Planungsszenario wählen · 2. Planungsmodus wählen · 3. Woche und Eingaben festlegen · 4. Planung starten')
+    else:
+        st.title('Restaurantplanung')
+        st.caption('Personalbestand, Nachfrageprognosen und Schichtpläne für vier Restaurants.')
     path = planning_database()
     if not path.exists():
         st.info('Demo-Datenbank fehlt. Bitte den vollständigen Repository-Stand beziehen; siehe README.')
@@ -57,12 +68,14 @@ def main():
         with sqlite3.connect(f'{path.as_uri()}?mode=ro', uri=True) as db:
             def query(sql, params=()): return pd.read_sql_query(sql, db, params=params)
             branches = query('SELECT filiale_id,filialname FROM branches ORDER BY filiale_id')
-            selected = st.sidebar.selectbox('Restaurant', ['Alle']+branches.filiale_id.tolist())
-            scenario_id = select_scenario()
-            from restaurant_planning.optimization.scenarios import SCENARIOS, scenario_people
-            st.caption(SCENARIOS[scenario_id]+' · vier Restaurants · synthetische Projektdaten')
-            section = st.sidebar.radio('Ansicht', ['Dashboard','Mitarbeitende','Historische Schichtpläne','Bestellzahlen','Nachfrageprognose','Automatische Schichtplanung','Ausfall-Neuplanung','Evaluation','Datenqualität'])
-            st.sidebar.caption('Prognose · hypothetischer Bedarf · CP-SAT-Szenarioplanung')
+            selected = st.sidebar.selectbox('Restaurant', ['Alle']+branches.filiale_id.tolist(),
+                                           help='Filter für die Ansichten und die erweiterte Standardplanung. Die automatische Wochenplanung berücksichtigt immer alle vier Restaurants.')
+            with st.container(border=True):
+                st.subheader('1. Planungsszenario wählen' if section == 'Automatische Schichtplanung' else 'Planungsszenario · Datenbasis')
+                st.caption('Das Szenario legt fest, mit welchen Personaldaten und wie vielen Mitarbeitenden geplant wird.')
+                scenario_id = select_scenario(st)
+            from restaurant_planning.optimization.scenarios import scenario_people
+            st.caption('Hochschulprojekt mit synthetischen Personaldaten und Bestellzahlen.')
             if section in ('Historische Schichtpläne','Bestellzahlen','Evaluation','Datenqualität'):
                 st.caption('Originalquellen und bisherige Auswertungen · gemeinsame Referenzbasis aller drei Szenarien. Diese Ansicht zeigt keine neu berechneten Szenariopläne.')
             if section == 'Dashboard':
@@ -72,7 +85,7 @@ def main():
                 b.metric('Restaurants',4)
                 cached=st.session_state.get('planning_result')
                 c.metric('Aktueller Wochenplan','Berechnet' if cached else 'Noch offen')
-                st.info('Starten Sie mit der Nachfrageprognose oder erstellen Sie direkt einen C10-Wochenplan. Abdeckung, Kosten und Engpässe werden aus dem berechneten Plan ermittelt.')
+                st.info('Öffnen Sie die Nachfrageprognose oder erstellen Sie unter „Automatische Schichtplanung“ einen Wochenplan. Personalabdeckung, Kosten und Engpässe werden nach der Berechnung angezeigt.')
                 st.caption('Personalbestand des gewählten Szenarios; historische Schichten und Importbericht stammen aus den unveränderten Originalquellen.')
                 from .scenario_overview import show_scenario_comparison
                 show_scenario_comparison()
@@ -89,7 +102,7 @@ def main():
             elif section == 'Mitarbeitende':
                 if scenario_id!='original173':
                     personnel=scenario_people(scenario_id)
-                    st.subheader(SCENARIOS[scenario_id])
+                    st.subheader(SCENARIO_LABELS[scenario_id])
                     st.caption('Angepasste synthetische Personalbasis ausschließlich für dieses Szenario. Die historischen Ansichten zeigen weiterhin Originalquellen.')
                     people=[dict(v['attributes'],Testkraft=k.startswith('SYN_')) for k,v in personnel.items() if selected=='Alle' or v['attributes']['stammfiliale_id']==selected]
                     search=st.text_input('Name oder ID suchen')

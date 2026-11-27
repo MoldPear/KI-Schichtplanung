@@ -46,7 +46,7 @@ def test_scenario_inputs_available(scenario):
 @pytest.mark.parametrize('scenario', ['original173', 'c10_173', 'demo199'])
 def test_every_demo_page_renders(scenario):
     app = AppTest.from_file(str(ROOT/'app.py'), default_timeout=60).run()
-    app.sidebar.selectbox(key='scenario_selector').set_value(scenario).run()
+    app.selectbox(key='scenario_selector').set_value(scenario).run()
     for section in app.sidebar.radio[0].options:
         app.sidebar.radio[0].set_value(section).run()
         assert not app.exception, (scenario, section, app.exception)

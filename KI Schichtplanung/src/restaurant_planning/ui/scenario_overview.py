@@ -3,6 +3,19 @@ import pandas as pd
 import streamlit as st
 
 
+SCENARIO_LABELS = {
+    'original173': 'Original173 · 173 Mitarbeitende',
+    'c10_173': 'Angepasstes C10 · 173 Mitarbeitende',
+    'demo199': 'Demo199 · 199 Mitarbeitende',
+}
+
+SCENARIO_DESCRIPTIONS = {
+    'original173': 'Unveränderte Original-Personaldaten mit 173 Mitarbeitenden.',
+    'c10_173': 'Angepasstes Szenario mit 173 Mitarbeitenden. Verfügbarkeiten, Qualifikationen und weitere Personalangaben wurden für den Test angepasst.',
+    'demo199': 'Erweitertes Demo-Szenario mit 199 Mitarbeitenden: 173 bestehende Mitarbeitende und 26 zusätzliche Testkräfte.',
+}
+
+
 def show_scenario_comparison():
     st.subheader('Drei Personalannahmen im Vergleich')
     st.caption('Geprüfte Referenzergebnisse für 23.–29.11.2026 · vier Restaurants · Random Forest · 6 Bestellungen je Mitarbeiterstunde · Mindestbesetzung 2.')
@@ -13,7 +26,7 @@ def show_scenario_comparison():
         {'Szenario':'Angepasstes C10','Personen':173,'Geprüfte Personalabdeckung':'90,56 %',
          'Personalannahmen':'96 angepasste Profile; 57 h gehaltene Reserve, 110,25 h Zeitgutschriften; bekannte Vorwoche',
          'Vertragsuntergrenzen':'Weiche Sollziele'},
-        {'Szenario':'Erweitertes Szenario','Personen':199,'Geprüfte Personalabdeckung':'100 %',
+        {'Szenario':'Demo199','Personen':199,'Geprüfte Personalabdeckung':'100 %',
          'Personalannahmen':'Angepasste 173 + 26 Testkräfte; weitere dokumentierte Demo-Annahmen und vier eingehende Randdienste',
          'Vertragsuntergrenzen':'Zwingend'},
     ]),hide_index=True)
