@@ -1,8 +1,9 @@
 """Explain measured benchmarks separately from freshly calculated results."""
+import altair as alt
 import pandas as pd
 import streamlit as st
 from .tables import show_table
-from .theme import chart
+from .theme import number
 
 
 SCENARIO_LABELS = {
@@ -32,8 +33,45 @@ def show_scenario_comparison():
          'Personalannahmen':'Angepasste 173 + 26 Testkräfte; weitere dokumentierte Demo-Annahmen und vier eingehende Randdienste',
          'Vertragsuntergrenzen':'Zwingend'},
     ])
-    bars=frame.set_index('Szenario')['Geprüfte Personalabdeckung'].str.replace(' %','').str.replace('%','').str.replace(',','.').astype(float)/100
-    chart(bars.to_frame('Personalabdeckung'),kind='bar',x_label='Personalbestand',y_label='Personalabdeckung',height=220,percent=True)
+    coverage = frame['Geprüfte Personalabdeckung'].str.rstrip(' %').str.replace(',', '.').astype(float) / 100
+    bars = frame[['Szenario']].assign(
+        Personalabdeckung=coverage,
+        Prozentwert=coverage.map(lambda value: number(value * 100, suffix=' %')),
+    )
+    text_color = '#122C34'
+    rows = alt.Chart(bars).encode(
+        y=alt.Y('Szenario:N', sort=bars['Szenario'].tolist(), axis=None),
+    )
+    percentage = alt.X(
+        'Personalabdeckung:Q',
+        scale=alt.Scale(domain=[0, 1], nice=False),
+        axis=alt.Axis(
+            title='Personalabdeckung',
+            values=[0, 0.25, 0.5, 0.75, 1],
+            format='.0%',
+            labelExpr="replace(datum.label, '%', ' %')",
+            labelFlush=True,
+            labelColor=text_color,
+            titleColor=text_color,
+            grid=True,
+            gridColor='#DCE3DD',
+        ),
+    )
+    bar_marks = rows.mark_bar(color='#008078', size=26).encode(
+        x=percentage,
+        tooltip=[
+            alt.Tooltip('Szenario:N', title='Personalbestand'),
+            alt.Tooltip('Prozentwert:N', title='Personalabdeckung'),
+        ],
+    )
+    scenario_labels = rows.mark_text(
+        align='left', dy=-25, fontSize=13, fontWeight='bold', color=text_color,
+    ).encode(x=alt.value(0), text='Szenario:N')
+    value_labels = rows.mark_text(
+        align='right', dy=24, fontSize=13, color=text_color,
+    ).encode(x=percentage, text='Prozentwert:N')
+    comparison = alt.layer(bar_marks, scenario_labels, value_labels).properties(height=270)
+    st.altair_chart(comparison, width='stretch')
     show_table(frame)
     st.info('Die Prozentwerte sind dokumentierte Ergebnisse unterschiedlicher Personalannahmen, keine Garantie für einen neuen Lauf. Die Planungsansicht zeigt Kennzahlen aus einer neuen Berechnung oder einem ausdrücklich gekennzeichneten Referenzplan der Schnell-Demo. Gehaltene Reserve und Zeitgutschriften zählen nicht als Grundbesetzung.')
     with st.expander('Herkunft und Grenzen des Vergleichs'):

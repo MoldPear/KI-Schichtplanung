@@ -180,6 +180,13 @@ def export_excel(problem,result):
     if result.get('reference_plan_used'):
         sheets['Hinweise'] += [dict(key='plan_source',value='SCHNELL-DEMO: gespeicherter, unabhängig geprüfter Referenzplan; keine neue Wochenplanung'),
                                dict(key='reference_sha256',value=problem['original_provenance']['reference_sha256'])]
+    if result.get('manual_status'):
+        sheets['Hinweise'] += [
+            dict(key='Planstand', value=result['manual_status']),
+            dict(key='Manuelle Änderungen', value=result['manual_changes']),
+            dict(key='Arbeitsversion', value=result['manual_plan_id']),
+            dict(key='Freigabe im Prototyp', value=result['manual_released_at'] or 'Offen'),
+        ]
     for name,rows in sheets.items():
         ws=workbook.create_sheet(name)
         fields=list(dict.fromkeys(k for row in rows for k in row)) or ['Hinweis']
@@ -225,6 +232,10 @@ def export_excel(problem,result):
             ws['A1']='VOLLSTÄNDIGES SZENARIO – KEINE RECHTLICHE FREIGABE' if complete else 'UNVOLLSTÄNDIGER TEILPLAN – NICHT FREIGABEFÄHIG'
             ws['A1'].font=Font(bold=True,color='FFFFFF',size=12)
             ws['A1'].fill=PatternFill('solid',fgColor='8A3028' if not complete else '855E16')
+            if result.get('manual_status'):
+                note = ('Mindestbesetzung oder Pflichtrollen offen' if result['manual_hard_gaps'] else
+                        'Prognostizierter Bedarf offen' if not complete else 'Bedarf gedeckt')
+                ws['A1'] = f'ARBEITSVERSION · {result["manual_status"].upper()} · {note} · Hochschulprototyp'
             ws['A2']=f"{problem['start']:%d.%m.%Y} bis {problem['end']-timedelta(days=1):%d.%m.%Y} · Kapazität {problem['policy']['orders_per_employee_hour']:g} (hypothetisch) · {problem['policy']['profile']}"
             if result.get('reference_plan_used'):
                 ws['A2']='SCHNELL-DEMO · REFERENZPLAN · '+ws['A2'].value

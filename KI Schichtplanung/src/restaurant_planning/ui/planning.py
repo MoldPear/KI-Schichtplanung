@@ -15,10 +15,11 @@ from restaurant_planning.optimization.domain import load_policy
 from restaurant_planning.optimization.service import prepare,export_excel,plan_rows,week_rows
 from restaurant_planning.optimization.solver import solve,baseline
 from restaurant_planning.pipeline import ROOT
-from .state import remember_result
+from .state import remember_plan
 from .scenario_overview import SCENARIO_LABELS
 from .progress import run_with_progress,job_exists,pending_notice
 from .plan_display import presentation
+from .manual_state import for_plan
 from restaurant_planning.optimization.progress import PhaseTracker,phase
 from restaurant_planning.runtime_cache import revisions
 
@@ -27,30 +28,52 @@ REFERENCE_DATABASE = c10_database()
 REFERENCE_CONTEXT = REFERENCE_ROOT / 'reusable_weeks/context_23.json'
 
 
-def show_c10_metrics(problem, result):
+def show_c10_metrics(problem, result, *, legacy=False):
     metrics = result['metrics']
     first, second, third = st.columns(3)
-    first.metric('Personalabdeckung',number(metrics['coverage_ratio']*100,2,' %'))
-    second.metric('Gedeckte Personalstunden',number(metrics['covered_staff_hours'],2,' h'))
-    third.metric('Plankosten (EUR)',number(metrics['wage_cost_eur'],2,' €'))
+    coverage = f"{metrics['coverage_ratio']:.2%}" if legacy else number(metrics['coverage_ratio']*100,2,' %')
+    first.metric('Personalabdeckung',coverage)
+    second.metric('Gedeckte Personalstunden',f"{metrics['covered_staff_hours']:.2f}")
+    third.metric('Plankosten (EUR)',f"{metrics['wage_cost_eur']:.2f}")
     columns = st.columns(4)
-    columns[0].metric('Personallücke (h)',number(metrics['uncovered_staff_hours'],2))
+    columns[0].metric('Personallücke (h)',f"{metrics['uncovered_staff_hours']:.2f}")
     rows = result['coverage']
     minimum = sum(row['minimum_shortage'] * row['slot_hours'] for row in rows)
-    columns[1].metric('Mindestbesetzungslücke (h)',number(minimum,2))
+    columns[1].metric('Mindestbesetzungslücke (h)',f'{minimum:.2f}')
     for column, role, label in zip(columns[2:], ('KASSE', 'KUECHE'), ('Kassenlücke (h)', 'Küchenlücke (h)')):
         gap = sum(max(0, slot.roles.get(role, 0) - row.get(f'role_{role}', 0)) * row['slot_hours']
                   for slot, row in zip(problem['slots'], rows, strict=True))
-        column.metric(label,number(gap,2))
+        column.metric(label,f'{gap:.2f}')
     a,b,c=st.columns(3)
     a.metric('Geplante Arbeitsstunden',number(metrics['staff_hours'],2,' h'))
     b.metric('Personalregelfehler',number(metrics.get('personnel_rule_violations',metrics.get('rule_violations',0)),0))
     duration=result.get('performance',{}).get('total_seconds',metrics.get('seconds'))
     if result.get('reference_plan_used'):
         duration=result.get('reference_metadata',{}).get('computed_seconds',duration)
-    c.metric('Ursprüngliche Berechnungsdauer' if result.get('reference_plan_used') else 'Berechnungsdauer',number(duration,1,' s'))
+    if result.get('manual_status'):
+        c.metric('Manuelle Änderungen', result['manual_changes'])
+    else:
+        c.metric('Ursprüngliche Berechnungsdauer' if result.get('reference_plan_used') else 'Berechnungsdauer',number(duration,1,' s'))
     if metrics.get('personnel_rule_violations',metrics.get('rule_violations',0)):
         st.error('Personalregelverstöße festgestellt. Der Plan darf nicht freigegeben werden.')
+
+
+def selected_result(cached):
+    owner = st.session_state.get('active_scenario', 'original173')
+    workspace = for_plan(st.session_state, owner, cached)
+    original = cached[2]
+    if not workspace or not (workspace.changes or workspace.released):
+        return original
+    version = st.radio('Planstand für Ansicht und Excel', ['Automatisch erstellter Plan', 'Manuelle Arbeitsversion'],
+                       horizontal=True, key=f'plan_version_{workspace.id}')
+    if version == 'Automatisch erstellter Plan':
+        return original
+    stored = st.session_state.get('_manual_plan_display')
+    if not stored or stored[0] is not workspace.result or stored[1] != workspace.status:
+        stored = (workspace.result, workspace.status, workspace.export_result())
+        st.session_state['_manual_plan_display'] = stored
+    st.info(f'Manuelle Arbeitsversion · {workspace.status}')
+    return stored[2]
 
 
 def input_revision(database=None):
@@ -183,7 +206,7 @@ def render_legacy_planning(selected):
             scenario=json.loads(test_json) if test_enabled else None
             problem,result,reference=run_with_progress(compute_plan,start,branches,method,policy,now,scenario,database,document if database else None,
                                                        job_key=('legacy',signature))
-            if not remember_result(st.session_state,'original173','planning_result',(signature,problem,result,reference)):return
+            if not remember_plan(st.session_state,'original173',(signature,problem,result,reference)):return
         except (ValueError,OSError,RuntimeError,sqlite3.Error) as error:
             if st.session_state.get('active_scenario','original173')!='original173':return
             st.session_state.pop('planning_result',None)
@@ -193,15 +216,21 @@ def render_legacy_planning(selected):
     if cached[0]!=signature:
         st.session_state.pop('planning_result',None)
         st.info('Parameter oder Datenbasis geändert. Schichtplan erneut erstellen.'); return
-    _,problem,result,reference=cached
+    _,problem,automatic,reference=cached
+    result=selected_result(cached)
     if result.get('metrics') and result.get('coverage'):
-        show_c10_metrics(problem,result)
+        show_c10_metrics(problem,result,legacy=True)
     if problem.get('personnel_basis'):
         if not problem['personnel_basis'].get('boundary_complete',False):
             st.warning('Nachbarwochen unvollständig. Ruhezeiten wurden nur gegen die angegebenen Randdienste geprüft.')
         st.caption(f"C10 gültig ab {problem['personnel_basis']['effective_from']}. Gehaltene Reserve: {problem['personnel_basis']['reserve_hours']:g} Stunden, in der Grunddeckung nicht mitgezählt.")
     st.subheader(f"Ergebnis: {result['status']}")
-    if not result.get('complete',False):
+    if result.get('manual_status'):
+        if result['manual_hard_gaps']:
+            st.warning('Offene Mindestbesetzungen oder Pflichtrollen. Die Freigabe ist gesperrt.')
+        elif not result['complete']:
+            st.warning('Prognostizierter Personalbedarf ist teilweise offen.')
+    elif not result.get('complete',False):
         st.error('UNVOLLSTÄNDIG – NICHT FREIGABEFÄHIG. Der Teilplan hält die geprüften Personalregeln ein. Offene Mindestbesetzungen und Pflichtpositionen sperren die Freigabe.')
     else:
         st.info('Vollständige Abdeckung im gewählten Szenario. Die fachlichen und rechtlichen Freigabevorbehalte des Regelprofils bleiben bestehen.')
@@ -222,9 +251,10 @@ def render_legacy_planning(selected):
         st.subheader('Ungedeckte Zeitfenster und fehlende Qualifikationen')
         show_table(pd.DataFrame(result['conflicts']),hide_index=True)
     st.subheader('Vergleich bei identischen Eingaben und Regeln')
-    show_table(pd.DataFrame([dict(method=r['method'],status=r['status'],**r['metrics']) for r in (result,reference)]),hide_index=True)
+    show_table(pd.DataFrame([dict(method=r['method'],status=r['status'],**r['metrics']) for r in (automatic,reference)]),hide_index=True)
     st.caption('0 Personalregelverstöße bedeutet keine Betriebsfreigabe: Fehlende Besetzung und Pflichtrollen werden zusätzlich ausgewiesen. Die Abdeckung hat Vorrang vor Rollenlücken und weichen Zielen. Ein Zeitlimit liefert den besten gefundenen Plan, keinen Optimalitätsnachweis.')
-    st.download_button('Excel-Export des Plans / Konfliktberichts',presentation(st.session_state,problem,result)['excel'],'schichtplanung.xlsx','application/vnd.openxmlformats-officedocument.spreadsheetml.sheet')
+    name = 'schichtplanung_arbeitsversion.xlsx' if result.get('manual_status') else 'schichtplanung.xlsx'
+    st.download_button('Excel-Export des Plans / Konfliktberichts',presentation(st.session_state,problem,result)['excel'],name,'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet')
 
 
 def render_planning(selected):
@@ -335,7 +365,7 @@ def render_planning(selected):
             problem,result,reference = run_with_progress(compute_scenario,start,scenario_id,method=method,capacity=capacity,minimum=minimum,strict=strict,now=now,
                                                          job_key=('planning',signature))
             cached = (signature,problem,result,reference)
-            if not remember_result(st.session_state,scenario_id,'planning_result',cached):return
+            if not remember_plan(st.session_state,scenario_id,cached):return
         except (ValueError,OSError,RuntimeError,sqlite3.Error) as error:
             if st.session_state.get('active_scenario',scenario_id)!=scenario_id:return
             st.session_state.pop('planning_result',None)
@@ -346,9 +376,10 @@ def render_planning(selected):
 
 
 def render_result(cached):
-    _,problem,result,reference = cached
+    _,problem,automatic,reference = cached
     scenario_id=problem['scenario_id']; start=problem['start'].date()
     st.subheader('6. Ergebnisse prüfen und exportieren')
+    result = selected_result(cached)
     if result.get('reference_plan_used'):
         st.info('Geladener Referenzplan · Schnell-Demo · keine neue Wochenplanung. Die folgenden Kennzahlen stammen aus den gespeicherten und erneut geprüften Diensten.')
         st.caption(f"Laden und Prüfen: {result['load_performance']['total_seconds']:.2f} Sekunden · Referenzwoche {start:%d.%m.%Y} · ursprünglicher Planungszeitpunkt {problem['now']:%d.%m.%Y %H:%M}.")
@@ -359,7 +390,12 @@ def render_result(cached):
         return
     show_c10_metrics(problem,result)
     st.caption('Planung für alle vier Restaurants. Stunden und Plankosten zählen nur Arbeitsanteile innerhalb der gewählten Woche; eingehende Randdienste sind im Wochenplan gekennzeichnet.')
-    if result['complete']:
+    if result.get('manual_status'):
+        if result['manual_hard_gaps']:
+            st.warning('Offene Mindestbesetzungen oder Pflichtrollen. Die Freigabe ist gesperrt.')
+        elif not result['complete']:
+            st.warning('Prognostizierter Personalbedarf ist teilweise offen.')
+    elif result['complete']:
         st.success('100 % Abdeckung · Gesamtbedarf, Mindestbesetzung, Kasse und Küche vollständig gedeckt.')
     else:
         st.warning('UNVOLLSTÄNDIG – NICHT FREIGABEFÄHIG. Fehlende Stunden und Pflichtrollen bleiben sichtbar.')
@@ -368,7 +404,8 @@ def render_result(cached):
     roster, coverage_tab, detail = st.tabs(['Wochenplan','Abdeckung & Engpässe','Vergleich & Prüfung'])
     with roster:
         from .roster import show_roster
-        st.caption('Neu berechneter Wochenplan' if not result.get('reference_plan_used') else 'Gespeicherter Referenzplan der Schnell-Demo')
+        st.caption('Manuell angepasster Wochenplan' if result.get('manual_status') else
+                   'Gespeicherter Referenzplan der Schnell-Demo' if result.get('reference_plan_used') else 'Neu berechneter Wochenplan')
         show_roster(display['roster'])
         st.caption('— = kein geplanter Dienst. Kasse und Küche bezeichnen die Aufgabe; (+1) steht für ein Ende am Folgetag.')
     with coverage_tab:
@@ -382,13 +419,16 @@ def render_result(cached):
         show_table(display['conflicts'].rename(columns=labels),hide_index=True)
     with detail:
         show_table(display['employee_hours'],hide_index=True)
-        show_table(pd.DataFrame([dict(method=r['method'] if 'method' in r else 'Kein gültiger Start',status=r['status'],**r['metrics']) for r in (result,reference)]),hide_index=True)
+        if reference:
+            st.caption('Vergleich der automatischen Planung mit dem Vergleichsplan')
+            show_table(pd.DataFrame([dict(method=r['method'] if 'method' in r else 'Kein gültiger Start',status=r['status'],**r['metrics']) for r in (automatic,reference)]),hide_index=True)
         with st.expander('Unabhängige Regelprüfung und Suchprotokoll'):
-            st.json({k:result[k] for k in ('weekday_refinement','weekly_pattern_completion','cp_witness','start_diagnostics','coverage_repair') if k in result})
-        if result.get('performance'):
+            st.json({k:automatic[k] for k in ('weekday_refinement','weekly_pattern_completion','cp_witness','start_diagnostics','coverage_repair') if k in automatic})
+        if automatic.get('performance'):
             with st.expander('Gemessene Berechnungsphasen'):
                 st.caption('Reale Laufzeiten dieses Berechnungslaufs. Übergeordnete Phasen enthalten ihre Teilschritte und dürfen nicht mit ihnen addiert werden.')
-                show_table(pd.DataFrame(result['performance']['phases']),hide_index=True)
-                st.write(f"Gesamte Neuberechnung: {result['performance']['total_seconds']:.2f} Sekunden")
-    st.download_button('Excel-Export des Plans / Konfliktberichts',display['excel'],f'{scenario_id}_{start}.xlsx','application/vnd.openxmlformats-officedocument.spreadsheetml.sheet')
+                show_table(pd.DataFrame(automatic['performance']['phases']),hide_index=True)
+                st.write(f"Gesamte Neuberechnung: {automatic['performance']['total_seconds']:.2f} Sekunden")
+    suffix = '_arbeitsversion' if result.get('manual_status') else ''
+    st.download_button('Excel-Export des Plans / Konfliktberichts',display['excel'],f'{scenario_id}_{start}{suffix}.xlsx','application/vnd.openxmlformats-officedocument.spreadsheetml.sheet')
     st.info('Krankheits-Neuplanung: In der Seitenleiste „Ausfall-Neuplanung“ öffnen und den aktuellen Plan laden.')

@@ -1,5 +1,5 @@
 from restaurant_planning.paths import planning_database
-import json
+from contextlib import ExitStack, closing
 import sqlite3
 import pandas as pd
 import streamlit as st
@@ -35,6 +35,11 @@ def select_scenario(location=None):
     return chosen
 
 
+@st.cache_data(show_spinner=False)
+def restaurant_rows(path, revision):
+    with closing(sqlite3.connect(f'{path.as_uri()}?mode=ro', uri=True)) as db:
+        return pd.read_sql_query('SELECT filiale_id,filialname FROM branches ORDER BY filiale_id', db)
+
 
 def main():
     from .theme import apply_theme,page_intro
@@ -51,6 +56,7 @@ def main():
         'Bestellzahlen':'Historische Bestellzahlen nach Restaurant, Wochentag und Uhrzeit vergleichen.',
         'Nachfrageprognose':'Erwartete Bestellzahlen und den daraus abgeleiteten Personalbedarf prüfen.',
         'Automatische Schichtplanung':'Einen Wochenplan erstellen, Besetzung prüfen und Ergebnisse exportieren.',
+        'Manuelle Anpassung':'Offene Besetzungen prüfen, Dienste bearbeiten und den Wochenplan freigeben.',
         'Ausfall-Neuplanung':'Personalausfälle simulieren und regelkonformen Ersatz berechnen.',
         'Evaluation':'Vorhandene Messungen zu Prognose, Planung und Ersatzsuche vergleichen.',
         'Datenqualität':'Datengrundlage, bekannte Auffälligkeiten und Grenzen des Prototyps prüfen.'}
@@ -63,9 +69,16 @@ def main():
         st.info('Die Demo-Datenbank fehlt. Hinweise zum vollständigen Projektstand stehen in der README.');st.stop()
     page_intro(section,pages[section])
     try:
-        with sqlite3.connect(f'{path.as_uri()}?mode=ro',uri=True) as db:
-            def query(sql,params=()):return pd.read_sql_query(sql,db,params=params)
-            branches=query('SELECT filiale_id,filialname FROM branches ORDER BY filiale_id')
+        with ExitStack() as connections:
+            db = None
+
+            def query(sql, params=()):
+                nonlocal db
+                if db is None:
+                    db = connections.enter_context(closing(sqlite3.connect(f'{path.as_uri()}?mode=ro', uri=True)))
+                return pd.read_sql_query(sql, db, params=params)
+
+            branches=restaurant_rows(path, path.stat().st_mtime_ns)
             branch_names=dict(zip(branches.filiale_id,branches.filialname))
             st.session_state['_restaurant_labels']=branch_names
             selected=st.sidebar.selectbox('Restaurant',['Alle']+branches.filiale_id.tolist(),format_func=lambda k:'Alle Restaurants' if k=='Alle' else branch_names[k],help='Ansichtsfilter. Die automatische Wochenplanung berechnet weiterhin alle vier Restaurants gemeinsam.')
@@ -83,6 +96,9 @@ def main():
             elif section=='Automatische Schichtplanung':
                 from .planning import render_planning
                 render_planning(selected)
+            elif section=='Manuelle Anpassung':
+                from .manual import render_manual
+                render_manual(selected, branch_names)
             elif section=='Ausfall-Neuplanung':
                 from .replanning import render_replanning
                 render_replanning(selected)

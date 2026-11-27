@@ -15,6 +15,7 @@ from restaurant_planning.optimization.replan_audit import coverage
 from restaurant_planning.optimization.replan_service import load_existing,annotated_plan,payload,write_scenario
 from restaurant_planning.optimization.reporting32 import read_assignments
 from .planning import input_revision,show_c10_metrics
+from .manual_state import latest_plan, open_workspace, selectable_workspaces
 from .state import remember_result
 from .progress import run_with_progress,job_exists,pending_notice
 from restaurant_planning.optimization.progress import PhaseTracker,phase
@@ -38,19 +39,42 @@ def render_replanning(selected):
     st.warning('Synthetische Simulation, keine Betriebsfreigabe. Bestehende Besetzungslücken bleiben sichtbar. Rohdaten, Modelle und historische Pläne werden nicht verändert.')
     st.subheader('1. Ausgangsplan auswählen und laden')
     choices=['Gespeicherter Phase-3.2-Plan'] if owner=='original173' else []
-    cached=st.session_state.get('planning_result')
+    cached=latest_plan(st.session_state, owner)
     if cached and cached[2].get('assignments'): choices.append('Aktueller Plan aus der Schichtplanung')
+    drafts, saved = selectable_workspaces(st.session_state, owner)
+    manual_sources = {}
+    for position, identifier in enumerate(dict.fromkeys([*drafts, *saved]), 1):
+        if identifier in drafts:
+            w = drafts[identifier]
+            detail = f"{w.problem['start']:%d.%m.%Y} · {w.label}"
+            status = w.status
+        else:
+            item = saved[identifier]
+            detail = f"{datetime.fromisoformat(item['week']):%d.%m.%Y} · {item['label']}"
+            status = item['status']
+        manual_sources[f'Arbeitsversion {position} · {detail} · {status}'] = (identifier, True)
+        if identifier not in drafts or not cached or drafts[identifier].original is not cached[2]:
+            manual_sources[f'Automatischer Ausgangsplan zu Arbeitsversion {position} · {detail}'] = (identifier, False)
+    choices.extend(manual_sources)
     if not choices:
         st.info('Zuerst im ausgewählten Szenario einen Schichtplan erstellen.'); return
     source=st.selectbox('Ausgangsplan',choices,key='p4_source')
+    manual = source in manual_sources
     try:
         current=source=='Aktueller Plan aus der Schichtplanung'
-        preview_database=cached[1].get('personnel_basis',{}).get('database') if cached and current else None
-        revision=input_revision(preview_database)
-        if not current:
+        if manual:
+            identifier, use_manual = manual_sources[source]
+            workspace = open_workspace(st.session_state, owner, identifier)
+            token = (source, workspace.id)
+            if use_manual:
+                token += (workspace.status, tuple(event['timestamp'] for event in workspace.history))
+        elif not current:
+            revision = input_revision()
             path=ROOT/'reports/phase3_2/cp_sat/result.json'
             token=(source,revision,hashlib.sha256(path.read_bytes()).hexdigest())
         else:
+            preview_database = cached[1].get('personnel_basis', {}).get('database')
+            revision = input_revision(preview_database)
             if cached[0][-1]!=revision: raise ValueError('Der aktuelle Plan ist veraltet. Bitte erneut erstellen.')
             if cached[1].get('scenario_id'):
                 from restaurant_planning.optimization.scenarios import scenario_revision
@@ -69,7 +93,10 @@ def render_replanning(selected):
     if st.button('Ausgangsplan laden'):
         try:
             with st.spinner('Bestehenden Plan und unveränderte Prognosebasis prüfen …'):
-                if not current:
+                if manual:
+                    problem = workspace.replan_problem(use_manual=use_manual)
+                    original = list((workspace.result if use_manual else workspace.original)['assignments'])
+                elif not current:
                     with ThreadPoolExecutor(max_workers=1) as pool: problem,original=pool.submit(load_existing).result()
                 else: problem,original=cached[1],list(cached[2]['assignments'])
             loaded=(token,problem,original)
@@ -82,6 +109,8 @@ def render_replanning(selected):
     if not loaded:
         st.info('Zuerst einen bestehenden Plan laden. Der gespeicherte Plan umfasst 16.–22.11.2026.'); return
     _,problem,original=loaded
+    if manual:
+        st.info(f'Ausgangsplan für diese Simulation · {source}')
     notice(('Geladene Schnell-Demo' if problem.get('original_provenance',{}).get('source')=='verified_presentation_reference' else 'Ausgewählter Ausgangsplan')+f" · {problem['start']:%d.%m.%Y} bis {problem['end']-timedelta(days=1):%d.%m.%Y} · {len(original)} Dienste")
     if problem.get('original_provenance',{}).get('source')=='verified_presentation_reference':
         st.info('Ausgangsplan: Schnell-Demo mit geprüftem Referenzplan. Die folgende Ersatzsuche führt eine echte Reparaturberechnung aus.')
@@ -167,10 +196,10 @@ def render_replanning(selected):
     if not previous: return
     _,state,warm,result=previous
     if c10:
-        show_c10_metrics(problem,result)
+        show_c10_metrics(problem,result,legacy=not problem.get('scenario_id'))
         active, remaining = st.columns(2)
-        active.metric('Aktivierte Reservestunden',number(result['metrics']['activated_reserve_hours'],2))
-        remaining.metric('Verbleibende Reservestunden',number(result['metrics']['remaining_reserve_hours'],2))
+        active.metric('Aktivierte Reservestunden',f"{result['metrics']['activated_reserve_hours']:.2f}")
+        remaining.metric('Verbleibende Reservestunden',f"{result['metrics']['remaining_reserve_hours']:.2f}")
     if not state['affected_keys']: st.info('Die ausgewählten Personen haben im Ausfallzeitraum keine betroffenen Arbeitsanteile. Es entsteht keine zusätzliche Ausfalllücke.')
     if result['complete']: st.info('Vollständige Deckung im synthetischen Szenario; keine rechtliche Betriebsfreigabe.')
     else: st.warning('UNVOLLSTÄNDIGER TEILPLAN – NICHT FREIGABEFÄHIG. Verbleibende Lücken sind unten ausgewiesen.')
@@ -179,7 +208,9 @@ def render_replanning(selected):
     changes=changes_table(state,result)
     if not changes.empty:
         st.caption('Orange: krankheitsbetroffene oder entfernte Dienste. Mint: neu zugewiesene Dienste / Ersatz. Ein neuer Dienst kann auch eine Anpassung derselben Person sein.')
-        show_table(changes)
+        show_table(changes.style.apply(lambda row: [
+            'background-color: #dcefe9' if row.iloc[0] == 'Ersatz' else 'background-color: #faead9'
+        ] * len(row), axis=1))
     comparison=pd.DataFrame({'Vor Ausfall':[result['metrics']['original_uncovered_hours']],
         'Ohne Ersatz':[result['metrics']['outage_uncovered_hours']],
         'Nach Neuplanung':[result['metrics']['uncovered_staff_hours']]},index=['Offene Personalstunden'])

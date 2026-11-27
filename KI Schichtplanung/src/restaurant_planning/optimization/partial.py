@@ -50,6 +50,11 @@ def finish(problem,chosen,method,seconds,metadata=None):
     """Nachprüfung und transparente Defizite. Keine Abdeckungsklausel ignorieren."""
     errors=validate_assignments(problem,chosen)
     if errors: raise RuntimeError(f'Unabhängige Personalprüfung fehlgeschlagen: {errors[:12]}')
+    return summarize(problem,chosen,method,seconds,metadata)
+
+
+def summarize(problem,chosen,method,seconds,metadata=None):
+    """Coverage and metrics for an already audited roster."""
     by_branch=defaultdict(list)
     for a in chosen: by_branch[a.shift.branch].append(a)
     coverage=[]; conflicts=[]
@@ -173,6 +178,7 @@ def solve_branch(problem,warm):
     values=[]; proven=[]; chosen=warm; best_status='WARM_START_ONLY'; primary_bound=None
     stage_diagnostics=[]
     model_build_seconds=perf_counter()-started
+    branch_label=', '.join(sorted({slot.branch for slot in problem['slots']}))
     for stage,objective in enumerate(objectives):
         if p.get('strategy')=='c10_v1':
             from .c10_rules import hint_week
@@ -196,7 +202,7 @@ def solve_branch(problem,warm):
             time_limit_seconds=solver.parameters.max_time_in_seconds,
             seed=solver.parameters.random_seed,workers=solver.parameters.num_search_workers)
         if p.get('strategy')=='c10_v1': diagnostic['complete_hint']=complete_hint
-        with phase(f'Optimierung für {", ".join(sorted(problem["schedule"]))}: '+('Personalabdeckung','Rollenbesetzung','Kosten und Stundenverteilung')[stage]):
+        with phase(f'Optimierung für {branch_label} · '+('Personalabdeckung','Rollenbesetzung','Kosten und Stundenverteilung')[stage]):
             status=solver.Solve(model)
         response=solver.ResponseProto()
         diagnostic.update(status=solver.StatusName(status),status_code=int(status),

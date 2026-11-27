@@ -192,6 +192,8 @@ Unter **Ausführung** gibt es zwei ausdrücklich getrennte Wege:
   Woche 23.–29.11.2026. Dateiprüfsumme, Eingabebasis, Personalregeln, Besetzung und
   Kennzahlen werden beim Laden geprüft. Diese Funktion berechnet keinen neuen
   Wochenplan. Anzeige und Excel-Export kennzeichnen die Herkunft als Schnell-Demo.
+  Das datierte C10-Archiv ist im Repository verfügbar. Für die Schnell-Demo
+  der anderen Personalbestände werden deren jeweilige Referenzdateien benötigt.
 
 Eine echte Neuberechnung kann weiterhin mehrere Minuten benötigen; insbesondere
 Demo199 führt mehrere aufeinanderfolgende Vervollständigungssuchen aus.
@@ -205,6 +207,21 @@ Reparaturalgorithmus aus und lädt kein gespeichertes Reparaturergebnis. Die dok
 Deckungswerte sind Referenzmessungen; ein neuer Lauf kann abweichen. Teilpläne
 mit offenen Stellen werden ausdrücklich ausgewiesen. Die Ansichten für Historie,
 Bestellzahlen und gespeicherte Evaluation sind eine gemeinsame Referenzbasis.
+
+Unter **Manuelle Anpassung** öffnen Sie den letzten Wochenplan des gewählten
+Szenarios oder eine gespeicherte Arbeitsversion. Wählen Sie einen offenen
+Personalbedarf aus, oder bearbeiten Sie einen Dienst direkt. Prüfen Sie die
+Änderung und bestätigen Sie gegebenenfalls die angezeigten Auswirkungen, bevor
+Sie sie übernehmen. Das Änderungsprotokoll enthält den vorherigen und neuen
+Dienst, den Zeitpunkt und die optionale Begründung.
+
+**Arbeitsversion speichern** sichert den Stand lokal in der SQLite-Datenhaltung.
+Die Arbeitsversion bleibt ihrer Planwoche und ihrem Ausgangsplan zugeordnet.
+Vor der **Freigabe im Prototyp** prüft die Anwendung den gesamten Wochenplan erneut.
+Offene Mindestbesetzungen, Pflichtrollen und Personalregelverstöße sperren die
+Freigabe. Offene Bedarfe aus der Prognose erfordern eine ausdrückliche Bestätigung.
+In der Planansicht, im Excel-Export und vor der Ausfall-Neuplanung wählen Sie den
+automatischen Ausgangsplan oder die Arbeitsversion.
 
 Die Anwendung bevorzugt vorhandene lokale Importdatenbanken und verwendet
 sonst `data/demo/planning.sqlite` und `data/demo/c10.sqlite`. In einem frischen

@@ -1,6 +1,7 @@
 """Exercise the application entry point, including both real C10 computations."""
 import json
 from datetime import date, timedelta
+from decimal import Decimal
 
 import pytest
 from streamlit.testing.v1 import AppTest
@@ -72,8 +73,10 @@ def check_metrics(app, problem, result):
     covered = sum(min(r['required'], r['assigned']) * r['slot_hours'] for r in rows)
     required = sum(r['required'] * r['slot_hours'] for r in rows)
     minimum = sum(max(0, r['minimum'] - r['assigned']) * r['slot_hours'] for r in rows)
-    cost = sum(a.shift.minutes * problem['employees'][a.employee].wage_cents / 6000
-               for a in result['assignments'])
+    cent_minutes = [a.shift.minutes * problem['employees'][a.employee].wage_cents for a in result['assignments']]
+    # The preview uses the legacy sum. The repair rounds the exact total once.
+    cost = (Decimal(sum(cent_minutes)) / 6000 if result['method'] == 'cp_sat_repair'
+            else sum(amount / 6000 for amount in cent_minutes))
     expected = {'Personalabdeckung': f'{covered / required:.2%}',
                 'Plankosten (EUR)': f'{cost:.2f}', 'Personallücke (h)': f'{required-covered:.2f}',
                 'Gedeckte Personalstunden': f'{covered:.2f}', 'Mindestbesetzungslücke (h)': f'{minimum:.2f}'}
