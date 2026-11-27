@@ -7,3 +7,20 @@ def remember_result(state,scenario,key,value):
         return False
     state[key]=value
     return True
+
+
+def preserve_page_inputs(state,section):
+    """Keep outage form widgets when Streamlit cleans up another page's keys."""
+    previous=state.get('_active_view')
+    owner=state.get('active_scenario')
+    if owner and previous!=section:
+        workspace=state.setdefault('scenario_workspaces',{}).setdefault(owner,{})
+        if previous=='Ausfall-Neuplanung':
+            for key in list(state):
+                if key.startswith('p4_'):
+                    workspace[key]=state[key]
+        if section=='Ausfall-Neuplanung':
+            for key,value in workspace.items():
+                if key.startswith('p4_'):
+                    state[key]=value
+    state['_active_view']=section

@@ -5,6 +5,7 @@ import hashlib
 import json
 import logging
 from datetime import datetime, timedelta
+from functools import lru_cache
 from time import perf_counter
 from zoneinfo import ZoneInfo
 
@@ -20,6 +21,8 @@ from .personnel_basis import from_export
 from .problem import build_problem, load_employees
 from .c10_rules import profile
 from .week_context import boundary_conflict
+from .progress import PhaseTracker, phase
+from restaurant_planning.runtime_cache import revisions
 
 SCENARIOS = {'original173': 'Originaler Personalbestand · 173 Mitarbeitende',
              'c10_173': 'Angepasstes C10 · 173 Mitarbeitende',
@@ -45,15 +48,34 @@ def scenario_people(scenario_id):
 
 def scenario_revision(scenario_id):
     paths = [DATABASE, C10_CONTEXT] if scenario_id=='c10_173' else [DEMO] if scenario_id=='demo199' else []
-    return tuple(hashlib.sha256(p.read_bytes()).hexdigest() for p in paths)
+    return revisions(paths)
 
 
 def forecast_week(start, method='random_forest'):
     """Recurse without observed target values; label extrapolation beyond 31 days."""
-    data, schedule = load_data(planning_database())
-    bundle = joblib.load(ROOT / 'models/demand_production.joblib')
-    if fingerprint(data, schedule) != bundle['data_fingerprint']:
+    database=planning_database().resolve()
+    model=ROOT/'models/demand_production.joblib'
+    with phase('Nachfrage für die Planwoche prognostizieren',.08):
+        frame,schedule,data_hash=_forecast_week_cached(pd.Timestamp(start).isoformat(),method,str(database),str(model),revisions([database,model]))
+    # Callers may adapt opening hours or add display columns. Never expose the
+    # shared cached DataFrame or schedule to mutation across scenarios/sessions.
+    return frame.copy(deep=True),dict(schedule),data_hash
+
+
+@lru_cache(maxsize=4)
+def _forecast_inputs(database,model,revision):
+    from pathlib import Path
+    data,schedule=load_data(Path(database))
+    bundle=joblib.load(model)
+    data_hash=fingerprint(data,schedule)
+    if data_hash!=bundle['data_fingerprint']:
         raise ValueError('Prognosemodell ist veraltet; erneut trainieren')
+    return data,bundle,schedule,data_hash
+
+
+@lru_cache(maxsize=16)
+def _forecast_week_cached(start,method,database,model,revision):
+    data,bundle,schedule,data_hash=_forecast_inputs(database,model,revision)
     origin = pd.Timestamp(bundle['forecast_origin'])
     start = pd.Timestamp(start).normalize()
     if start < origin:
@@ -73,11 +95,11 @@ def forecast_week(start, method='random_forest'):
     result = pd.concat(frames, ignore_index=True)
     result = result[(result.timestamp >= start) & (result.timestamp < end)].copy()
     result['simulation_extrapolation'] = (end-origin).days > 31
-    return result, schedule, fingerprint(data, schedule)
+    return result, schedule, data_hash
 
 
 def prepare_scenario(start, scenario_id, *, method='random_forest', capacity=6., minimum=2,
-                     strict=False, now=None, test_scenario=None):
+                     strict=False, now=None, test_scenario=None, _build_candidates=True):
     if scenario_id not in SCENARIOS:
         raise ValueError('Unbekanntes Planungsszenario')
     start = datetime.combine(pd.Timestamp(start).date(), datetime.min.time())
@@ -96,7 +118,8 @@ def prepare_scenario(start, scenario_id, *, method='random_forest', capacity=6.,
             raise ValueError('Angepasstes C10 verwendet ausschließlich die geprüfte Woche 23.–29.11.2026 mit Random Forest, Produktivität 6, Mindestbesetzung 2 und weichen Vertragsuntergrenzen')
         from .service import prepare
         problem = prepare(start, ['F01','F02','F03','F04'], method, policy, now,
-                          database=DATABASE, week_document=json.loads(C10_CONTEXT.read_text(encoding='utf8')))
+                          database=DATABASE, week_document=json.loads(C10_CONTEXT.read_text(encoding='utf8')),
+                          **({} if _build_candidates else {'_build_candidates':False}))
         problem.update(scenario_id=scenario_id, original_provenance=dict(
             source='fresh_c10_scenario', scenario_id=scenario_id,
             scenario_inputs_sha256=scenario_revision(scenario_id)))
@@ -143,7 +166,8 @@ def prepare_scenario(start, scenario_id, *, method='random_forest', capacity=6.,
         from restaurant_planning.forecasting.data import scheduled_hours
         predicted['open_hours'] = [scheduled_hours(r.timestamp, r.branch_id, schedule) for r in predicted.itertuples()]
     demand = derive_staff(predicted, CapacityAssumptions(float(capacity), int(minimum)))
-    problem = build_problem(demand, schedule, employees, policy, start, start+timedelta(days=7), now, context)
+    problem = build_problem(demand, schedule, employees, policy, start, start+timedelta(days=7), now, context,
+                            **({} if _build_candidates else {'_build_candidates':False}))
     problem['adjacent_by_person'] = {}
     for duty in adjacent:
         problem['adjacent_by_person'].setdefault(duty.employee, []).append(duty)
@@ -160,10 +184,22 @@ def prepare_scenario(start, scenario_id, *, method='random_forest', capacity=6.,
     return problem
 
 
-def compute_scenario(start, scenario_id, *, rebuild_seconds=None, cp_seconds=None, **kwargs):
+def compute_scenario(start, scenario_id, *, rebuild_seconds=None, cp_seconds=None, progress=None, **kwargs):
+    """Always run a fresh search; only deterministic input work is memoized."""
+    if '_build_candidates' in kwargs:
+        raise ValueError('Eine Neuberechnung benötigt den vollständigen Kandidatenraum')
+    tracker=PhaseTracker(progress)
+    with tracker.activate():
+        problem,result,baseline=_compute_scenario(start,scenario_id,rebuild_seconds=rebuild_seconds,cp_seconds=cp_seconds,**kwargs)
+        result['performance']=tracker.summary()
+    return problem,result,baseline
+
+
+def _compute_scenario(start, scenario_id, *, rebuild_seconds=None, cp_seconds=None, **kwargs):
     from .c10_week_search import plan_week
     from .c10_contract_start import complete_time_grid
-    problem = prepare_scenario(start, scenario_id, **kwargs)
+    with phase('Personaldaten und Regeln für das Szenario vorbereiten',.02):
+        problem = prepare_scenario(start, scenario_id, **kwargs)
     known={a.key for a in problem['assignments']}
     problem['assignments'].extend(a for a in problem['context'].locked if a.key not in known)
     problem,_=complete_time_grid(problem)
@@ -192,12 +228,14 @@ def compute_scenario(start, scenario_id, *, rebuild_seconds=None, cp_seconds=Non
         chosen=result['assignments']; stages=[]; pattern_stages=[]
         for iteration in range(3):
             if not any(r['shortage'] or r['role_shortage'] or r['minimum_shortage'] for r in coverage(problem,chosen)):break
-            chosen,patterns=complete_by_patterns(problem,chosen,cycles=8)
+            with phase(f'Demo199: Wochenmuster verbessern, Durchlauf {iteration+1}',.85):
+                chosen,patterns=complete_by_patterns(problem,chosen,cycles=8)
             pattern_stages.extend(dict(pass_index=iteration,**record) for record in patterns)
             retain_generated(chosen)
             # Week-pattern changes can alter duty counts. The tested C10 moves
             # then close remaining clock/weekday gaps in that fresh incumbent.
-            chosen,moves=targeted_completion(problem,chosen,seconds=80)
+            with phase(f'Demo199: Dienste verschieben, Durchlauf {iteration+1}',.88):
+                chosen,moves=targeted_completion(problem,chosen,seconds=80)
             stages.extend(dict(pass_index=iteration,**record) for record in moves)
             retain_generated(chosen)
         result = finish(problem, chosen, 'c10_fresh_week_patterns', result['metrics']['seconds']+perf_counter()-begin,
@@ -205,14 +243,16 @@ def compute_scenario(start, scenario_id, *, rebuild_seconds=None, cp_seconds=Non
         logger.info('Fresh %s weekday completion: %s',scenario_id,result['metrics'])
     if result.get('complete'):
         from .c10_contract_start import verify_cp_witness
-        witness = verify_cp_witness(dict(problem, assignments=result['assignments']), result['assignments'])
+        with phase('Vollständigen Plan zusätzlich mit CP-SAT bestätigen',.95):
+            witness = verify_cp_witness(dict(problem, assignments=result['assignments']), result['assignments'])
         if witness['status'] not in ('OPTIMAL', 'FEASIBLE'):
             raise RuntimeError('Vollbesetzung nicht durch CP-SAT bestätigt')
         result['cp_witness'] = witness
     result['scenario_id'] = scenario_id
     result['reference_plan_used'] = False
-    for output in (result,baseline):
-        week_metrics(problem,output)
+    with phase('Arbeitsstunden und Kosten für die Planwoche auswerten',.98):
+        for output in (result,baseline):
+            week_metrics(problem,output)
     return problem, result, baseline
 
 

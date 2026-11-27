@@ -79,7 +79,7 @@ def test_c10_third_workspace_fresh_plan_sickness_and_switching(monkeypatch):
     assert field(app,'date_input','Wochenbeginn (Montag)').value==date(2026,11,23)
     assert field(app,'date_input','Wochenbeginn (Montag)').disabled
     assert field(app,'selectbox','Bestellungen pro Mitarbeiterstunde').disabled
-    field(app,'button','Schichtplan erstellen').click().run(timeout=300)
+    field(app,'button','Neuen Plan berechnen').click().run(timeout=300)
     assert not app.exception, [w.message for w in app.exception]
     assert 'planning_result' in app.session_state, [w.value for w in app.error]
     cached=app.session_state['planning_result'];_,p,r,_=cached
@@ -93,7 +93,8 @@ def test_c10_third_workspace_fresh_plan_sickness_and_switching(monkeypatch):
     assert sum(map(len,p['adjacent_by_person'].values()))==607
     assert not errors(p,r['assignments'],check_contract=True)
     assert export_excel(p,r).startswith(b'PK')
-    assert field(app,'metric','Personalabdeckung').value==f"{r['metrics']['coverage_ratio']:.2%}"
+    from restaurant_planning.ui.theme import number
+    assert field(app,'metric','Personalabdeckung').value==number(r['metrics']['coverage_ratio']*100,2,' %')
     field(app,'radio','Ansicht').set_value('Ausfall-Neuplanung').run()
     source=field(app,'selectbox','Ausgangsplan')
     assert source.options==['Aktueller Plan aus der Schichtplanung']

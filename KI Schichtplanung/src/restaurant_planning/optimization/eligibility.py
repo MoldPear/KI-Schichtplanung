@@ -1,9 +1,35 @@
 """Kandidatenfilter und gemeinsam geprüfte harte Personalregeln."""
 from datetime import datetime,timedelta,time
+from contextlib import contextmanager
+from contextvars import ContextVar
+from functools import lru_cache
+from zoneinfo import ZoneInfo
 from .domain import utc_minute
 from restaurant_planning.models.time import interval
 
 DAYS=['Mo','Di','Mi','Do','Fr','Sa','So']
+_interval_cache=ContextVar('eligibility_interval_cache',default=None)
+
+
+@contextmanager
+def preparation_cache():
+    """Reuse immutable interval expansions only within one candidate build.
+
+    Never retain employee details across runs or illness-context changes.
+    Every actual eligibility check still runs, including notice and absences.
+    """
+    token=_interval_cache.set({})
+    try:
+        yield
+    finally:
+        _interval_cache.reset(token)
+
+
+@lru_cache(maxsize=32768)
+def has_night_work(start_utc,end_utc):
+    zone=ZoneInfo('Europe/Berlin')
+    return any((hour:=datetime.fromtimestamp(minute*60,zone).hour)<6 or hour>=23
+               for minute in range(start_utc,end_utc,15))
 
 
 def overlap(a,b,c,d): return a<d and c<b
@@ -23,6 +49,16 @@ def contains_interval(intervals,start,end):
 
 
 def weekly_intervals(employee,category,start,end):
+    cache=_interval_cache.get()
+    if cache is None:
+        return _weekly_intervals(employee,category,start,end)
+    key=(id(employee),category,start.date(),end.date())
+    if key not in cache:
+        cache[key]=tuple(_weekly_intervals(employee,category,start,end))
+    return iter(cache[key])
+
+
+def _weekly_intervals(employee,category,start,end):
     keys={'Verfügbarkeit':('verfuegbar_ab','verfuegbar_bis'),
           'Abruf-Referenzfenster':('referenzzeit_von','referenzzeit_bis'),
           'Schulzeiten':('unterricht_von','unterricht_bis')}
@@ -85,11 +121,8 @@ def eligibility(employee,shift,role,policy,now,context):
         if overlap(shift.start,shift.end,midnight,midnight+timedelta(days=1)):
             if day.weekday()>=5 and a.get('wochenendverfuegbar_grundsaetzlich')!='Ja': return 'weekend'
         day+=timedelta(days=1)
-    if a.get('bereitschaft_nachtschicht')!='Ja':
-        for minute in range(shift.start_utc,shift.end_utc,15):
-            from zoneinfo import ZoneInfo
-            hour=datetime.fromtimestamp(minute*60,ZoneInfo('Europe/Berlin')).hour
-            if hour<6 or hour>=23: return 'night_consent'
+    if a.get('bereitschaft_nachtschicht')!='Ja' and has_night_work(shift.start_utc,shift.end_utc):
+        return 'night_consent'
     if not contains_interval(weekly_intervals(employee,'Verfügbarkeit',shift.start,shift.end),shift.start,shift.end): return 'availability'
     for absence in employee.details.get('Abwesenheiten',[]):
         if absence['status']=='Genehmigt':

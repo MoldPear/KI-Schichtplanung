@@ -8,11 +8,17 @@ from ortools.sat.python import cp_model
 
 from .domain import PlanningContext, utc_minute
 from .eligibility import eligibility, incompatible, overlap, week_cap, merge_intervals, preference_penalty
+from .eligibility import preparation_cache
 from .replan_audit import (local_time, monday, footprint, workdays, effective_work,
                           coverage, personnel_errors, comparison, audit_replan)
 
 
 def prepare_replan(problem,original,absences,now,protected_keys=(),boundary=(),boundary_complete=False):
+    with preparation_cache():
+        return _prepare_replan(problem,original,absences,now,protected_keys,boundary,boundary_complete)
+
+
+def _prepare_replan(problem,original,absences,now,protected_keys=(),boundary=(),boundary_complete=False):
     """Fresh candidate selection; no mutation of problem, employees or cached plans.
 
     Absence-overlapping originals are recorded unchanged as commitments, with

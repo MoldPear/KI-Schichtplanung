@@ -41,10 +41,14 @@ def additive_completion(problem,chosen):
         return sum(int(staff[j]<max(slots[j].demand,slots[j].minimum))*1000+
                    int(a.role in roles and roles[a.role][j]<slots[j].roles.get(a.role,0))*10 for j in ids)
     caps={k:week_cap(e,problem['policy'],problem['start'].date()) for k,e in problem['employees'].items()}
+    deficient_by_shift={}
     for i,a in enumerate(problem['assignments']):
         if a.shift.branch not in deficient or a.key in selected or a.key in booked:continue
         if used[a.employee]+a.shift.minutes>caps[a.employee]:continue
-        ids=tuple(j for j in deficient[a.shift.branch] if a.shift.covers(slots[j]))
+        coverage_key=(a.shift.branch,a.shift.work)
+        if coverage_key not in deficient_by_shift:
+            deficient_by_shift[coverage_key]=tuple(j for j in deficient[a.shift.branch] if a.shift.covers(slots[j]))
+        ids=deficient_by_shift[coverage_key]
         if not ids:continue
         value=gain(a,ids)
         if value:heap.append((-value,a.shift.minutes,i,ids))

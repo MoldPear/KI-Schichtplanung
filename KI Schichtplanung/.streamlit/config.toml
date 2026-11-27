@@ -7,8 +7,18 @@ gatherUsageStats = false
 
 [theme]
 base = "light"
-primaryColor = "#147D75"
-backgroundColor = "#f6f8fc"
-secondaryBackgroundColor = "#eaf0f7"
-textColor = "#15283f"
+primaryColor = "#008078"
+backgroundColor = "#F2F4F1"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#122C34"
 font = "sans serif"
+baseFontSize = 17
+chartCategoricalColors = ["#008078", "#327877", "#CC7735", "#122C34", "#91BEB1", "#50676D"]
+dataframeHeaderBackgroundColor = "#DAECE5"
+dataframeBorderColor = "#DCE3DD"
+
+[theme.sidebar]
+backgroundColor = "#122C34"
+secondaryBackgroundColor = "#25454C"
+textColor = "#F2F4F1"
+primaryColor = "#008078"

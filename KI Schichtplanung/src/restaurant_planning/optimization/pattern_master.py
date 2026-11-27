@@ -10,10 +10,16 @@ from scipy.sparse import coo_matrix,vstack
 
 from .c10_audit import coverage,errors
 from .eligibility import eligibility
+from .eligibility import preparation_cache
 from .role_refinement import geometry,refine
 
 
 def select_weeks(problem,library,branch,warm,seconds,forbidden=()):
+    with preparation_cache():
+        return _select_weeks(problem,library,branch,warm,seconds,forbidden)
+
+
+def _select_weeks(problem,library,branch,warm,seconds,forbidden=()):
     started=perf_counter();records=[];person_columns=defaultdict(list)
     refs=defaultdict(list);possible=defaultdict(list);union=defaultdict(list);role_cache={}
     lookup={(s.branch,s.start):j for j,s in enumerate(problem['slots'])}

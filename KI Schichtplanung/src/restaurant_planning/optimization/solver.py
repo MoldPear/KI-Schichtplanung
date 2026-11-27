@@ -11,14 +11,21 @@ def indices(problem):
     cover=[[] for _ in problem['slots']]
     by_employee=defaultdict(list)
     lookup={(s.branch,s.start):i for i,s in enumerate(problem['slots'])}
+    shift_slots={}
     for i,assignment in enumerate(problem['assignments']):
         by_employee[assignment.employee].append(i)
-        for begin,end in assignment.shift.work:
-            t=begin
-            while t<end:
-                s=lookup.get((assignment.shift.branch,t))
-                if s is not None and end>=problem['slots'][s].end: cover[s].append(i)
-                t+=timedelta(minutes=15)
+        shift=assignment.shift
+        coverage_key=(shift.branch,shift.work)
+        if coverage_key not in shift_slots:
+            ids=[]
+            for begin,end in shift.work:
+                t=begin
+                while t<end:
+                    s=lookup.get((shift.branch,t))
+                    if s is not None and end>=problem['slots'][s].end: ids.append(s)
+                    t+=timedelta(minutes=15)
+            shift_slots[coverage_key]=ids
+        for s in shift_slots[coverage_key]: cover[s].append(i)
     return cover,by_employee
 
 

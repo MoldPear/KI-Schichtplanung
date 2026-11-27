@@ -7,6 +7,7 @@ from collections import defaultdict
 from datetime import timedelta
 import hashlib
 import logging
+import os
 import random
 from concurrent.futures import ThreadPoolExecutor
 from time import perf_counter
@@ -16,11 +17,26 @@ from .c10_audit import coverage,errors
 from .c10_rules import add_constraints,hint_week
 from .domain import Assignment,Shift
 from .eligibility import eligibility,incompatible
+from .eligibility import preparation_cache
+from .progress import phase
 from .role_refinement import geometry
 from .scenario_completion import boundary_candidates
 
 
+def pricing_parallelism():
+    # Each independent pricing solve retains its original four CP workers and
+    # time budget. Queue every employee, but avoid 4 x 4 native workers on a
+    # machine with fewer than 16 logical CPUs.
+    cpus=getattr(os,'process_cpu_count',os.cpu_count)() or 1
+    return min(4,max(1,cpus//4))
+
+
 def prepare_employee(problem,identifier,seed,candidates):
+    with preparation_cache():
+        return _prepare_employee(problem,identifier,seed,candidates)
+
+
+def _prepare_employee(problem,identifier,seed,candidates):
     employee=problem['employees'][identifier]
     q=dict(problem,employees={identifier:employee})
     fixed=[a for a in problem['context'].locked if a.employee==identifier]
@@ -77,6 +93,11 @@ def prepare_employee(problem,identifier,seed,candidates):
 
 
 def price_employee(data,weights,seed,seconds,duals=None,workers=4):
+    with preparation_cache():
+        return _price_employee(data,weights,seed,seconds,duals,workers)
+
+
+def _price_employee(data,weights,seed,seconds,duals=None,workers=4):
     if not data['candidates']:return False
     rng=random.Random(seed);model=data['model'];x=data['x']
     if duals and any(v for values in duals.values() for v in values):
@@ -186,7 +207,8 @@ def complete_by_patterns(problem,chosen,*,cycles=8,price_seconds=.5,master_secon
         rows=coverage(problem,chosen)
         if not any(r['branch_id']==branch and (r['shortage'] or r['minimum_shortage'] or r['role_shortage']) for r in rows):continue
         people={k:e for k,e in problem['employees'].items() if e.home==branch}
-        library={k:prepare_employee(problem,k,[a for a in chosen if a.employee==k],by_employee[k]) for k in people}
+        with phase(f'Wochenmuster für {branch} vorbereiten'):
+            library={k:prepare_employee(problem,k,[a for a in chosen if a.employee==k],by_employee[k]) for k in people}
         forbidden=[];duals=None
         logging.getLogger(__name__).info('Fresh pattern library %s: %s people',branch,len(library))
         for cycle in range(cycles):
@@ -195,9 +217,10 @@ def complete_by_patterns(problem,chosen,*,cycles=8,price_seconds=.5,master_secon
             weights=[1+200*r['shortage']+300*r['role_shortage']+200*r['minimum_shortage'] for r in rows]
             def price(data):
                 for n in range(2):price_employee(data,weights,53+cycle*7+n,price_seconds,duals)
-            with ThreadPoolExecutor(max_workers=4) as executor:
-                list(executor.map(price,library.values()))
-            local,info=select_weeks(problem,library,branch,[a for a in chosen if a.shift.branch==branch],master_seconds,forbidden)
+            with phase(f'Wochenmuster für {branch}: Suchlauf {cycle+1}/{cycles}'):
+                with ThreadPoolExecutor(max_workers=pricing_parallelism()) as executor:
+                    list(executor.map(price,library.values()))
+                local,info=select_weeks(problem,library,branch,[a for a in chosen if a.shift.branch==branch],master_seconds,forbidden)
             duals=info.pop('_pricing_duals',None)
             info['new_patterns_generated']=sum(len(data['patterns']) for data in library.values())-previous_columns
             selection=info.pop('_selection',{})
@@ -207,7 +230,9 @@ def complete_by_patterns(problem,chosen,*,cycles=8,price_seconds=.5,master_secon
             trial=[a for a in chosen if a.shift.branch!=branch]+local;quality=score(trial)
             accepted=quality<best and not errors(problem,trial,check_contract=True)
             if accepted:chosen=trial;best=quality
-            statistics.append(dict(cycle=cycle,accepted=accepted,total_seconds=perf_counter()-started,**info))
+            statistics.append(dict(cycle=cycle,accepted=accepted,total_seconds=perf_counter()-started,
+                                   pricing_parallel_workers=pricing_parallelism(),pricing_tasks=len(library),
+                                   pricing_solver_workers=4,**info))
             logging.getLogger(__name__).info('Fresh pattern master %s cycle %s: %s, gaps=%s, added=%s',branch,cycle,info['status'],best,info['new_patterns_generated'])
             if info.get('gap_quarters')==0:break
         # Retain only columns generated in this run, so another bounded pass can

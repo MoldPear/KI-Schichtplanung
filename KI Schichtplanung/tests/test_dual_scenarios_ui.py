@@ -82,7 +82,7 @@ def test_replanning_refuses_changed_demo_inputs_before_loading(monkeypatch):
                planning_result=(signature,{'scenario_id':'demo199'},{'assignments':[object()]},None),
                phase4_loaded=object(),phase4_result=object())
     messages=[]
-    fake=SimpleNamespace(session_state=state,header=lambda *a:None,warning=lambda *a:None,
+    fake=SimpleNamespace(session_state=state,header=lambda *a:None,subheader=lambda *a:None,warning=lambda *a:None,
                          selectbox=lambda label,choices,**kw:choices[0],error=messages.append)
     monkeypatch.setattr(replanning,'st',fake)
     monkeypatch.setattr(replanning,'input_revision',lambda *a:revision)

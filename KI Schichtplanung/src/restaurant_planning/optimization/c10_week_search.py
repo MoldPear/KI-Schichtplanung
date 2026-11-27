@@ -9,6 +9,8 @@ from .c10_audit import errors
 from .eligibility import incompatible, preference_penalty, week_cap
 from .role_refinement import geometry, refine
 from .partial import finish, solve_branch
+from .progress import phase
+from .eligibility import preparation_cache
 
 
 def repair_coverage(problem,chosen,*,seconds=120,rounds=2,require_complete=False):
@@ -81,15 +83,23 @@ class Layout:
         self.reps=[v[0] for v in self.options]
         self.key_to_geo={a.key:i for i,v in enumerate(self.options) for a in v}
         self.reverse=[]
+        shift_indices={}
         for a in self.reps:
-            ids=[]
-            for begin,end in a.shift.work:
-                t=begin
-                while t<end:
-                    q=lookup.get((a.shift.branch,t))
-                    if q is not None: ids.append(q)
-                    t+=timedelta(minutes=15)
-            self.reverse.append(np.array(ids,dtype=np.int32))
+            coverage_key=(a.shift.branch,a.shift.work)
+            if coverage_key not in shift_indices:
+                ids=[]
+                for begin,end in a.shift.work:
+                    t=begin
+                    while t<end:
+                        q=lookup.get((a.shift.branch,t))
+                        if q is not None: ids.append(q)
+                        t+=timedelta(minutes=15)
+                shift_indices[coverage_key]=np.array(ids,dtype=np.int32)
+            self.reverse.append(shift_indices[coverage_key])
+        self.coverage_keys=[(id(ids),tuple(a.role for a in options)) for ids,options in zip(self.reverse,self.options)]
+        coverage_groups={}
+        self.coverage_group_ids=[coverage_groups.setdefault(key,len(coverage_groups)) for key in self.coverage_keys]
+        self.coverage_group_count=len(coverage_groups)
         self.need=np.array([s.demand for s in self.slots],dtype=np.int32)
         self.roles=sorted(p['policy']['role_requirements'])
         self.role_targets={r:np.array([s.roles.get(r,0) for s in self.slots]) for r in self.roles}
@@ -124,25 +134,39 @@ class Layout:
 
 
 def global_greedy(p,layout,seed,mode='global',fixed=(),free=None):
+    with preparation_cache():
+        return _global_greedy(p,layout,seed,mode,fixed,free)
+
+
+def _global_greedy(p,layout,seed,mode='global',fixed=(),free=None):
     """Global absolute marginal gain, generated only from unselected candidates."""
     fixed=list({a.key:a for a in list(p['context'].locked)+list(fixed)}.values())
     rng=random.Random(seed); counts,roles=layout.counts(fixed)
     tie=list(range(len(layout.reps))) if mode=='ordered' else [rng.random() for _ in layout.reps]
     heap=[]; chosen=list(fixed); occupied=defaultdict(list)
     used=defaultdict(int)
+    caps={k:week_cap(e,p['policy'],p['start'].date()) for k,e in p['employees'].items()}
     from .c10_rules import footprint
     for a in {a.key:a for a in p['context'].reserve+p['context'].locked+list(fixed)}.values():
         occupied[a.employee].append(a)
         used[a.employee]+=sum(n for d,n in footprint(a).items() if p['start'].date()<=d<p['end'].date())
     for i,n in p['context'].leave_credits.items(): used[i]+=n
     impossible=set(); selected=set(); rejected=0; pops=0
+    coverage_scores=[None]*layout.coverage_group_count
+    coverage_versions=[-1]*layout.coverage_group_count
+    coverage_version=0
     def evaluate(i):
         ids=layout.reverse[i]
-        quantity=int(np.count_nonzero(counts[ids]<layout.need[ids]))
-        role_scores=[int(np.count_nonzero(roles[a.role][ids]<layout.role_targets[a.role][ids])) if a.role in roles else 0
-                     for a in layout.options[i]]
-        best=max(range(len(role_scores)),key=lambda j:(role_scores[j],-j))
-        value=quantity*1000+role_scores[best]*10
+        key=layout.coverage_group_ids[i]
+        if coverage_versions[key]!=coverage_version:
+            quantity=int(np.count_nonzero(counts[ids]<layout.need[ids]))
+            role_scores=[int(np.count_nonzero(roles[a.role][ids]<layout.role_targets[a.role][ids])) if a.role in roles else 0
+                         for a in layout.options[i]]
+            best=max(range(len(role_scores)),key=lambda j:(role_scores[j],-j))
+            coverage_scores[key]=(quantity,best,role_scores[best])
+            coverage_versions[key]=coverage_version
+        quantity,best,role_gain=coverage_scores[key]
+        value=quantity*1000+role_gain*10
         if p['policy']['enforce_contract_minimum']:
             e=p['employees'][layout.reps[i].employee]
             remaining=max(0,round(float(e.attributes.get('flex_untergrenze_stunden',0))*60)-used[e.id])
@@ -163,13 +187,16 @@ def global_greedy(p,layout,seed,mode='global',fixed=(),free=None):
         if value < -last-1e-8:
             heapq.heappush(heap,(-value,tie[i],i)); continue
         e=p['employees'][a.employee]
-        if used[a.employee]+a.shift.minutes>week_cap(e,p['policy'],p['start'].date()) or any(incompatible(a,b,e,p['policy']) for b in occupied[a.employee]):
+        if used[a.employee]+a.shift.minutes>caps[a.employee] or any(incompatible(a,b,e,p['policy']) for b in occupied[a.employee]):
             impossible.add(i); rejected+=1; continue
         trial=[v for v in chosen if v.employee==a.employee]+[a]
         if errors(p,trial): impossible.add(i); rejected+=1; continue
         chosen.append(a); selected.add(i); occupied[a.employee].append(a); used[a.employee]+=a.shift.minutes
         ids=layout.reverse[i]; counts[ids]+=1
         if a.role in roles: roles[a.role][ids]+=1
+        # Marginal coverage is shared only until the next accepted duty. Hour
+        # deficits, compatibility and the full resource audit remain individual.
+        coverage_version+=1
     assert not errors(p,chosen)
     return chosen,dict(geometries=len(layout.reps),heap_pops=pops,rejected=rejected,mode=mode)
 
@@ -211,14 +238,16 @@ def plan_week(problem, *, seed=53, rebuild_seconds=60, cp_seconds=40):
     from .c10_contract_start import complete_time_grid
     problem,time_grid=complete_time_grid(problem)
     full_problem=problem
-    layout = Layout(problem)
-    starts = [global_greedy(problem, layout, seed+i)[0] for i in range(3)]
-    initial, _ = refine(problem, min(starts,key=layout.quality), 3)
+    with phase('Schichtmöglichkeiten aufbereiten und Startpläne erstellen',.25):
+        layout = Layout(problem)
+        starts = [global_greedy(problem, layout, seed+i)[0] for i in range(3)]
+        initial, _ = refine(problem, min(starts,key=layout.quality), 3)
     start_diagnostics=[dict(time_grid_completion=time_grid)]; restricted=False; legal_start=True
     if errors(problem,initial,check_contract=True):
         from .c10_contract_start import repair_start,candidate_pool
         for limit in (256,1024):
-            repaired,info=repair_start(problem,layout,initial,seconds=max(2,min(8,cp_seconds/4)),limit=limit)
+            with phase(f'Vertragsstunden im Startplan prüfen und reparieren ({limit} Kandidaten)',.3):
+                repaired,info=repair_start(problem,layout,initial,seconds=max(2,min(8,cp_seconds/4)),limit=limit)
             start_diagnostics.append(info)
             if repaired is not None:
                 initial=repaired; break
@@ -236,36 +265,42 @@ def plan_week(problem, *, seed=53, rebuild_seconds=60, cp_seconds=40):
         layout=Layout(problem);restricted=True
     if legal_start:
         baseline = finish(problem,initial,'c10_fresh_portfolio',perf_counter()-started)
-        chosen,_ = iterated_greedy(problem,layout,initial,rebuild_seconds,seed)
-        chosen,_ = refine(problem,chosen,3)
+        with phase('Schichtzuordnungen schrittweise verbessern',.35):
+            chosen,_ = iterated_greedy(problem,layout,initial,rebuild_seconds,seed)
+            chosen,_ = refine(problem,chosen,3)
     else:
         baseline=dict(status='NO_VALID_START',complete=False,assignments=[],coverage=[],metrics={})
         chosen=[]
     branches = sorted(problem['schedule'])
     groups = [branches] if problem['policy']['confirmed_mobility'] else [[b] for b in branches]
     duties = []
-    for group in groups:
+    for group_index,group in enumerate(groups):
         sub = dict(problem,slots=[s for s in problem['slots'] if s.branch in group],
                    schedule={b:problem['schedule'][b] for b in group},
                    employees={i:e for i,e in problem['employees'].items() if e.home in group},
                    assignments=[a for a in problem['assignments'] if a.shift.branch in group],
                    policy=dict(problem['policy'],solver_seconds=cp_seconds/len(groups),seed=seed))
-        items,stat = solve_branch(sub,[a for a in chosen if a.shift.branch in group])
+        with phase('Wochenplan optimieren: '+', '.join(group),.45+.2*group_index/len(groups)):
+            items,stat = solve_branch(sub,[a for a in chosen if a.shift.branch in group])
         duties.extend(items)
         start_diagnostics.append(dict(branches=group,**stat))
     if errors(problem,duties,check_contract=True):
         result=dict(status='NO_VALID_PLAN',complete=False,assignments=[],coverage=[],employee_hours=[],conflicts=[],metrics={},release_blockers=problem['policy']['release_blockers'],start_diagnostics=start_diagnostics,restricted_candidate_search=restricted)
         return result,baseline
-    duties,roles = refine(problem,duties,3)
+    with phase('Rollenbesetzung prüfen und verbessern',.65):
+        duties,roles = refine(problem,duties,3)
     residual=[]
     if restricted:
-        duties,residual=repair_coverage(problem,duties,seconds=cp_seconds)
-        duties,completion=repair_coverage(problem,duties,seconds=cp_seconds*2,rounds=1,require_complete=True)
+        with phase('Besetzungslücken mit zusätzlichen Suchläufen schließen',.7):
+            duties,residual=repair_coverage(problem,duties,seconds=cp_seconds)
+            duties,completion=repair_coverage(problem,duties,seconds=cp_seconds*2,rounds=1,require_complete=True)
         residual.extend(completion)
         from .c10_contract_start import additive_completion,verify_cp_witness
-        duties,additions=additive_completion(full_problem,duties);residual.append(additions)
+        with phase('Gesamten Kandidatenraum auf weitere zulässige Dienste prüfen',.75):
+            duties,additions=additive_completion(full_problem,duties);residual.append(additions)
         from .c10_local_moves import targeted_completion
-        duties,moves=targeted_completion(full_problem,duties,seconds=cp_seconds)
+        with phase('Verbleibende Lücken durch Dienständerungen bearbeiten',.8):
+            duties,moves=targeted_completion(full_problem,duties,seconds=cp_seconds)
         residual.append(dict(duty_move_completion=moves))
         known={a.key for a in full_problem['assignments']}
         extension=[a for a in duties if a.key not in known]
@@ -279,5 +314,6 @@ def plan_week(problem, *, seed=53, rebuild_seconds=60, cp_seconds=40):
             if witness['status'] not in ('OPTIMAL','FEASIBLE'):
                 raise RuntimeError('C10 completion not confirmed by CP-SAT: '+witness['status'])
             residual.append(dict(final_cp_witness=witness))
-    result = finish(full_problem,duties,'c10_fresh_cp_sat',perf_counter()-started,dict(role_refinement=roles,start_diagnostics=start_diagnostics,coverage_repair=residual,restricted_candidate_search=restricted))
+    with phase('Ergebnis unabhängig prüfen und auswerten'):
+        result = finish(full_problem,duties,'c10_fresh_cp_sat',perf_counter()-started,dict(role_refinement=roles,start_diagnostics=start_diagnostics,coverage_repair=residual,restricted_candidate_search=restricted))
     return result,baseline

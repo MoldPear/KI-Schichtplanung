@@ -6,6 +6,8 @@ import logging
 from ortools.sat.python import cp_model
 from .domain import Assignment,Shift
 from .eligibility import eligibility
+from .eligibility import preparation_cache
+from .progress import phase
 from .problem import is_open
 from .week_context import boundary_conflict
 from .c10_rules import add_constraints
@@ -20,14 +22,22 @@ def targeted_completion(problem,chosen,*,seconds=120):
             dict(all_week=True,max_move_minutes=240,seconds=2*unit),
             dict(all_week=True,max_move_minutes=90,length_change_minutes=120,seconds=3*unit),
             dict(all_week=True,max_move_minutes=60,day_relocations=True,seconds=3*unit)]
-    for scope in scopes:
+    for scope_index,scope in enumerate(scopes):
         for branch in sorted(problem['schedule']):
-            chosen,info=move_duties(problem,chosen,branch,**scope);stages.append(info)
+            with phase(f'Dienständerungen für {branch} prüfen, Suchbereich {scope_index+1}/{len(scopes)}'):
+                chosen,info=move_duties(problem,chosen,branch,**scope);stages.append(info)
         if all(r['shortage']==r['role_shortage']==r['minimum_shortage']==0 for r in coverage(problem,chosen)):break
     return chosen,stages
 
 
 def move_duties(problem,chosen,branch,*,radius_hours=12,max_move_minutes=60,seconds=45,all_week=False,length_change_minutes=0,day_relocations=False):
+    with preparation_cache():
+        return _move_duties(problem,chosen,branch,radius_hours=radius_hours,max_move_minutes=max_move_minutes,
+                            seconds=seconds,all_week=all_week,length_change_minutes=length_change_minutes,
+                            day_relocations=day_relocations)
+
+
+def _move_duties(problem,chosen,branch,*,radius_hours=12,max_move_minutes=60,seconds=45,all_week=False,length_change_minutes=0,day_relocations=False):
     """One legal variant per existing duty, including a genuine unchanged option.
 
     All quarters in the branch, not only the holes, are hard coverage constraints.

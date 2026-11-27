@@ -15,6 +15,7 @@ def test_gitignore_protects_local_artifacts_and_keeps_project_files_visible():
         'data/interim/probe','data/processed/planning.sqlite',
         'data/processed/pytest.xml','data/backups/probe/old.py',
         'data/demo/unreviewed.sqlite',
+        'data/demo/reference_plans/unreviewed.json',
         'models/arbitrary.bin',
         'reports/phase2/unreviewed.csv','reports/phase3_2/cp_sat/plan.xlsx',
         'reports/maintenance_tests.xml','reports/phase3_3/qa/node_modules/probe',
@@ -23,9 +24,12 @@ def test_gitignore_protects_local_artifacts_and_keeps_project_files_visible():
     visible.update(prefix+p for p in [
         '.gitignore','README.md','pyproject.toml','requirements-lock.txt','app.py',
         'src/restaurant_planning/__init__.py','src/restaurant_planning/ui/planning.py',
+        'src/restaurant_planning/ui/styles.css','src/restaurant_planning/ui/theme.py','docs/ui_design.md',
         'config/planning.json','config/reference_phase33.json','tests/test_git_hygiene.py',
         'models/demand_production.joblib','models/demand_evaluation.joblib',
         'data/demo/planning.sqlite','data/demo/c10.sqlite','data/demo/manifest.json',
+        'data/demo/reference_plans/manifest.json','data/demo/reference_plans/original173.json.gz',
+        'data/demo/reference_plans/c10_173.json.gz','data/demo/reference_plans/demo199.json.gz',
         'data/demo/README.md','reports/phase2/metadata.json',
         'scripts/start_app.ps1','docs/test_maintenance.md',
         'reports/README.md','reports/test_results.md','.streamlit/config.toml','.env.example'])

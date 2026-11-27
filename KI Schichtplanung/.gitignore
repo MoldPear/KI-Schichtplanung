@@ -13,6 +13,12 @@
 !/data/demo/c10.sqlite
 !/data/demo/manifest.json
 !/data/demo/README.md
+!/data/demo/reference_plans/
+/data/demo/reference_plans/*
+!/data/demo/reference_plans/manifest.json
+!/data/demo/reference_plans/original173.json.gz
+!/data/demo/reference_plans/c10_173.json.gz
+!/data/demo/reference_plans/demo199.json.gz
 
 # Nur die zwei geprueften RF-Artefakte veroeffentlichen; weitere Modelle bleiben lokal.
 /models/*

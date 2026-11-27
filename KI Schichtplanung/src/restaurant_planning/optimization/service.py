@@ -48,7 +48,7 @@ def apply_test_scenario(policy,schedule,scenario):
     return validate_policy(policy),schedule
 
 
-def prepare(start,branches,method='random_forest',policy=None,now=None,context=None,test_scenario=None,*,database=None,model_path=None,week_document=None):
+def prepare(start,branches,method='random_forest',policy=None,now=None,context=None,test_scenario=None,*,database=None,model_path=None,week_document=None,_build_candidates=True):
     policy=copy.deepcopy(policy or load_policy())
     now=now or datetime.now(ZoneInfo('Europe/Berlin'))
     if now.tzinfo is None: raise ValueError('Aktueller Zeitpunkt muss eine Zeitzone besitzen')
@@ -99,7 +99,8 @@ def prepare(start,branches,method='random_forest',policy=None,now=None,context=N
                                       else str(model_path or ROOT/'models/demand_production.joblib'))
         if context is not None: raise ValueError('C10-Reservekontext wird aus der geprüften Personalversion geladen')
         context=supplied
-    problem=build_problem(demand,schedule,employees,policy,start,end,now,context or PlanningContext())
+    options={} if _build_candidates else {'_build_candidates':False}
+    problem=build_problem(demand,schedule,employees,policy,start,end,now,context or PlanningContext(),**options)
     if weekly is not None:
         from .week_context import boundary_conflict
         problem['adjacent_by_person']={}
@@ -176,6 +177,9 @@ def export_excel(problem,result):
         sheets['Hinweise'] += [dict(key='personnel_basis',value=problem['personnel_basis']),
             dict(key='leave_credit_minutes',value=problem['context'].leave_credits),
             dict(key='reserve_is_not_base_coverage',value=True)]
+    if result.get('reference_plan_used'):
+        sheets['Hinweise'] += [dict(key='plan_source',value='SCHNELL-DEMO: gespeicherter, unabhängig geprüfter Referenzplan; keine neue Wochenplanung'),
+                               dict(key='reference_sha256',value=problem['original_provenance']['reference_sha256'])]
     for name,rows in sheets.items():
         ws=workbook.create_sheet(name)
         fields=list(dict.fromkeys(k for row in rows for k in row)) or ['Hinweis']
@@ -222,6 +226,8 @@ def export_excel(problem,result):
             ws['A1'].font=Font(bold=True,color='FFFFFF',size=12)
             ws['A1'].fill=PatternFill('solid',fgColor='8A3028' if not complete else '855E16')
             ws['A2']=f"{problem['start']:%d.%m.%Y} bis {problem['end']-timedelta(days=1):%d.%m.%Y} · Kapazität {problem['policy']['orders_per_employee_hour']:g} (hypothetisch) · {problem['policy']['profile']}"
+            if result.get('reference_plan_used'):
+                ws['A2']='SCHNELL-DEMO · REFERENZPLAN · '+ws['A2'].value
             ws['A2'].font=Font(italic=True,size=10)
             ws.row_dimensions[1].height=26; ws.row_dimensions[2].height=22; ws.row_dimensions[3].height=20
             for row in range(4,ws.max_row+1): ws.row_dimensions[row].height=58

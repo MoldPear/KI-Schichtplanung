@@ -149,13 +149,17 @@ def hint_week(model,x,problem,chosen):
                if all(not overlap(a,b,begin,end) for a,b in busy)]
         if valid: values[f'c10_replace_start_{identifier}']=valid[0]
     values.update(c10_high=max(ratios,default=0),c10_low=min(ratios,default=0),c10_spread=max(ratios,default=0)-min(ratios,default=0))
-    for n,(s,row) in enumerate(zip(problem['slots'],coverage(problem,chosen))):
-        values[f'short_{n}']=row['shortage']
-        for role,target in s.roles.items(): values[f'role_{n}_{role}']=max(0,target-row[f'role_{role}'])
+    proto=model.Proto()
+    # Employee-week pricing models contain only personal resource variables.
+    # Their hints never consume quarter-hour staffing gaps. Avoid calculating
+    # thousands of unused coverage values for each of these pricing solves.
+    if any(v.name.startswith(('short_','role_')) for v in proto.variables):
+        for n,(s,row) in enumerate(zip(problem['slots'],coverage(problem,chosen))):
+            values[f'short_{n}']=row['shortage']
+            for role,target in s.roles.items(): values[f'role_{n}_{role}']=max(0,target-row[f'role_{role}'])
     model.ClearHints(); hinted=set()
     for i,var in enumerate(x):
         model.AddHint(var,int(problem['assignments'][i].key in keys)); hinted.add(var.Index())
-    proto=model.Proto()
     for i,var in enumerate(proto.variables):
         if i in hinted: continue
         value=values.get(var.name)

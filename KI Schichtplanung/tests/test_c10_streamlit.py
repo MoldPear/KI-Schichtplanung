@@ -58,7 +58,7 @@ def test_missing_and_invalid_week_inputs(preview, tmp_path):
     run(app)
     app.file_uploader[0].upload('incomplete.json', b'{"week_start":"2026-11-23"}')
     run(app)
-    widget(app.button, 'Schichtplan erstellen').click()
+    widget(app.button, 'Neuen Plan berechnen').click()
     run(app)
     assert 'Wochenangaben bestätigen' in app.error[0].value
     assert 'planning_result' not in app.session_state
@@ -90,7 +90,7 @@ def test_fresh_c10_plan_and_m0098_repair(preview):
     app = preview
     widget(app.checkbox, 'Bestätigten Referenzkontext für 23.–29.11.2026 laden').check()
     run(app)
-    widget(app.button, 'Schichtplan erstellen').click()
+    widget(app.button, 'Neuen Plan berechnen').click()
     run(app)
     _, problem, result, _ = app.session_state['planning_result']
     assert result['method'] == 'c10_fresh_cp_sat'

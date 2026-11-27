@@ -5,6 +5,8 @@ import json
 import sqlite3
 from .domain import Employee,Shift,Slot,Assignment,PlanningContext,utc_minute
 from .eligibility import eligibility,weekly_intervals,merge_intervals,incompatible
+from .eligibility import preparation_cache
+from .progress import phase
 
 
 def load_employees(database,as_of=None):
@@ -24,8 +26,13 @@ def is_open(t,branch,schedule):
     return start==end or (start<=minute<end if end>start else minute>=start or minute<end)
 
 
-def build_problem(demand,schedule,employees,policy,start,end,now,context=None):
+def build_problem(demand,schedule,employees,policy,start,end,now,context=None,*,_build_candidates=True):
     """[start,end), lokale Mitternacht; ausschließlich zukünftige Schichten."""
+    with preparation_cache(),phase('Zulässige Schichten und Zuordnungen ermitteln' if _build_candidates else 'Personalbedarf der Referenzwoche prüfen',.15):
+        return _build_problem(demand,schedule,employees,policy,start,end,now,context,_build_candidates=_build_candidates)
+
+
+def _build_problem(demand,schedule,employees,policy,start,end,now,context=None,*,_build_candidates=True):
     context=context or PlanningContext()
     if start.weekday()!=0 or end-start!=timedelta(days=7): raise ValueError('Diese Version plant eine vollständige Montag–Sonntag-Woche')
     slots=[]
@@ -38,6 +45,11 @@ def build_problem(demand,schedule,employees,policy,start,end,now,context=None):
                 utc_minute(s); utc_minute(s+timedelta(minutes=15))
                 slots.append(Slot(r.branch_id,s,s+timedelta(minutes=15),policy['minimum_staff'],int(r.required_staff),dict(policy['role_requirements'])))
     branches=sorted(set(s.branch for s in slots))
+    if not _build_candidates:
+        # Reference validation reconstructs authoritative inputs and the full
+        # demand grid, while retaining the saved candidate universe for repair.
+        return dict(slots=slots,assignments=[],employees=employees,policy=policy,context=context,
+                    start=start,end=end,now=now,rejected={},schedule=schedule)
     shifts=[]
     rejected=Counter()
     for branch in branches:
@@ -66,6 +78,8 @@ def build_problem(demand,schedule,employees,policy,start,end,now,context=None):
                     if finish<t+timedelta(hours=4): shifts.append(Shift(f'{branch}|edge|{t.isoformat()}',branch,t,finish))
             t+=timedelta(minutes=policy['start_step_minutes'])
     assignments=[]
+    shifts_by_branch={branch:[s for s in shifts if s.branch==branch] for branch in branches}
+    reserve_by_employee={identifier:[a for a in context.reserve if a.employee==identifier] for identifier in employees}
     for employee in employees.values():
         role_pool=policy.get('assignment_roles',list(policy['role_requirements']))
         available_roles=[r for r in role_pool if any(q['qualifikation_code']==r and q['status']=='Aktiv' and q['niveau']>=policy['qualification_min_level'] for q in employee.details.get('Qualifikationen',[]))]
@@ -77,8 +91,10 @@ def build_problem(demand,schedule,employees,policy,start,end,now,context=None):
             rejected['no_independent_task_qualification']+=1
             continue
         windows=merge_intervals(weekly_intervals(employee,'Verfügbarkeit',start,end))
-        for shift in shifts:
-            if not mobility_allowed(employee,shift.branch,policy): continue
+        # Mobility depends only on employee/branch/policy in this build. Keep
+        # precisely the same branch and candidate order as the original loop.
+        allowed_shifts=(s for branch in branches if mobility_allowed(employee,branch,policy) for s in shifts_by_branch[branch])
+        for shift in allowed_shifts:
             # Exact same positive-list semantics as eligibility(), cached across
             # shift variants. No missing availability is synthesized.
             if not any(a<=shift.start and b>=shift.end for a,b in windows):
@@ -89,8 +105,8 @@ def build_problem(demand,schedule,employees,policy,start,end,now,context=None):
                 if reason: rejected[reason]+=1
                 else:
                     item=Assignment(employee.id,shift,role)
-                    if policy.get('strategy')=='c10_v1' and any(b.employee==employee.id and
-                        incompatible(item,b,employee,policy) for b in context.reserve):
+                    if policy.get('strategy')=='c10_v1' and any(
+                        incompatible(item,b,employee,policy) for b in reserve_by_employee[employee.id]):
                         rejected['held_reserve_conflict']+=1
                     else: assignments.append(item)
     return dict(slots=slots,assignments=assignments,employees=employees,policy=policy,context=context,

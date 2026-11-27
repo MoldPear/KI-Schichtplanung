@@ -42,7 +42,8 @@ def check_metrics(app, problem, result):
     from decimal import Decimal
     cost=sum(Decimal(n)*problem['employees'][a.employee].wage_cents/6000 for a,n in minutes)
     assert result['metrics']['wage_cost_eur']==float(cost.quantize(Decimal('.01')))
-    assert widget(app.metric,'Personalabdeckung').value==f'{covered/need:.2%}'
+    from restaurant_planning.ui.theme import number
+    assert widget(app.metric,'Personalabdeckung').value==number(covered/need*100,2,' %')
     assert widget(app.metric,'Gedeckte Personalstunden').value==f'{covered:.2f}'
     assert widget(app.metric,'Plankosten (EUR)').value==f"{result['metrics']['wage_cost_eur']:.2f}"
     assert widget(app.metric,'Personallücke (h)').value==f'{need-covered:.2f}'
@@ -73,7 +74,7 @@ def test_plan_sickness_and_scenario_isolation(scenario_id):
     if scenario_id != 'c10_173':
         widget(app.date_input,'Wochenbeginn (Montag)').set_value(date(2026,11,23))
     run(app)
-    widget(app.button,'Schichtplan erstellen').click()
+    widget(app.button,'Neuen Plan berechnen').click()
     run(app)
     assert 'planning_result' in app.session_state, [e.value for e in app.error]
     cached=app.session_state['planning_result']

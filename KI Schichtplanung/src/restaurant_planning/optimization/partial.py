@@ -10,6 +10,7 @@ import numpy as np
 from ortools.sat.python import cp_model
 from .eligibility import incompatible,week_cap,preference_penalty
 from .domain import utc_minute,Slot
+from .progress import phase
 
 
 def layouts(problem):
@@ -195,7 +196,8 @@ def solve_branch(problem,warm):
             time_limit_seconds=solver.parameters.max_time_in_seconds,
             seed=solver.parameters.random_seed,workers=solver.parameters.num_search_workers)
         if p.get('strategy')=='c10_v1': diagnostic['complete_hint']=complete_hint
-        status=solver.Solve(model)
+        with phase(f'Optimierung für {", ".join(sorted(problem["schedule"]))}: '+('Personalabdeckung','Rollenbesetzung','Kosten und Stundenverteilung')[stage]):
+            status=solver.Solve(model)
         response=solver.ResponseProto()
         diagnostic.update(status=solver.StatusName(status),status_code=int(status),
             ended_at_utc=datetime.now(timezone.utc).isoformat(),

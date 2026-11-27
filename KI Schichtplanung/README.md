@@ -170,7 +170,8 @@ Anschließend `http://127.0.0.1:8501` öffnen. Alternativ startet
 Der Projektpfad darf Leerzeichen enthalten. Nach Verschieben des Repositories
 die virtuelle Umgebung neu erstellen und das Paket erneut installieren.
 
-Die Seitenleiste bietet **Original173**, **Angepasstes C10** und **Demo199**.
+Im Hauptbereich stehen **Original173**, **Angepasstes C10** und **Demo199**
+als Planungsszenarien zur Auswahl.
 Für den dokumentierten Vergleich die Ansicht **Automatische Schichtplanung**
 öffnen und die Testwoche mit simuliertem Planungszeitpunkt verwenden:
 
@@ -181,11 +182,26 @@ Für den dokumentierten Vergleich die Ansicht **Automatische Schichtplanung**
 - **Demo199:** erweiterte synthetische Personalbasis mit 26 zusätzlichen
   Testkräften; Testwoche ist vorbelegt, andere Montage sind auswählbar.
 
-**Schichtplan erstellen** berechnet einen neuen Plan. Original173 und C10 können
-mehrere Minuten benötigen; der vorhandene vollständige 199er-Testlauf benötigte
-allein für die Planung rund 25 Minuten. Je nach PC kann es länger dauern.
+Unter **Ausführung** gibt es zwei ausdrücklich getrennte Wege:
+
+- **Neuen Plan berechnen** führt eine echte Planung mit den gewählten Eingaben
+  und den vollständigen bisherigen Suchbudgets aus. Der Fortschrittsbereich zeigt
+  den aktuellen Arbeitsschritt und die bereits verstrichene Zeit.
+- **Schnell-Demo (Referenzplan)** und anschließend **Geprüften Referenzplan laden**
+  lädt für jedes der drei Szenarien einen bereits berechneten Plan der festen
+  Woche 23.–29.11.2026. Dateiprüfsumme, Eingabebasis, Personalregeln, Besetzung und
+  Kennzahlen werden beim Laden geprüft. Diese Funktion berechnet keinen neuen
+  Wochenplan. Anzeige und Excel-Export kennzeichnen die Herkunft als Schnell-Demo.
+
+Eine echte Neuberechnung kann weiterhin mehrere Minuten benötigen; insbesondere
+Demo199 führt mehrere aufeinanderfolgende Vervollständigungssuchen aus.
+Messwerte, Engpässe und Reproduktionsbefehle: [Laufzeituntersuchung](docs/planning_performance.md).
+Gestaltung, Benutzerführung und Abschlussprüfung der Management-Oberfläche:
+[UI-Dokumentation](docs/ui_design.md).
 Danach lassen sich Excel exportieren und unter **Ausfall-Neuplanung**
-der aktuelle Plan laden, ein Ausfall angeben und Ersatz suchen. Die dokumentierten
+der aktuelle Plan laden, ein Ausfall angeben und Ersatz suchen. Das gilt auch für
+geladene Referenzpläne: Die Krankheits-Neuplanung führt immer den tatsächlichen
+Reparaturalgorithmus aus und lädt kein gespeichertes Reparaturergebnis. Die dokumentierten
 Deckungswerte sind Referenzmessungen; ein neuer Lauf kann abweichen. Teilpläne
 mit offenen Stellen werden ausdrücklich ausgewiesen. Die Ansichten für Historie,
 Bestellzahlen und gespeicherte Evaluation sind eine gemeinsame Referenzbasis.

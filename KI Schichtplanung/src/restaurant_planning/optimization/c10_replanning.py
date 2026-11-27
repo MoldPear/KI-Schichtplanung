@@ -5,6 +5,7 @@ from ortools.sat.python import cp_model
 from .c10_rules import add_constraints
 from .c10_audit import coverage as independent_coverage, verify_rows
 from .replan_audit import effective_work,coverage,personnel_errors
+from .progress import phase
 
 
 def _phase(state,warm,seconds,*,bounded=False):
@@ -104,8 +105,10 @@ def solve_c10_replan(state,warm=None):
     warm=warm or greedy_replan(state)
     if personnel_errors(state,warm['assignments']): raise ValueError('Ungültiger C10-Reparaturstart')
     seconds=state['problem']['policy'].get('repair_seconds',15)
-    additions=_phase(state,warm,seconds,bounded=False)
-    bounded=_phase(state,additions,seconds,bounded=True)
+    with phase('Ersatzsuche: zusätzliche Dienste und gehaltene Reserve prüfen',.5):
+        additions=_phase(state,warm,seconds,bounded=False)
+    with phase('Ersatzsuche: bis zu zwei bestehende Dienste anpassen',.75):
+        bounded=_phase(state,additions,seconds,bounded=True)
     bounded['additions_only_metrics']=additions['metrics']
     bounded['additions_only_stage_diagnostics']=additions['stage_diagnostics']
     return bounded

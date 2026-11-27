@@ -4,7 +4,7 @@ from datetime import datetime,timezone
 from pathlib import Path
 import json
 import math
-from functools import cached_property
+from functools import cached_property,lru_cache
 from restaurant_planning.pipeline import ROOT
 from restaurant_planning.models.time import utc_candidates
 
@@ -43,7 +43,10 @@ def validate_policy(policy):
     return policy
 
 
+@lru_cache(maxsize=32768)
 def utc_minute(local):
+    # Pure Berlin-time conversion. Ambiguous/nonexistent times still raise;
+    # exceptions are never cached. No employee or policy state enters this cache.
     candidates=utc_candidates(local)
     if len(candidates)!=1: raise ValueError(f'Ungeklärte lokale Zeitumstellung: {local}')
     return int(next(iter(candidates)).timestamp()//60)

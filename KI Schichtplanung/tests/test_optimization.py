@@ -250,7 +250,7 @@ def test_planning_ui_and_infeasible_export():
     assert {s.branch for s in problem['slots']}=={'F03'}
     assert problem['forecast_method']=='random_forest'
     assert result['status']=='PARTIAL_NOT_RELEASABLE' and result['assignments']
-    assert app.get('download_button')
+    assert app.get('download_button'), [e.value for e in app.error]
 
 
 def test_optional_demand_shortfall_does_not_break_hard_minima(problem):
