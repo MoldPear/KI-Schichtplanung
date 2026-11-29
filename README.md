@@ -1,17 +1,29 @@
-# KI-basierte Schichtplanung
+# KI Schichtplanung
 
-Das Python-Projekt liegt im Ordner `KI Schichtplanung`.
+Dieses Hochschulprojekt unterstützt die Wochenplanung für vier Restaurants:
+Ein Random Forest prognostiziert Bestellzahlen; eine Bedarfsrechnung, globale
+Heuristik und CP-SAT erzeugen daraus Schichtvorschläge. Eine lokale
+Streamlit-Oberfläche bietet drei Personalszenarien, manuelle Planbearbeitung
+und Krankheits-Neuplanung.
 
-Die [Projektanleitung](<KI Schichtplanung/README.md>) erklärt das Ziel,
-die Verfahren Random Forest und CP-SAT, die Ordner, die lokalen Rohdaten,
-den Programmstart und die Tests.
+Die Daten und betrieblichen Annahmen sind synthetisch. Die Anwendung ist ein
+Prototyp und erteilt keine fachliche oder rechtliche Betriebsfreigabe.
 
-Der vorbereitete Stand enthält zwei trainierte Random-Forest-Modelle, bereinigte
-synthetische Demo-Datenbanken und die benötigten Ansichtsdateien. Nach Installation
-der Python-Pakete startet Streamlit ohne Rohdatenimport und ohne Neutraining.
-Die [Installationsanleitung](<KI Schichtplanung/README.md#programm-starten>)
-beschreibt den Start und die drei Personalszenarien.
+Die **[zentrale Projektdokumentation](KI%20Schichtplanung/README.md)** im Ordner
+`KI Schichtplanung` erklärt Projektidee, Architektur, KI-Verfahren, Daten,
+Installation, Bedienung, Tests und Grenzen.
 
-Vollständige Importdatenbanken, Backups, zusätzliche Laufartefakte und
-Geheimnisdateien bleiben lokal. Drei synthetische Excel-Quelldateien waren
-bereits versioniert und bleiben unverändert; weitere Rohdateien sind ausgeschlossen.
+## Schnellstart
+
+1. Den vollständigen Projektstand herunterladen und gegebenenfalls entpacken.
+2. Den Unterordner `KI Schichtplanung` öffnen und
+   **[Start.bat](KI%20Schichtplanung/Start.bat)** doppelklicken.
+3. Die Einrichtung abwarten und die Anwendung im Browser verwenden.
+   Zum Beenden im Konsolenfenster **Strg+C** drücken.
+
+Der Windows-Starter richtet die lokale Python-Umgebung bei Bedarf ein und
+verwendet sie bei späteren Starts erneut. Voraussetzungen, Startoptionen und
+Fehlerbehebung stehen unter
+**[Installation und Start](KI%20Schichtplanung/README.md#1-installation-und-start)**.
+Die mitgelieferten Modelle und Demo-Daten ermöglichen den Start ohne erneuten
+Rohdatenimport oder Neutraining.

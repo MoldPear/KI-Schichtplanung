@@ -1,0 +1,3 @@
+.block-container { max-width: 1600px; padding-top: 2rem; }
+[data-testid="stMetric"] { border: 1px solid #dce4ee; border-radius: 12px; padding: 1rem; }
+[data-testid="stDataFrame"] { border-radius: 8px; }
