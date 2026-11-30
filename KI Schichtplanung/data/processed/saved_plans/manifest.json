@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "file": "demo199_2026-11-23.pkl",
+  "sha256": "aa1425ade401354c8c3a358c22eb99b217a8f7b8274930359cd17af0b0e0ca62",
+  "scenario_id": "demo199",
+  "week": "2026-11-23T00:00:00",
+  "personnel_count": 199,
+  "coverage_ratio": 1.0,
+  "required_staff_hours": 4214.0
+}

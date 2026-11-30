@@ -1,3 +1,4 @@
+from ui_navigation import visit
 """Ausfallreparatur: echte CP-SAT-Suche und unabhängige adversariale Prüfungen."""
 from copy import deepcopy
 from datetime import timedelta
@@ -305,9 +306,13 @@ def test_ui_can_simulate_both_modes_and_invalidates_old_results(repair_problem,m
     from restaurant_planning.ui import replanning as ui
     monkeypatch.setattr(ui,'load_existing',lambda:repair_problem)
     app=AppTest.from_file(str(ROOT/'app.py'),default_timeout=60).run()
-    app.sidebar.radio[0].set_value('Ausfall-Neuplanung').run()
+    fixture_problem,fixture_original=repair_problem
+    from restaurant_planning.optimization.partial import finish
+    fixture_result=finish(fixture_problem,fixture_original,'fixture',0)
+    app.session_state['manual_latest_plans']={'original173':(('fixture',ui.input_revision()),fixture_problem,fixture_result,None)}
+    app.session_state['scenario_preferences']={'original173':{'week':fixture_problem['start'].date()}}
+    visit(app, 'Ausfall-Neuplanung')
     assert not app.exception and not app.error
-    next(b for b in app.button if b.label=='Ausgangsplan laden').click().run()
     assert not app.exception and not app.error
     # Fixture shifts are Monday, so simulate the exact fixture interval.
     next(v for v in app.date_input if v.label=='Meldedatum').set_value(START.date())
@@ -316,12 +321,16 @@ def test_ui_can_simulate_both_modes_and_invalidates_old_results(repair_problem,m
     next(v for v in app.time_input if v.label=='Ausfall ab Uhrzeit').set_value((START+timedelta(hours=9)).time())
     next(v for v in app.date_input if v.label=='Ausfall bis Datum').set_value(START.date())
     next(v for v in app.time_input if v.label=='Ausfall bis Uhrzeit').set_value((START+timedelta(hours=11)).time())
-    next(b for b in app.button if b.label=='Ausfall simulieren und Ersatz suchen').click().run()
+    next(b for b in app.button if b.label=='Ausfall-Neuplanung starten').click().run()
     assert not app.exception and app.session_state['phase4_result'][3]['complete']
-    assert app.get('download_button')
+    assert not app.get('download_button')
+    assert any(b.label=='Technische Nachweise und Exporte öffnen' for b in app.button)
+    next(b for b in app.button if b.label=='Technische Nachweise und Exporte öffnen').click().run()
+    assert not app.exception and len(app.get('download_button'))>=2
+    next(b for b in app.button if b.label=='Zurück zum Planvorschlag').click().run()
     next(r for r in app.radio if r.label=='Ausfallszenario').set_value('Mehrere gleichzeitige Ausfälle').run()
     assert 'phase4_result' not in app.session_state
-    next(b for b in app.button if b.label=='Ausfall simulieren und Ersatz suchen').click().run()
+    next(b for b in app.button if b.label=='Ausfall-Neuplanung starten').click().run()
     assert not app.exception
     assert len(app.session_state['phase4_result'][1]['absences'])==2  # Two originally assigned fixture people.
     assert not app.session_state['phase4_result'][3]['audit']['errors']

@@ -139,3 +139,11 @@
 !/reports/phase5/evaluation_20261118/planning_runs.csv
 !/reports/phase5/evaluation_20261118/planning_runtime.csv
 !/reports/phase3_2/cp_sat/result.json
+
+# Independently audited, synthetic Demo199 presentation plan
+!/data/processed/
+/data/processed/*
+!/data/processed/saved_plans/
+/data/processed/saved_plans/*
+!/data/processed/saved_plans/demo199_2026-11-23.pkl
+!/data/processed/saved_plans/manifest.json

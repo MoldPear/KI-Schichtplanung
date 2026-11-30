@@ -1,3 +1,4 @@
+from ui_navigation import visit
 """Validate generated evaluation results and the real read-only Streamlit page."""
 import json
 import numpy as np
@@ -64,13 +65,13 @@ def test_every_export_has_successful_independent_audit_and_no_false_release(eval
 def test_real_evaluation_ui_and_branch_filter(evaluation_run):
     from streamlit.testing.v1 import AppTest
     app = AppTest.from_file(str(ROOT/'app.py'), default_timeout=60).run()
-    app.sidebar.radio[0].set_value('Evaluation').run()
+    visit(app, 'Evaluation')
     assert not app.exception and not app.error
-    assert any('Synthetische Bestellzahlen' in w.value for w in app.warning)
+    assert any('Archivierter Testlauf' in w.value for w in app.warning)
     app.sidebar.selectbox[0].set_value('F01').run()
     assert not app.exception and not app.error
     forecast = app.dataframe[0].value
-    assert forecast['Filiale'].tolist() == ['F01']
+    assert forecast['branch_id'].tolist() == ['F01','F01']
     assert len(app.dataframe[1].value) == 2
 
 

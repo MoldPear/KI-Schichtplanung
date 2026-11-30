@@ -1,3 +1,4 @@
+from ui_navigation import visit
 """Exercise the application entry point, including both real C10 computations."""
 import json
 from datetime import date, timedelta
@@ -22,13 +23,9 @@ def run(app):
 def preview(monkeypatch):
     monkeypatch.delenv('RESTAURANT_C10_PREVIEW_DATABASE', raising=False)
     monkeypatch.delenv('RESTAURANT_C10_WEEKS', raising=False)
-    app = AppTest.from_file(str(ROOT / 'app.py'))
+    app = AppTest.from_string("from restaurant_planning.ui.planning import render_legacy_planning\nrender_legacy_planning('Alle')")
     run(app)
-    widget(app.radio, 'Ansicht').set_value('Automatische Schichtplanung')
-    run(app)
-    widget(app.selectbox, 'Planungsmodus').select('Erweiterte Planung / bisherige Funktionen')
-    run(app)
-    strategy = widget(app.selectbox, 'Planungsstrategie')
+    strategy = widget(app.selectbox, 'Zusätzliche Prüffunktion')
     assert strategy.value == 'Bisherige Strategie'
     strategy.select('C10 – isolierte Vorschau')
     run(app)
@@ -59,10 +56,11 @@ def test_missing_and_invalid_week_inputs(preview, tmp_path):
     run(app)
     app.file_uploader[0].upload('incomplete.json', b'{"week_start":"2026-11-23"}')
     run(app)
-    widget(app.button, 'Neuen Plan berechnen').click()
+    widget(app.button, 'Wochenplan erstellen').click()
     run(app)
     assert 'Wochenangaben bestätigen' in app.error[0].value
     assert 'planning_result' not in app.session_state
+    run(app)
     widget(app.text_input, 'C10-Testdatenbank').set_value(str(tmp_path / 'missing.sqlite'))
     run(app)
     assert 'C10-Testdatenbank nicht gefunden' in app.error[0].value
@@ -77,13 +75,14 @@ def check_metrics(app, problem, result):
     # The preview uses the legacy sum. The repair rounds the exact total once.
     cost = (Decimal(sum(cent_minutes)) / 6000 if result['method'] == 'cp_sat_repair'
             else sum(amount / 6000 for amount in cent_minutes))
-    expected = {'Personalabdeckung': f'{covered / required:.2%}',
-                'Plankosten (EUR)': f'{cost:.2f}', 'Personallücke (h)': f'{required-covered:.2f}',
-                'Gedeckte Personalstunden': f'{covered:.2f}', 'Mindestbesetzungslücke (h)': f'{minimum:.2f}'}
+    from restaurant_planning.ui.theme import number
+    expected = {'Personalabdeckung': number(covered / required*100,2,' %'),
+                'Plankosten (EUR)': number(cost,2,' €'), 'Personallücke (h)': number(required-covered,2,' h'),
+                'Gedeckte Personalstunden': number(covered,2,' h'), 'Mindestbesetzungslücke (h)': number(minimum,2,' h')}
     for role, label in [('KASSE', 'Kassenlücke (h)'), ('KUECHE', 'Küchenlücke (h)')]:
         gap = sum(max(0, slot.roles[role] - r[f'role_{role}']) * r['slot_hours']
                   for slot, r in zip(problem['slots'], rows, strict=True))
-        expected[label] = f'{gap:.2f}'
+        expected[label] = number(gap,2,' h')
     for label, value in expected.items():
         assert widget(app.metric, label).value == value
     return expected
@@ -93,7 +92,7 @@ def test_fresh_c10_plan_and_m0098_repair(preview):
     app = preview
     widget(app.checkbox, 'Bestätigten Referenzkontext für 23.–29.11.2026 laden').check()
     run(app)
-    widget(app.button, 'Neuen Plan berechnen').click()
+    widget(app.button, 'Wochenplan erstellen').click()
     run(app)
     _, problem, result, _ = app.session_state['planning_result']
     assert result['method'] == 'c10_fresh_cp_sat'
@@ -101,12 +100,9 @@ def test_fresh_c10_plan_and_m0098_repair(preview):
     assert len(problem['employees']) == 173
     base = check_metrics(app, problem, result)
     assert any('NICHT FREIGABEFÄHIG' in msg.value for msg in app.error)
-    widget(app.radio, 'Ansicht').set_value('Ausfall-Neuplanung')
+    visit(app, 'Ausfall-Neuplanung')
     run(app)
-    widget(app.selectbox, 'Ausgangsplan').select('Aktueller Plan aus der Schichtplanung')
-    run(app)
-    widget(app.button, 'Ausgangsplan laden').click()
-    run(app)
+    assert 'phase4_loaded' in app.session_state
     duties = sorted((a.shift for a in result['assignments'] if a.employee == 'M0098'),
                     key=lambda s: (s.start.weekday() != 2, s.start))
     shift = duties[0]
@@ -116,7 +112,7 @@ def test_fresh_c10_plan_and_m0098_repair(preview):
         app.date_input(key=f'p4_{key}_day').set_value(value.date())
         app.time_input(key=f'p4_{key}_time').set_value(value.time())
     run(app)
-    widget(app.button, 'Ausfall simulieren und Ersatz suchen').click()
+    widget(app.button, 'Ausfall-Neuplanung starten').click()
     run(app)
     _, state, _, repair = app.session_state['phase4_result']
     assert state['affected_keys'] and set(state['absences']) == {'M0098'}
@@ -127,7 +123,8 @@ def test_fresh_c10_plan_and_m0098_repair(preview):
     reserve = problem['context'].reserve
     active = sum(a.shift.minutes for a in reserve if a.key in repaired_keys) / 60
     remaining = sum(a.shift.minutes for a in reserve if a.key not in repaired_keys) / 60
-    assert widget(app.metric, 'Aktivierte Reservestunden').value == f'{active:.2f}'
-    assert widget(app.metric, 'Verbleibende Reservestunden').value == f'{remaining:.2f}'
+    from restaurant_planning.ui.theme import number
+    assert widget(app.metric, 'Aktivierte Reservestunden').value == number(active,2,' h')
+    assert widget(app.metric, 'Verbleibende Reservestunden').value == number(remaining,2,' h')
     print(json.dumps(dict(base=base, after=after, activated=active, remaining=remaining,
                           shift=str(shift.start), end=str(shift.end), affected=len(state['affected_keys']))))

@@ -1,3 +1,4 @@
+from ui_navigation import visit
 """C10 regressions: no production writes, no implicit activation."""
 from copy import deepcopy
 from dataclasses import replace
@@ -241,16 +242,13 @@ def test_import_refuses_overwrite_activation_and_bad_hash(tmp_path,versioned_dat
     with pytest.raises(ValueError,match='Hash'): import_c10(EXCEL,bad,tmp_path/'bad.sqlite',versioned_database)
 
 
-def test_streamlit_legacy_remains_available_without_implicit_activation():
+def test_legacy_planning_controls_are_hidden_from_the_normal_navigation():
     from streamlit.testing.v1 import AppTest
     app=AppTest.from_file(str(ROOT/'app.py'),default_timeout=60).run()
-    app.sidebar.radio[0].set_value('Automatische Schichtplanung').run()
-    next(x for x in app.selectbox if x.label=='Planungsmodus').set_value('Erweiterte Planung / bisherige Funktionen').run()
-    select=next(x for x in app.selectbox if x.label=='Planungsstrategie')
-    assert select.value=='Bisherige Strategie'
-    select.set_value('C10 – isolierte Vorschau').run()
     assert not app.exception and not app.error
-    assert next(x for x in app.text_input if x.label=='C10-Testdatenbank').value==''
+    assert [item.label for item in app.radio if item.label=='Ansicht']
+    assert not any(item.label in ('Planungsmodus','Planungsstrategie','C10-Testdatenbank')
+                   for item in [*app.selectbox,*app.text_input])
 
 
 def test_c10_export_retains_reserve_and_validity(c10_problem):

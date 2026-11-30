@@ -71,6 +71,10 @@ def test_modified_model_is_detected(tmp_path, monkeypatch):
         path.write_bytes(b'fixture')
     digest = starter.hashlib.sha256(b'fixture').hexdigest()
     (tmp_path / 'data/demo/manifest.json').write_text(json.dumps({'sha256': dict.fromkeys(names, digest)}))
+    for folder in ['data/demo/reference_plans','data/processed/saved_plans']:
+        directory=tmp_path/folder
+        directory.mkdir(parents=True,exist_ok=True)
+        (directory/'manifest.json').write_text(json.dumps({'sha256':{}}))
     monkeypatch.setattr(starter, 'ROOT', tmp_path)
     monkeypatch.setattr(starter, 'required_files', lambda: names)
     starter.check_files()

@@ -5,58 +5,84 @@ import streamlit as st
 from restaurant_planning.pipeline import ROOT
 from restaurant_planning.paths import planning_database
 from restaurant_planning.optimization.scenarios import SCENARIOS, scenario_people
-from .tables import show_table
+from .tables import display_table as show_table
+from .theme import chart
 
 def render_dashboard(query, branches, scenario_id):
-    st.subheader('Planung im Überblick')
-    a, b, c = st.columns(3)
-    a.metric('Personalbestand', 199 if scenario_id == 'demo199' else 173)
-    b.metric('Restaurants', 4)
-    cached = st.session_state.get('planning_result')
-    c.metric('Aktueller Wochenplan', 'Berechnet' if cached else 'Noch offen')
-    st.info('Starten Sie mit der Nachfrageprognose oder erstellen Sie direkt einen C10-Wochenplan. Abdeckung, Kosten und Engpässe werden aus dem berechneten Plan ermittelt.')
-    st.caption('Personalbestand des gewählten Szenarios; historische Schichten und Importbericht stammen aus den unveränderten Originalquellen.')
-    from .scenario_overview import show_scenario_comparison
-    show_scenario_comparison()
-    for column, (_, branch) in zip(st.columns(max(1, len(branches))), branches.iterrows()):
-        with column:
-            st.subheader(branch.filialname)
-            count = int(query('SELECT COUNT(*) n FROM employees WHERE stammfiliale_id=?', (branch.filiale_id,)).iloc[0, 0])
-            if scenario_id != 'original173':
-                count = sum((p['attributes']['stammfiliale_id'] == branch.filiale_id for p in scenario_people(scenario_id).values()))
-            st.metric('Mitarbeitende', count)
-            st.metric('Geplante Schichten', int(query("SELECT COUNT(*) n FROM historical_entries WHERE branch_id=? AND kind='shift'", (branch.filiale_id,)).iloc[0, 0]))
-    st.info('Stammdaten: Stichtag 01.11.2026. Historische Schichten: November 2025 bis Oktober 2026. Rückwirkende Gültigkeit ist nicht belegt.')
-    show_table(query('SELECT name AS Kennzahl,value AS Wert FROM import_summary'), hide_index=True)
+    from datetime import date, timedelta
+    from .plan_sources import matching_plan
+    from .scenario_overview import SCENARIO_LABELS
+    from .theme import number
+    from .dashboard import navigate
+    preferences=st.session_state.setdefault('scenario_preferences',{}).setdefault(scenario_id,{})
+    candidate=st.session_state.get('manual_latest_plans',{}).get(scenario_id) or st.session_state.get('planning_result')
+    if candidate and candidate[1].get('scenario_id')!=scenario_id: candidate=None
+    tomorrow=date.today()+timedelta(days=1)
+    default_week=preferences.get('week',candidate[1]['start'].date() if candidate else tomorrow+timedelta(days=(-tomorrow.weekday())%7))
+    a,b=st.columns([3,1])
+    a.subheader(SCENARIO_LABELS[scenario_id])
+    week=b.date_input('Planwoche',value=default_week,format='DD.MM.YYYY',key='dashboard_week_'+scenario_id)
+    preferences['week']=week
+    cached=matching_plan(st.session_state,scenario_id)
+    people_count=int(query('SELECT COUNT(*) n FROM employees').iloc[0,0]) if scenario_id=='original173' else len(scenario_people(scenario_id))
+    st.caption(f'{people_count} Mitarbeitende · {len(branches)} Restaurants · Woche ab {week:%d.%m.%Y}')
+    if week.weekday(): st.warning('Bitte einen Montag als Wochenbeginn wählen.')
+    if cached:
+        p,r=cached[1:3]
+        kind='Referenzplan' if r.get('reference_plan_used') else 'Automatischer Wochenplan'
+        from .manual_state import for_plan
+        draft=for_plan(st.session_state,scenario_id,cached)
+        if draft and (draft.changes or draft.released):
+            r=draft.result
+            kind='Manuelle Arbeitsversion · '+draft.status
+        is_proposal=bool(draft and (draft.changes or draft.released))
+        status=('Rechnerisch gedeckt · organisatorisch unbestätigt' if is_proposal else 'Vollständig besetzt') if r.get('complete') else 'Offene Besetzungen'
+        st.markdown(f'**{kind} · {p["start"]:%d.%m.%Y}–{p["end"]-timedelta(days=1):%d.%m.%Y} · {status}**')
+        x,y,z=st.columns(3)
+        coverage_ratio=r['metrics'].get('coverage_ratio')
+        x.metric('Rechnerische Personalabdeckung' if is_proposal else 'Personalabdeckung',number(coverage_ratio*100 if coverage_ratio is not None else None,2,' %'))
+        y.metric('Offene Personalstunden',number(r['metrics'].get('uncovered_staff_hours'),2,' h'))
+        z.metric('Personalregelfehler',number(r['metrics'].get('personnel_rule_violations'),0))
+    else:
+        st.markdown('**Kein passender Wochenplan geladen**')
+        st.caption('Vorhandene Pläne anderer Wochen werden hier nicht als aktuell angezeigt.')
+    for column,target in zip(st.columns(3),['Nachfrageprognose','Schichtplanung','Plan anpassen & Ausfälle']):
+        column.button(target,on_click=navigate,args=(target,),width='stretch',type='primary' if target=='Schichtplanung' else 'secondary')
+    st.subheader('Restaurants')
+    people=scenario_people(scenario_id) if scenario_id!='original173' else None
+    from .ui_links import open_branch
+    for column,(_,branch) in zip(st.columns(4),branches.iterrows()):
+        with column.container(border=True):
+            st.markdown('### '+branch.filialname)
+            count=sum(p['attributes']['stammfiliale_id']==branch.filiale_id for p in people.values()) if people else int(query('SELECT COUNT(*) n FROM employees WHERE stammfiliale_id=?',(branch.filiale_id,)).iloc[0,0])
+            st.write(f'{count} Mitarbeitende')
+            if cached:
+                coverage=[row for row in r['coverage'] if row['branch_id']==branch.filiale_id]
+                if coverage:
+                    hours=sum(row['shortage']*row['slot_hours'] for row in coverage)
+                    role_hours=sum(row.get('role_shortage',0)*row['slot_hours'] for row in coverage)
+                    st.write(number(hours,2,' h')+' Personalbedarf offen')
+                    st.caption(number(role_hours,2,' h')+' Pflichtrollen offen')
+                else: st.caption('Keine Besetzungsdaten für dieses Restaurant')
+            else: st.caption('Kein Plan für diese Woche')
+            st.button('Filialansicht öffnen',key='open_'+branch.filiale_id,on_click=open_branch,
+                      args=(branch.filiale_id,scenario_id),width='stretch')
+    with st.expander('Übersicht, Import und Datenstand'):
+        st.caption('Stammdaten: 01.11.2026 · historische Dienste: November 2025 bis Oktober 2026. Rückwirkende Gültigkeit ist nicht belegt.')
+        history=query("SELECT branch_id,COUNT(*) AS Dienste FROM historical_entries WHERE kind='shift' GROUP BY branch_id")
+        show_table(history)
+        show_table(query('SELECT name AS Kennzahl,value AS Wert FROM import_summary'),hide_index=True)
+        st.button('Historische Schichtpläne öffnen',on_click=open_history)
+
+
+def open_history():
+    st.session_state['navigation']='Daten & Personal'
+    st.session_state['data_view']='Historische Schichtpläne'
+
 
 def render_people(query, selected, scenario_id):
-    if scenario_id != 'original173':
-        personnel = scenario_people(scenario_id)
-        st.subheader(SCENARIOS[scenario_id])
-        st.caption('Angepasste synthetische Personalbasis ausschließlich für dieses Szenario. Die historischen Ansichten zeigen weiterhin Originalquellen.')
-        people = [dict(v['attributes'], Testkraft=k.startswith('SYN_')) for k, v in personnel.items() if selected == 'Alle' or v['attributes']['stammfiliale_id'] == selected]
-        search = st.text_input('Name oder ID suchen')
-        frame = pd.DataFrame(people)
-        if search:
-            frame = frame[frame.astype(str).apply(lambda col: col.str.contains(search, case=False, regex=False)).any(axis=1)]
-        show_table(frame, hide_index=True)
-        if not frame.empty:
-            emp = st.selectbox('Mitarbeiterdetails', frame.mitarbeiter_id.tolist())
-            st.json(personnel[emp])
-        return
-    frame = query('SELECT * FROM employees' + (' WHERE stammfiliale_id=?' if selected != 'Alle' else ''), () if selected == 'Alle' else (selected,))
-    st.subheader('Mitarbeitende und Verträge')
-    search = st.text_input('Name oder ID suchen')
-    if search:
-        frame = frame[frame[['mitarbeiter_id', 'vorname', 'nachname']].astype(str).apply(lambda c: c.str.contains(search, case=False, regex=False)).any(axis=1)]
-    show_table(frame.drop(columns=['attributes']), hide_index=True)
-    if not frame.empty:
-        emp = st.selectbox('Mitarbeiterdetails', frame.mitarbeiter_id.tolist())
-        st.json(json.loads(frame.set_index('mitarbeiter_id').loc[emp, 'attributes']))
-        details = query('SELECT category,attributes FROM employee_details WHERE mitarbeiter_id=?', (emp,))
-        for category in details.category.unique():
-            with st.expander(category):
-                show_table(pd.DataFrame([json.loads(a) for a in details[details.category == category].attributes]), hide_index=True)
+    from .people_view import render
+    render(query,selected,scenario_id)
 
 def render_history(query, selected):
     st.subheader('Historische synthetische Pläne')
@@ -71,17 +97,23 @@ def render_history(query, selected):
         sql += ' AND branch_id=?'
         params.append(selected)
     frame = query(sql + ' ORDER BY date,branch_id,employee_id', params)
-    st.caption('shift = geplante Schicht · simulated_leave = modellierter U-Tag. Leerzellen bleiben nur im Rohdatenarchiv. Zeiten sind lokale Zeiten in Europe/Berlin, ohne abgeleitete Nettoarbeitszeit.')
-    show_table(frame, hide_index=True)
+    st.caption('Dienste und modellierte Urlaubstage aus den historischen Quellen. Ortszeit: Europe/Berlin; keine abgeleitete Nettoarbeitszeit.')
+    visible = [c for c in ['date','branch_id','employee_id','vorname','nachname','kind',
+                           'start_local','end_local','time_status'] if c in frame]
+    show_table(frame[visible], hide_index=True)
+    with st.expander('Historische Quelldetails'):
+        show_table(frame, hide_index=True)
     st.download_button('Auswahl als CSV', frame.to_csv(index=False).encode('utf-8-sig'), 'historische_plaene.csv', 'text/csv')
 
 def render_orders(query, selected):
     st.subheader('Synthetische Nachfrageentwicklung')
     frame = query('SELECT date,branch_id,SUM(orders) orders FROM demand' + (' WHERE branch_id=?' if selected != 'Alle' else '') + ' GROUP BY date,branch_id ORDER BY date', () if selected == 'Alle' else (selected,))
     if not frame.empty:
-        st.line_chart(frame.pivot(index='date', columns='branch_id', values='orders'))
-    st.caption('Synthetische Bestellzahlen, keine tatsächlich gemessene Nachfrage. Keine Umrechnung in Personalbedarf. Bestellzahlen des Zielzeitraums sind künftig keine vorab bekannten Prognoseeingaben.')
-    show_table(query('SELECT * FROM demand' + (' WHERE branch_id=?' if selected != 'Alle' else '') + ' ORDER BY date,start_local', () if selected == 'Alle' else (selected,)), hide_index=True)
+        frame['date'] = pd.to_datetime(frame['date'])
+        chart(frame.pivot(index='date', columns='branch_id', values='orders'), y_label='Bestellungen pro Tag')
+    st.caption('Synthetische Bestellzahlen · keine gemessene Nachfrage.')
+    with st.expander('Bestellfenster und Quelldetails'):
+        show_table(query('SELECT * FROM demand' + (' WHERE branch_id=?' if selected != 'Alle' else '') + ' ORDER BY date,start_local', () if selected == 'Alle' else (selected,)), hide_index=True)
 
 def render_quality(query, path=None):
     path = planning_database() if path is None else path

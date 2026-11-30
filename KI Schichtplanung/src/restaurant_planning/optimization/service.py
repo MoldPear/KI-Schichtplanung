@@ -164,6 +164,11 @@ def week_rows(problem,result):
 
 def export_excel(problem,result):
     """Excel-Ausgabe des Programms; Quelldateien werden niemals geöffnet/schreibend verändert."""
+    reference_digest = None
+    if result.get('reference_plan_used'):
+        reference_digest = problem.get('original_provenance', {}).get('reference_sha256')
+        if not isinstance(reference_digest, str) or not reference_digest:
+            raise ValueError('Referenzplan ohne geprüfte Herkunftsprüfsumme. Bitte den Referenzplan erneut laden und prüfen lassen.')
     workbook=Workbook(); workbook.remove(workbook.active)
     sheets={'Wochenübersicht':week_rows(problem,result),'Dienstplan':plan_rows(problem,result),'Besetzung':result['coverage'],'Stunden':result['employee_hours'],
             'Konflikte':result['conflicts'],'Hinweise':[dict(key='status',value=result['status']),dict(key='legal_release',value=False),
@@ -179,7 +184,7 @@ def export_excel(problem,result):
             dict(key='reserve_is_not_base_coverage',value=True)]
     if result.get('reference_plan_used'):
         sheets['Hinweise'] += [dict(key='plan_source',value='SCHNELL-DEMO: gespeicherter, unabhängig geprüfter Referenzplan; keine neue Wochenplanung'),
-                               dict(key='reference_sha256',value=problem['original_provenance']['reference_sha256'])]
+                               dict(key='reference_sha256',value=reference_digest)]
     if result.get('manual_status'):
         sheets['Hinweise'] += [
             dict(key='Planstand', value=result['manual_status']),
@@ -235,7 +240,7 @@ def export_excel(problem,result):
             if result.get('manual_status'):
                 note = ('Mindestbesetzung oder Pflichtrollen offen' if result['manual_hard_gaps'] else
                         'Prognostizierter Bedarf offen' if not complete else 'Bedarf gedeckt')
-                ws['A1'] = f'ARBEITSVERSION · {result["manual_status"].upper()} · {note} · Hochschulprototyp'
+                ws['A1'] = f'ARBEITSVERSION · {result["manual_status"].upper()} · {note} · Prototyp'
             ws['A2']=f"{problem['start']:%d.%m.%Y} bis {problem['end']-timedelta(days=1):%d.%m.%Y} · Kapazität {problem['policy']['orders_per_employee_hour']:g} (hypothetisch) · {problem['policy']['profile']}"
             if result.get('reference_plan_used'):
                 ws['A2']='SCHNELL-DEMO · REFERENZPLAN · '+ws['A2'].value

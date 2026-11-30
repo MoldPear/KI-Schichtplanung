@@ -1,3 +1,4 @@
+from ui_navigation import visit
 """Real Streamlit entry point → forecast → solver → sickness → independent audit.
 
 No solver mocks and no saved roster inputs. These tests take several minutes.
@@ -44,14 +45,14 @@ def check_metrics(app, problem, result):
     assert result['metrics']['wage_cost_eur']==float(cost.quantize(Decimal('.01')))
     from restaurant_planning.ui.theme import number
     assert widget(app.metric,'Personalabdeckung').value==number(covered/need*100,2,' %')
-    assert widget(app.metric,'Gedeckte Personalstunden').value==f'{covered:.2f}'
-    assert widget(app.metric,'Plankosten (EUR)').value==f"{result['metrics']['wage_cost_eur']:.2f}"
-    assert widget(app.metric,'Personallücke (h)').value==f'{need-covered:.2f}'
+    assert widget(app.metric,'Gedeckte Personalstunden').value==number(covered,2,' h')
+    assert widget(app.metric,'Plankosten (EUR)').value==number(result['metrics']['wage_cost_eur'],2,' €')
+    assert widget(app.metric,'Personallücke (h)').value==number(need-covered,2,' h')
     minimum=sum(r['minimum_shortage']*r['slot_hours'] for r in rows)
-    assert widget(app.metric,'Mindestbesetzungslücke (h)').value==f'{minimum:.2f}'
+    assert widget(app.metric,'Mindestbesetzungslücke (h)').value==number(minimum,2,' h')
     for role,label in [('KASSE','Kassenlücke (h)'),('KUECHE','Küchenlücke (h)')]:
         gap=sum(max(0,s.roles.get(role,0)-r['role_'+role])*r['slot_hours'] for s,r in zip(problem['slots'],rows,strict=True))
-        assert widget(app.metric,label).value==f'{gap:.2f}'
+        assert widget(app.metric,label).value==number(gap,2,' h')
 
 
 @pytest.mark.parametrize('scenario_id',['demo199','original173','c10_173'])
@@ -60,16 +61,13 @@ def test_plan_sickness_and_scenario_isolation(scenario_id):
     app=AppTest.from_file(str(ROOT/'app.py'))
     run(app)
     widget(app.selectbox,'Planungsszenario').select(scenario_id)
-    widget(app.radio,'Ansicht').set_value('Nachfrageprognose')
+    visit(app, 'Nachfrageprognose')
     run(app)
     widget(app.date_input,'Prognosewoche (Montag)').set_value(date(2026,11,23))
     widget(app.button,'Wochenprognose berechnen').click()
     run(app)
     assert not app.error
-    widget(app.radio,'Ansicht').set_value('Automatische Schichtplanung')
-    run(app)
-    if scenario_id != 'c10_173':
-        widget(app.checkbox,'Testwoche mit simuliertem Planungszeitpunkt wiederholen').check()
+    visit(app, 'Automatische Schichtplanung')
     run(app)
     if scenario_id != 'c10_173':
         widget(app.date_input,'Wochenbeginn (Montag)').set_value(date(2026,11,23))
@@ -80,7 +78,8 @@ def test_plan_sickness_and_scenario_isolation(scenario_id):
     cached=app.session_state['planning_result']
     _,problem,result,_=cached
     # Preserve only this run's freshly computed duties for failure diagnosis.
-    # This file is never an input to the application or a subsequent E2E run.
+    # Subsequent E2E runs never reuse it. The UI can now explicitly reopen a
+    # successful Demo199 run after fresh input, personnel and coverage audits.
     import pickle
     diagnostic=ROOT/'.pytest_cache'/f'{scenario_id}_fresh_diagnostic.pkl'
     diagnostic.parent.mkdir(parents=True, exist_ok=True)
@@ -111,16 +110,13 @@ def test_plan_sickness_and_scenario_isolation(scenario_id):
     widget(app.selectbox,'Planungsszenario').select(other)
     run(app)
     assert 'planning_result' not in app.session_state
-    widget(app.radio,'Ansicht').set_value('Ausfall-Neuplanung')
+    visit(app, 'Ausfall-Neuplanung')
     run(app)
     assert 'Aktueller Plan aus der Schichtplanung' not in [o for w in app.selectbox if w.label=='Ausgangsplan' for o in w.options]
     widget(app.selectbox,'Planungsszenario').select(scenario_id)
     run(app)
     assert app.session_state['planning_result'][1]['scenario_id']==scenario_id
-    widget(app.selectbox,'Ausgangsplan').select('Aktueller Plan aus der Schichtplanung')
-    run(app)
-    widget(app.button,'Ausgangsplan laden').click()
-    run(app)
+    assert 'phase4_loaded' in app.session_state
     # A genuinely assigned, future working shift; no no-op sickness simulation.
     future=[a for a in result['assignments'] if a.shift.start>=problem['start']+timedelta(days=1)]
     duty=next((a for a in future if a.employee=='M0098'),future[0])
@@ -130,7 +126,7 @@ def test_plan_sickness_and_scenario_isolation(scenario_id):
         app.date_input(key=f'p4_{key}_day').set_value(value.date())
         app.time_input(key=f'p4_{key}_time').set_value(value.time())
     run(app)
-    widget(app.button,'Ausfall simulieren und Ersatz suchen').click()
+    widget(app.button,'Ausfall-Neuplanung starten').click()
     run(app)
     assert 'phase4_result' in app.session_state, [e.value for e in app.error]
     _,state,_,repair=app.session_state['phase4_result']
@@ -140,7 +136,8 @@ def test_plan_sickness_and_scenario_isolation(scenario_id):
     check_metrics(app,problem,repair)
     for field,label in [('activated_reserve_hours','Aktivierte Reservestunden'),
                         ('remaining_reserve_hours','Verbleibende Reservestunden')]:
-        assert widget(app.metric,label).value==f"{repair['metrics'][field]:.2f}"
+        from restaurant_planning.ui.theme import number
+        assert widget(app.metric,label).value==number(repair['metrics'][field],2,' h')
     # A second roundtrip must retain the repair as well as its own base roster.
     widget(app.selectbox,'Planungsszenario').select(other)
     run(app)

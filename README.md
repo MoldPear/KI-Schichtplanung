@@ -1,29 +1,23 @@
-# KI Schichtplanung
+# KI-gestützte Personal- und Schichtplanung
 
-Dieses Hochschulprojekt unterstützt die Wochenplanung für vier Restaurants:
-Ein Random Forest prognostiziert Bestellzahlen; eine Bedarfsrechnung, globale
-Heuristik und CP-SAT erzeugen daraus Schichtvorschläge. Eine lokale
-Streamlit-Oberfläche bietet drei Personalszenarien, manuelle Planbearbeitung
-und Krankheits-Neuplanung.
+Hochschulprototyp zur Nachfrageprognose und Wochenplanung für vier synthetische
+Restaurants. Random Forest schätzt Bestellungen; eine getrennte Bedarfsrechnung,
+Heuristik und CP-SAT erstellen und prüfen Schichtvorschläge.
 
-Die Daten und betrieblichen Annahmen sind synthetisch. Die Anwendung ist ein
-Prototyp und erteilt keine fachliche oder rechtliche Betriebsfreigabe.
+**Die Daten sind synthetisch. Die Anwendung erteilt keine betriebliche,
+arbeitsrechtliche oder organisatorische Freigabe.**
 
-Die **[zentrale Projektdokumentation](KI%20Schichtplanung/README.md)** im Ordner
-`KI Schichtplanung` erklärt Projektidee, Architektur, KI-Verfahren, Daten,
-Installation, Bedienung, Tests und Grenzen.
+## Start unter Windows
 
-## Schnellstart
+Voraussetzung ist Python 3.12 mit 64 Bit. Den vollständigen Projektordner laden,
+den Ordner `KI Schichtplanung` öffnen und `Start.bat` doppelklicken. Beim ersten
+Start richtet das Skript die Umgebung ein und installiert die festgehaltenen
+Abhängigkeiten. Anschließend öffnet sich die Anwendung im Browser.
 
-1. Den vollständigen Projektstand herunterladen und gegebenenfalls entpacken.
-2. Den Unterordner `KI Schichtplanung` öffnen und
-   **[Start.bat](KI%20Schichtplanung/Start.bat)** doppelklicken.
-3. Die Einrichtung abwarten und die Anwendung im Browser verwenden.
-   Zum Beenden im Konsolenfenster **Strg+C** drücken.
+Die ausführliche Anleitung zu Szenarien, Schnell-Demos, benannten und lokal
+gespeicherten Plänen, manueller Bearbeitung, Krankheits-Neuplanung, Tests und
+Projektgrenzen steht in der **[Projektdokumentation](KI%20Schichtplanung/README.md)**.
 
-Der Windows-Starter richtet die lokale Python-Umgebung bei Bedarf ein und
-verwendet sie bei späteren Starts erneut. Voraussetzungen, Startoptionen und
-Fehlerbehebung stehen unter
-**[Installation und Start](KI%20Schichtplanung/README.md#1-installation-und-start)**.
-Die mitgelieferten Modelle und Demo-Daten ermöglichen den Start ohne erneuten
-Rohdatenimport oder Neutraining.
+Persönlich gespeicherte Pläne liegen lokal auf dem jeweiligen Rechner und werden
+nicht über GitHub synchronisiert. Die geprüften Projekt-Schnell-Demos sind Teil
+des vollständigen Projektstands.

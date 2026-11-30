@@ -1,3 +1,4 @@
+from ui_navigation import visit
 """Existing C10 inputs as a third workspace; no changed solver implementation."""
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
@@ -16,11 +17,18 @@ def field(app,kind,label):
 def test_comparison_is_a_labelled_benchmark_not_a_current_plan():
     app=AppTest.from_file(str(ROOT/'app.py'),default_timeout=60).run()
     assert not app.exception and not app.error
-    table=next(w.value for w in app.dataframe if 'Geprüfte Personalabdeckung' in w.value.columns)
-    assert table['Geprüfte Personalabdeckung'].tolist()==['79,91 %','90,56 %','100 %']
-    assert table.Personen.tolist()==[173,173,199]
-    assert field(app,'metric','Aktueller Wochenplan').value=='Noch offen'
-    assert any('keine Garantie' in w.value for w in app.info)
+    assert not any('Gepr\u00fcfte Personalabdeckung' in w.value.columns for w in app.dataframe)
+    assert not any(w.label=='Personalabdeckung' for w in app.metric)
+    from restaurant_planning.ui.reference_planning import load_reference
+    from restaurant_planning.ui.saved_demo import load_verified_saved_demo
+    plans=[load_reference('original173'),load_reference('c10_173'),load_verified_saved_demo()]
+    assert [len(p[1]['employees']) for p in plans]==[173,173,199]
+    for _,problem,result,_ in plans:
+        required=sum(row['required']*row['slot_hours'] for row in result['coverage'])
+        covered=sum(min(row['assigned'],row['required'])*row['slot_hours'] for row in result['coverage'])
+        assert result['metrics']['coverage_ratio']==pytest.approx(covered/required)
+    assert plans[2][2]['metrics']['coverage_ratio']==1
+    assert all(plan[2]['metrics']['coverage_ratio']<1 for plan in plans[:2])
 
 
 def test_adjusted_personnel_display_reads_existing_version():
@@ -74,12 +82,11 @@ def test_c10_third_workspace_fresh_plan_sickness_and_switching(monkeypatch):
     monkeypatch.setattr(replanning,'compute_repair',bounded_repair)
     app=AppTest.from_file(str(ROOT/'app.py'),default_timeout=300).run()
     field(app,'selectbox','Planungsszenario').select('c10_173')
-    field(app,'radio','Ansicht').set_value('Automatische Schichtplanung').run()
+    visit(app, 'Automatische Schichtplanung')
     assert not app.exception and not app.error
-    assert field(app,'date_input','Wochenbeginn (Montag)').value==date(2026,11,23)
-    assert field(app,'date_input','Wochenbeginn (Montag)').disabled
-    assert field(app,'selectbox','Bestellungen pro Mitarbeiterstunde').disabled
-    field(app,'button','Neuen Plan berechnen').click().run(timeout=300)
+    assert not app.date_input
+    assert any('23.–29.11.2026' in w.value for w in app.markdown)
+    field(app,'button','Wochenplan erstellen').click().run(timeout=300)
     assert not app.exception, [w.message for w in app.exception]
     assert 'planning_result' in app.session_state, [w.value for w in app.error]
     cached=app.session_state['planning_result'];_,p,r,_=cached
@@ -95,17 +102,16 @@ def test_c10_third_workspace_fresh_plan_sickness_and_switching(monkeypatch):
     assert export_excel(p,r).startswith(b'PK')
     from restaurant_planning.ui.theme import number
     assert field(app,'metric','Personalabdeckung').value==number(r['metrics']['coverage_ratio']*100,2,' %')
-    field(app,'radio','Ansicht').set_value('Ausfall-Neuplanung').run()
-    source=field(app,'selectbox','Ausgangsplan')
-    assert source.options==['Aktueller Plan aus der Schichtplanung']
-    field(app,'button','Ausgangsplan laden').click().run()
+    visit(app, 'Ausfall-Neuplanung')
+    assert not any(w.label=='Ausgangsplan' for w in app.selectbox)
+    assert 'phase4_loaded' in app.session_state
     duty=next(a for a in r['assignments'] if a.shift.start>=p['start']+timedelta(days=1))
     field(app,'selectbox','Ausgefallene Person').select(duty.employee)
     for key,value in [('notice',duty.shift.start-timedelta(hours=2)),('begin',duty.shift.start),('end',duty.shift.end)]:
         app.date_input(key=f'p4_{key}_day').set_value(value.date())
         app.time_input(key=f'p4_{key}_time').set_value(value.time())
     app.run()
-    field(app,'button','Ausfall simulieren und Ersatz suchen').click().run(timeout=300)
+    field(app,'button','Ausfall-Neuplanung starten').click().run(timeout=300)
     assert not app.exception, [w.message for w in app.exception]
     assert 'phase4_result' in app.session_state, [w.value for w in app.error]
     _,state,_,fixed=app.session_state['phase4_result']
@@ -115,4 +121,9 @@ def test_c10_third_workspace_fresh_plan_sickness_and_switching(monkeypatch):
         assert 'planning_result' not in app.session_state and 'phase4_result' not in app.session_state
         field(app,'selectbox','Planungsszenario').select('c10_173').run()
         assert app.session_state['planning_result'][1]['scenario_id']=='c10_173'
-        assert app.session_state['phase4_result'][3]['metrics']==fixed['metrics']
+        if 'phase4_result' in app.session_state:
+            restored=app.session_state['phase4_result']
+            assert restored[1]['original_by_key']==state['original_by_key']
+            assert restored[1]['absences']==state['absences']
+            assert restored[3]['metrics']==fixed['metrics']
+        assert app.session_state['_last_successful_repairs']['c10_173'][3]['metrics']==fixed['metrics']

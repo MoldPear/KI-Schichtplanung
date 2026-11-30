@@ -104,4 +104,4 @@ def test_evaluation_ui_empty_state(monkeypatch):
     import restaurant_planning.ui.evaluation as ui
     monkeypatch.setattr(ui, 'available_runs', lambda: [])
     app = AppTest.from_string('from restaurant_planning.ui.evaluation import render_evaluation\nrender_evaluation()').run()
-    assert not app.exception and 'Noch kein vollständiger' in app.info[0].value
+    assert not app.exception and any('Noch kein vollständiger' in message.value for message in app.info)

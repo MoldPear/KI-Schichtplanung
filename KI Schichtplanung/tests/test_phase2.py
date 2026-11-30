@@ -1,3 +1,4 @@
+from ui_navigation import visit
 """Phase 2: echte Daten, gezielte Informationslecks, Modell- und UI-Verträge."""
 import json
 from datetime import date
@@ -152,15 +153,19 @@ def test_saved_model_and_metadata(demand):
 def test_new_ui_capacity_and_future_dates():
     from streamlit.testing.v1 import AppTest
     app=AppTest.from_file(str(ROOT/'app.py'),default_timeout=60).run()
-    app.sidebar.radio[0].set_value('Nachfrageprognose').run()
+    visit(app, 'Nachfrageprognose')
     assert not app.exception and not app.error
-    assert len(app.number_input)==2 and len(app.date_input)==3
-    app.sidebar.selectbox[0].set_value('F02').run()
-    app.number_input[0].set_value(10.0).run()
+    mode=next(x for x in app.radio if x.label=='Prognosezeitraum')
+    assert mode.options==['Planwoche','Eigener Zeitraum']
+    assert not app.number_input
+    mode.set_value('Eigener Zeitraum').run()
+    assert len(app.date_input)==2
+    next(x for x in app.date_input if x.label=='Erster Prognosetag').set_value(date(2026,12,2))
+    next(x for x in app.date_input if x.label=='Letzter Prognosetag').set_value(date(2026,12,4))
+    next(x for x in app.button if x.label=='Prognose berechnen').click().run()
     assert not app.exception and not app.error
-    next(x for x in app.date_input if x.label=='Prognose ab').set_value(date(2026,11,29))
-    next(x for x in app.date_input if x.label=='Prognose bis einschließlich').set_value(date(2026,12,1)).run()
-    assert not app.exception and not app.error
-    next(x for x in app.date_input if x.label=='Prognose ab').set_value(date(2026,11,10))
-    next(x for x in app.date_input if x.label=='Prognose bis einschließlich').set_value(date(2026,11,1)).run()
+    assert any('Simulation / Extrapolation' in item.value for item in app.warning)
+    next(x for x in app.date_input if x.label=='Erster Prognosetag').set_value(date(2026,11,10))
+    next(x for x in app.date_input if x.label=='Letzter Prognosetag').set_value(date(2026,11,1))
+    next(x for x in app.button if x.label=='Prognose berechnen').click().run()
     assert not app.exception and app.error

@@ -29,4 +29,11 @@ def preserve_page_inputs(state,section):
             for key,value in workspace.items():
                 if key.startswith('p4_'):
                     state[key]=value
+            # Re-entering the workflow always starts from the matching current plan.
+            # Historical choices are preserved as data, but must be opened explicitly.
+            state['p4_other_'+owner]=False
+            state.pop('p4_source',None)
+        if section=='Manuelle Anpassung':
+            state['manual_other_'+owner]=False
+            state.pop('manual_source_'+owner,None)
     state['_active_view']=section

@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "sha256": {
+    "original173.json.gz": "ea08113b70309d162e0fdd74d2fef75b92d930360f020d2a2047af9781ee87c2",
+    "c10_173.json.gz": "adc662e570743b3411a1684e7b156713a47301a50999183ac4f1d4aaf55c9905"
+  },
+  "scenarios": {
+    "original173": {
+      "metadata": {
+        "scenario_id": "original173",
+        "week": "2026-11-23T00:00:00",
+        "end": "2026-11-30T00:00:00",
+        "now": "2026-11-18T12:00:00+01:00",
+        "personnel_count": 173,
+        "personnel_sha256": "05009f404a1de5c55dcc677b16a78a11064d5480f717f4cdfa818935e74b768d",
+        "demand_sha256": "62daadebf67a6c4194a508533cadd10f2cbeb12d67d502065afc368b6a342358",
+        "policy_sha256": "ea924fbd0fe51efea822ba9d78aa81613be3712fc3657121b880a74a9e318bcb",
+        "context_sha256": "aff8c8193aee056cfa8da71e4b391f4c489bc7d492e401accedbbb7e03140e5e",
+        "data_fingerprint": "fd3a2857fd2798a17211ef39868af3f6bab2f48f3ef439faa5299804f2fe70e3"
+      },
+      "audit": {
+        "personnel_errors": [],
+        "coverage_mismatches": [],
+        "complete": false,
+        "status": "PARTIAL_NOT_RELEASABLE",
+        "source": "real_streamlit_e2e",
+        "source_sha256": "aa8cb30a8a8d473c2258bb3a40807568ac47983e69cc217bc58427786c790a4f"
+      },
+      "metrics": {
+        "seconds": 116.93463169999814,
+        "employees_scheduled": 135,
+        "required_staff_hours": 4214.0,
+        "staff_hours": 3560.5,
+        "covered_staff_hours": 3369.5,
+        "uncovered_staff_hours": 844.5,
+        "coverage_ratio": 0.7995965828191742,
+        "surplus_staff_hours": 191.0,
+        "rule_violations": 0,
+        "personnel_rule_violations": 0,
+        "unmet_minimum_staff_quarters": 398.0,
+        "unmet_role_staff_quarters": 556.0,
+        "shifts": 533,
+        "contract_shortfall_hours": 903.5,
+        "absolute_contract_deviation_hours": 957.5,
+        "overtime_hours": 54.0,
+        "wage_cost_eur": 55574.4,
+        "cross_site_assignments": 0,
+        "cost_scope": "planning_week"
+      }
+    },
+    "c10_173": {
+      "metadata": {
+        "scenario_id": "c10_173",
+        "week": "2026-11-23T00:00:00",
+        "end": "2026-11-30T00:00:00",
+        "now": "2026-11-18T12:00:00+01:00",
+        "personnel_count": 173,
+        "personnel_sha256": "b737ed0641eaced3ba15cb24d6fd700cfac6647043b57d728a0afd10e2816ce0",
+        "demand_sha256": "62daadebf67a6c4194a508533cadd10f2cbeb12d67d502065afc368b6a342358",
+        "policy_sha256": "ea924fbd0fe51efea822ba9d78aa81613be3712fc3657121b880a74a9e318bcb",
+        "context_sha256": "bdde440390d9693130f1d98ac34e11ada56c62633202b8998d04db8b4c8f83d3",
+        "data_fingerprint": "fd3a2857fd2798a17211ef39868af3f6bab2f48f3ef439faa5299804f2fe70e3"
+      },
+      "audit": {
+        "personnel_errors": [],
+        "coverage_mismatches": [],
+        "complete": false,
+        "status": "PARTIAL_NOT_RELEASABLE",
+        "source": "real_streamlit_e2e",
+        "source_sha256": "31f0b8a7fd20cdc80e18f3a0f715f77245c7b37deb606a2a7c1d357218784a98"
+      },
+      "metrics": {
+        "seconds": 130.4684726000014,
+        "employees_scheduled": 145,
+        "required_staff_hours": 4214.0,
+        "staff_hours": 4015.5,
+        "covered_staff_hours": 3817.0,
+        "uncovered_staff_hours": 397.0,
+        "coverage_ratio": 0.9057902230659706,
+        "surplus_staff_hours": 198.5,
+        "rule_violations": 0,
+        "personnel_rule_violations": 0,
+        "unmet_minimum_staff_quarters": 62.0,
+        "unmet_role_staff_quarters": 114.0,
+        "shifts": 599,
+        "contract_shortfall_hours": 530.0,
+        "absolute_contract_deviation_hours": 665.5,
+        "overtime_hours": 135.5,
+        "wage_cost_eur": 62519.78,
+        "cross_site_assignments": 0,
+        "cost_scope": "planning_week"
+      }
+    }
+  }
+}

@@ -1,3 +1,4 @@
+from ui_navigation import visit
 """Versioned search, truthful proof status and cumulative budget regressions."""
 from datetime import datetime
 import pytest
@@ -89,15 +90,19 @@ def test_ui_switching_search_strategy_invalidates_previous_result(repair_problem
     from restaurant_planning.ui import replanning as ui
     monkeypatch.setattr(ui,'load_existing',lambda:repair_problem)
     app=AppTest.from_file(str(ROOT/'app.py'),default_timeout=60).run()
-    app.sidebar.radio[0].set_value('Ausfall-Neuplanung').run()
-    next(b for b in app.button if b.label=='Ausgangsplan laden').click().run()
+    fixture_problem,fixture_original=repair_problem
+    from restaurant_planning.optimization.partial import finish
+    fixture_result=finish(fixture_problem,fixture_original,'fixture',0)
+    app.session_state['manual_latest_plans']={'original173':(('fixture',ui.input_revision()),fixture_problem,fixture_result,None)}
+    app.session_state['scenario_preferences']={'original173':{'week':fixture_problem['start'].date()}}
+    visit(app, 'Ausfall-Neuplanung')
     # The default Wednesday incident need not affect this Monday-only fixture;
     # either way it must produce a versioned and independently audited result.
-    next(b for b in app.button if b.label=='Ausfall simulieren und Ersatz suchen').click().run()
+    next(b for b in app.button if b.label=='Ausfall-Neuplanung starten').click().run()
     assert not app.exception and app.session_state['phase4_result'][3]['search_strategy']=='stable_v2'
     next(s for s in app.selectbox if s.label=='Ersatzsuche').set_value('legacy_v1').run()
     assert 'phase4_result' not in app.session_state
-    next(b for b in app.button if b.label=='Ausfall simulieren und Ersatz suchen').click().run()
+    next(b for b in app.button if b.label=='Ausfall-Neuplanung starten').click().run()
     assert not app.exception and app.session_state['phase4_result'][3]['search_strategy']=='legacy_v1'
 
 

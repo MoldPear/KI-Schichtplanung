@@ -1,3 +1,4 @@
+from ui_navigation import visit
 """Smoke checks that need only versioned demo files and installed dependencies."""
 import hashlib
 import json
@@ -47,8 +48,9 @@ def test_scenario_inputs_available(scenario):
 def test_every_demo_page_renders(scenario):
     app = AppTest.from_file(str(ROOT/'app.py'), default_timeout=60).run()
     app.selectbox(key='scenario_selector').set_value(scenario).run()
-    for section in app.sidebar.radio[0].options:
-        app.sidebar.radio[0].set_value(section).run()
+    from ui_navigation import VIEWS
+    for section in VIEWS:
+        visit(app, section)
         assert not app.exception, (scenario, section, app.exception)
         assert not app.error, (scenario, section, app.error)
 

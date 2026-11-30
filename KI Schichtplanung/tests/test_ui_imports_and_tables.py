@@ -67,7 +67,7 @@ def test_missing_optional_reference_files_show_an_explanation(monkeypatch, tmp_p
     monkeypatch.setattr(reference_planning, 'ROOT', tmp_path)
     app = AppTest.from_string('from restaurant_planning.ui.reference_planning import render_reference_planning\nrender_reference_planning("original173")').run()
     assert not app.exception and not app.error
-    assert 'Referenzplan-Dateien' in app.info[0].value
+    assert 'Referenzplan' in app.info[0].value and 'neuen Wochenplan' in app.info[0].value
 
 
 def test_progress_call_without_optional_label_runs_and_cleans_up():

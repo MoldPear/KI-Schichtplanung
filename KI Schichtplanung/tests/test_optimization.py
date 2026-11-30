@@ -1,3 +1,4 @@
+from ui_navigation import visit
 """Isolierte Prüffälle erzeugen keine zusätzlichen Produktions-/Rohdaten."""
 from copy import deepcopy
 from datetime import datetime,timedelta
@@ -231,26 +232,16 @@ def test_real_data_f01_unstaffable_overnight():
     assert any(r['rule']=='minimum_staff' and 'T02:' in r['start'] and r['available']==0 for r in result['conflicts'])
 
 
-def test_planning_ui_and_infeasible_export():
+def test_normal_navigation_hides_legacy_planning_controls():
     from streamlit.testing.v1 import AppTest
     from restaurant_planning.pipeline import ROOT
     app=AppTest.from_file(str(ROOT/'app.py'),default_timeout=240).run()
-    app.sidebar.radio[0].set_value('Automatische Schichtplanung').run()
-    next(x for x in app.selectbox if x.label=='Planungsmodus').set_value('Erweiterte Planung / bisherige Funktionen').run()
-    next(x for x in app.checkbox if x.label=='Testwoche mit simuliertem Planungszeitpunkt wiederholen').check().run()
     assert not app.exception and not app.error
-    next(x for x in app.selectbox if x.label=='Planungsrestaurant').set_value('F03')
-    next(x for x in app.selectbox if x.label=='Bedarfsmethode').set_value('random_forest')
-    app.date_input[0].set_value(START.date())
-    app.button[0].click().run()
-    assert not app.exception
-    assert app.error  # Kein falscher fertiger Plan bei echten Datenkonflikten.
-    assert any('NICHT FREIGABEFÄHIG' in e.value for e in app.error)
-    _,problem,result,_=app.session_state['planning_result']
-    assert {s.branch for s in problem['slots']}=={'F03'}
-    assert problem['forecast_method']=='random_forest'
-    assert result['status']=='PARTIAL_NOT_RELEASABLE' and result['assignments']
-    assert app.get('download_button'), [e.value for e in app.error]
+    labels=app.radio[0].options
+    assert len(labels)==5 and labels[:4]==['Dashboard','Daten & Personal','Nachfrageprognose','Schichtplanung']
+    assert not any(x.label in {'Planungsmodus','Planungsrestaurant'} for x in app.selectbox)
+    assert not any(x.label=='Testwoche mit simuliertem Planungszeitpunkt wiederholen'
+                   for x in app.checkbox)
 
 
 def test_optional_demand_shortfall_does_not_break_hard_minima(problem):

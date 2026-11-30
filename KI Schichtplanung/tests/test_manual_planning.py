@@ -1,3 +1,4 @@
+from ui_navigation import visit
 """Regression coverage for the missing manual UI, its state and sickness hand-off."""
 from copy import deepcopy
 from datetime import timedelta
@@ -98,6 +99,41 @@ def test_save_reload_scenario_isolation_and_excel(workspace, tmp_path):
     assert notes['Freigabe im Prototyp'] == w.released_at
 
 
+def test_named_plan_save_rename_deduplicates_and_reopens(workspace,tmp_path):
+    w=workspace
+    target=tmp_path/'manual.sqlite'
+    first=manual_state.save_named_plan(w,'Schichtplan Demo – 23.11.2026',target)
+    second=manual_state.save_named_plan(w,'Eigener Präsentationsplan',target)
+    catalog=manual_state.saved_plan_catalog(w.owner,target)
+    assert first.id!=second.id and len(catalog)==2
+    third=manual_state.save_named_plan(w,"Third plan",target)
+    repeat=manual_state.save_named_plan(w,"Third plan",target)
+    assert third.id==repeat.id and len(manual_state.saved_plan_catalog(w.owner,target))==3
+    assert catalog[0]['label']=='Eigener Präsentationsplan'
+    reopened=manual_state.open_workspace({},w.owner,second.id,target)
+    assert reopened.problem==w.problem and reopened.result==w.result
+    assert reopened.original==w.original and reopened.label=='Eigener Präsentationsplan'
+    assert reopened.result['assignments']==w.original['assignments']
+
+
+def test_named_plan_selector_reopens_persistent_version(workspace,tmp_path,monkeypatch):
+    target=tmp_path/'manual.sqlite'
+    monkeypatch.setattr(manual_state,'STORE',target)
+    saved=manual_state.save_named_plan(workspace,'Demo für Auswahl',target)
+    app=AppTest.from_string('''
+import streamlit as st
+from restaurant_planning.ui.saved_plan_views import choose_plan
+choice,plan,catalog=choose_plan('original173',None,'saved_plan_selection')
+st.write(choice, plan.label if plan else '')
+''')
+    app.run()
+    assert not app.exception
+    field=next(widget for widget in app.selectbox if widget.label=='Meine gespeicherten Schichtpläne')
+    field.select(saved.id).run()
+    assert not app.exception and saved.id in str(app)
+    assert field.value==saved.id
+
+
 def test_latest_plan_and_lookup_do_not_mix_scenarios_or_new_computations(workspace):
     w = workspace
     cached = ('signature', w.problem, w.original, None)
@@ -141,7 +177,8 @@ def test_manual_ui_edits_saves_releases_and_passes_plan_to_sickness(workspace, t
     cached = ('signature', w.problem, w.original, None)
     app = AppTest.from_file(str(ROOT / 'app.py'), default_timeout=60).run()
     app.session_state['manual_latest_plans'] = {w.owner: cached}
-    field(app, 'radio', 'Ansicht').set_value('Manuelle Anpassung').run()
+    app.session_state['scenario_preferences'] = {w.owner: {'week': w.problem['start'].date()}}
+    visit(app, 'Manuelle Anpassung')
     assert not app.exception and not app.error
     field(app, 'selectbox', 'Person für neuen Dienst').select('E1').run()
     field(app, 'selectbox', 'Neuer Dienst (Zeit, Rolle und Pause)').select(addition(w)).run()
@@ -154,10 +191,7 @@ def test_manual_ui_edits_saves_releases_and_passes_plan_to_sickness(workspace, t
     field(app, 'button', 'Arbeitsversion speichern').click().run()
     field(app, 'button', 'Freigabe im Prototyp').click().run()
     assert not app.exception and not app.error and draft.released
-    field(app, 'radio', 'Ansicht').set_value('Ausfall-Neuplanung').run()
-    source = next(x for x in field(app, 'selectbox', 'Ausgangsplan').options if x.startswith('Arbeitsversion'))
-    field(app, 'selectbox', 'Ausgangsplan').select(source).run()
-    field(app, 'button', 'Ausgangsplan laden').click().run()
+    visit(app, 'Ausfall-Neuplanung')
     assert not app.exception and not app.error
     assert app.session_state['phase4_loaded'][2] == draft.result['assignments']
 
@@ -196,8 +230,9 @@ def test_real_c10_problem_can_be_saved_and_reopened(tmp_path):
     original = finish(p, [], 'persistence_fixture', 0)
     cached = (scenario_revision('c10_173'), p, original, None)
     w = manual_state.Workspace('c10_173', cached)
+    w.label='C10-173 gespeicherter Teststand'
     target = tmp_path / 'real_c10.sqlite'
-    manual_state.save_workspace(w, target)
+    assert manual_state.save_workspace(w, target) is None
     loaded = manual_state.open_workspace({}, w.owner, w.id, target)
     assert loaded.signature == w.signature
     assert loaded.problem['scenario_id'] == 'c10_173'

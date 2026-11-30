@@ -14,7 +14,7 @@ textColor = "#122C34"
 font = "sans serif"
 baseFontSize = 17
 chartCategoricalColors = ["#008078", "#327877", "#CC7735", "#122C34", "#91BEB1", "#50676D"]
-dataframeHeaderBackgroundColor = "#DAECE5"
+dataframeHeaderBackgroundColor = "#E8EDF0"
 dataframeBorderColor = "#DCE3DD"
 
 [theme.sidebar]

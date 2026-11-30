@@ -1,37 +1,40 @@
-# Synthetische Demo für einen frischen Clone
+# Demo-Dateien für einen frischen Clone
 
-Diese normalisierten SQLite-Kopien ersetzen beim App-Start fehlende lokale
-Importdatenbanken. Originaldateien werden weder geändert noch neu importiert.
+Diese normalisierten, synthetischen Dateien ermöglichen den Start ohne lokalen
+Rohdatenimport. Die Originaldatenbanken, Trainingsdateien und Rohimporte werden
+nicht verändert.
 
-| Datei | Zweck | Größe ungefähr |
-|---|---|---|
-| `planning.sqlite` | 8.760 Nachfragefenster, Original173, 25.947 historische Einträge und Referenzdaten | 12,4 MB |
-| `c10.sqlite` | Dieselbe Basis mit der vorhandenen separaten C10-Personalversion | 13,2 MB |
-| `../../models/demand_production.joblib` | Vorhandenes Betriebsmodell für Prognose und Planung | 3,5 MB |
-| `../../models/demand_evaluation.joblib` | Vorhandenes Modell für die zeitlich getrennte Evaluation | 2,8 MB |
+| Datei | Inhalt und Zweck |
+|---|---|
+| `planning.sqlite` | Nachfrage, Originalbestand mit 173 Personen, historische Dienste und Filialdaten |
+| `c10.sqlite` | Separate C10-Version des Personalbestands mit 173 Personen |
+| `manifest.json` | SHA-256-Prüfsummen der beiden Datenbanken und der beiden Modelle |
+| `reference_plans/original173.json.gz` | Geprüfte Schnell-Demo für 23.–29.11.2026 |
+| `reference_plans/c10_173.json.gz` | Geprüfte C10-Schnell-Demo für dieselbe Woche |
+| `reference_plans/manifest.json` | Prüfsummen, Szenario-, Eingabe- und Audit-Metadaten der Referenzpläne |
+| `../../data/processed/saved_plans/demo199_2026-11-23.pkl` | Gesondert archivierter Demo199-Plan für dieselbe Woche; unabhängig validiert |
+| `../../data/processed/saved_plans/manifest.json` | Prüfsumme und Kerndaten des Demo199-Archivs |
+| `../../models/demand_production.joblib` | Vorhandenes Modell für Prognose und Planung |
+| `../../models/demand_evaluation.joblib` | Vorhandenes Modell für die zeitlich getrennte Evaluation |
 
-Die Daten sind synthetisch. Die Demo-Kopien enthalten keine Rohimport-Zeilen,
-historischen Importbeobachtungen, Quarantäne, Fehlerprotokolle oder PDF-Prüfseiten.
-Quellpfade wurden anonymisiert. Leere Audit-Tabellen besagen deshalb nicht, dass
-der ursprüngliche Import keine Auffälligkeiten hatte. Die bestehenden
-Import-Zusammenfassungen beschreiben den ursprünglichen vollständigen Import.
+Die Modelle wurden nicht neu trainiert. Ihr Datenfingerabdruck muss zur
+Bestell- und Öffnungszeitenbasis passen. `scikit-learn==1.9.1` ist für die
+vorhandenen Modellartefakte festgehalten; alle Paketversionen stehen in
+`../../requirements-lock.txt`.
 
-Die zwei RF-Dateien wurden unverändert übernommen, nicht neu trainiert.
-`manifest.json` enthält die SHA-256-Prüfsummen dieser vier Binärdateien.
-Nachfrage und Öffnungszeiten müssen zum im Modell gespeicherten Fingerprint passen.
-Die Modelle benötigen die festgehaltene Version `scikit-learn==1.9.1`;
-die übrigen getesteten Paketversionen stehen in `../../requirements-lock.txt`.
+Die Oberfläche verwendet lokale Importdatenbanken, wenn sie vorhanden sind,
+sonst die Demo-Kopien. Dateiwege werden relativ zum Projektordner aufgelöst.
+Der angepasste Personalbestand nutzt `config/` und den dokumentierten
+C10-Wochenkontext. Die Demo-Datenbanken enthalten keine vollständigen
+Rohimport-, Quarantäne- oder PDF-Prüfarchive. Leere Demo-Audit-Tabellen sind
+kein Beleg für einen fehlerfreien historischen Import.
 
-Die Anwendung verwendet vorhandene lokale `data/processed/planning.sqlite`
-beziehungsweise die bisherige C10-Testdatenbank bevorzugt, andernfalls diese Demo.
-Die Pfade werden vom Projektverzeichnis abgeleitet, nicht vom Arbeitsverzeichnis.
-Demo199 verwendet zusätzlich `config/demo199.json`; C10 benötigt
-`experiments/controlled_20261119/reusable_weeks/context_23.json`.
-Beide Konfigurationen sind bereits versioniert. Keine der drei Planberechnungen
-übernimmt einen gespeicherten Referenzdienstplan als Solver-Ergebnis.
+Die Schnell-Demo-Loader prüfen ihre Archive und Szenarioeingaben. Sie führen
+keine neue Wochenoptimierung aus. Ein Demo-Ergebnis ist keine betriebliche
+Freigabe. Persönlich gespeicherte Pläne liegen separat in der lokal ignorierten
+`data/processed/manual_workspaces.sqlite` und werden nicht mit diesem Demo-Paket
+oder GitHub synchronisiert.
 
-Normales Git genügt: Jede Datei ist kleiner als 14 MB, die vier Binärdateien
-zusammen benötigen ungefähr 32 MB. Git LFS und ein externer Download sind nicht
-erforderlich. `.gitignore` gibt nur die zwei benannten Modelle und ausgewählte
-kleine Ansichtsberichte neu frei. Drei synthetische Excel-Quellen waren bereits
-versioniert; weitere Rohdaten und Laufartefakte bleiben lokal.
+Alle angegebenen Projektdateien sind durch gezielte Git-Ausnahmen freigegeben;
+sonstige Inhalte in `data/processed/` bleiben ausgeschlossen. Die Startprüfung
+kontrolliert Datenbank-/Modellprüfsummen und die Anwendungsimporte.

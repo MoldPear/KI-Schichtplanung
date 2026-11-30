@@ -35,6 +35,11 @@ def required_files():
     files = ['app.py', 'requirements-lock.txt', '.streamlit/config.toml',
              'config/planning.json', 'config/demo199.json', 'data/demo/manifest.json',
              'data/demo/planning.sqlite', 'data/demo/c10.sqlite',
+             'data/demo/reference_plans/manifest.json',
+             'data/demo/reference_plans/original173.json.gz',
+             'data/demo/reference_plans/c10_173.json.gz',
+             'data/processed/saved_plans/manifest.json',
+             'data/processed/saved_plans/demo199_2026-11-23.pkl',
              'models/demand_production.joblib', 'models/demand_evaluation.joblib',
              'experiments/controlled_20261119/reusable_weeks/context_23.json',
              'src/restaurant_planning/ui/manual.py', 'src/restaurant_planning/ui/manual_state.py',
@@ -66,6 +71,17 @@ def check_files():
         if manifest['sha256'].get(name) != digest:
             raise StartError(f'Pruefsumme stimmt nicht: {name}\n'
                              'Bitte die unveraenderte Datei aus der Abgabe wiederherstellen.')
+    for manifest_name,directory in [
+            ('data/demo/reference_plans/manifest.json','data/demo/reference_plans'),
+            ('data/processed/saved_plans/manifest.json','data/processed/saved_plans')]:
+        manifest_path=ROOT/manifest_name
+        data=json.loads(manifest_path.read_text(encoding='utf-8'))
+        expected=data['sha256'] if isinstance(data.get('sha256'),dict) else {data.get('file'):data.get('sha256')}
+        for name,digest in expected.items():
+            artifact=ROOT/directory/name
+            actual=hashlib.sha256(artifact.read_bytes()).hexdigest()
+            if actual!=digest:
+                raise StartError(f'Pruefsumme stimmt nicht: {artifact.relative_to(ROOT)}')
 
 
 def environment_python():

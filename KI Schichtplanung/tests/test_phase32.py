@@ -1,3 +1,4 @@
+from ui_navigation import visit
 """Phase 3.2: neue Funktion und adversariale Nachprüfung, keine Produktionsdaten."""
 from copy import deepcopy
 from datetime import timedelta
@@ -214,11 +215,12 @@ def test_cp_neighborhood_keeps_personal_rules_and_coverage_priority(problem):
 def test_ui_default_scenarios():
     from streamlit.testing.v1 import AppTest
     app=AppTest.from_file(str(ROOT/'app.py'),default_timeout=60).run()
-    app.sidebar.radio[0].set_value('Automatische Schichtplanung').run()
-    next(x for x in app.selectbox if x.label=='Planungsmodus').set_value('Erweiterte Planung / bisherige Funktionen').run()
-    assert not app.exception
-    capacity=next(x for x in app.selectbox if x.label=='Bestellungen pro Mitarbeiterstunde')
-    assert capacity.value==6 and capacity.options==['5','6','7','8']
-    test=next(x for x in app.checkbox if x.label.startswith('Separates'))
-    test.check().run()
-    assert not app.exception and app.text_area
+    assert not app.exception and not app.error
+    pages=app.sidebar.radio[0].options
+    assert len(pages)==5 and pages[:4]==['Dashboard','Daten & Personal','Nachfrageprognose','Schichtplanung']
+    scenario=next(x for x in app.selectbox if x.label=='Planungsszenario')
+    assert len(scenario.options)==3 and '173' in scenario.options[0] and '173' in scenario.options[1] and '199' in scenario.options[2]
+    visit(app,'Schichtplanung')
+    assert not app.exception and not app.error
+    assert next(x for x in app.button if x.label=='Einstellungen')
+    assert not any(x.label.startswith('Separates') for x in app.checkbox)
