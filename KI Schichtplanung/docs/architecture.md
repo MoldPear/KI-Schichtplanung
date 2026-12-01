@@ -1,5 +1,11 @@
 # Architektur und Erweiterung
 
+**Technische Architektur- und Entwicklungshistorie.** Frühere Entwurfsverträge
+und Zukunftsformulierungen unten sind von der inzwischen implementierten
+Wochenplanung zu unterscheiden. Die aktuelle Oberfläche, Installation und
+Bedienung beschreibt die [Projektanleitung](../README.md); nur ihr Ablauf ist
+als Nutzeranleitung gedacht.
+
 ## Schichten der Anwendung
 
 `importers` lesen ausschließlich Quellen. `models` stellt gemeinsame Zeitregeln bereit. `pipeline` ordnet IDs zu, archiviert Originalwerte und schreibt Fachdaten. `validation` dokumentiert Konflikte. `ui` liest SQLite ohne Schreibrechte. Prognose und Optimierung erhalten später explizite fachliche Eingaben und bleiben unabhängig von Excel-Layouts.

@@ -10,9 +10,21 @@ arbeitsrechtliche oder organisatorische Freigabe.**
 ## Start unter Windows
 
 Voraussetzung ist Python 3.12 mit 64 Bit. Den vollständigen Projektordner laden,
-den Ordner `KI Schichtplanung` öffnen und `Start.bat` doppelklicken. Beim ersten
+eine ZIP-Datei zunächst vollständig entpacken, den Ordner `KI Schichtplanung`
+öffnen und `Start.bat` doppelklicken. Beim ersten
 Start richtet das Skript die Umgebung ein und installiert die festgehaltenen
 Abhängigkeiten. Anschließend öffnet sich die Anwendung im Browser.
+
+Die drei Personalbestände heißen in dieser Anleitung einheitlich:
+
+- **Ursprünglicher Personalbestand (173 Mitarbeitende)**
+- **Angepasster Personalbestand (173 Mitarbeitende)**
+- **Erweiterter Personalbestand (199 Mitarbeitende)**
+
+Abweichende ältere Namen in der Oberfläche und technische Kürzel sind einmal in
+der [technischen Zuordnung](KI%20Schichtplanung/README.md#technische-zuordnung)
+erklärt. Die vollständige [Installation auf einem neuen Rechner](KI%20Schichtplanung/README.md#schnellstart-unter-windows)
+beschreibt auch Python-Installation, Paketinstallation und Fehlerbehebung.
 
 Die ausführliche Anleitung zu Szenarien, Schnell-Demos, benannten und lokal
 gespeicherten Plänen, manueller Bearbeitung, Krankheits-Neuplanung, Tests und

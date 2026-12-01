@@ -1,4 +1,6 @@
-# Aktueller Teststand nach der F04-Untersuchung
+# Historischer Teststand nach der F04-Untersuchung
+
+**Historischer Nachweis vom 13.11.2026, kein aktueller Gesamtteststand.** Neuere datierte Prüfungen und die heutige Bedienung sind im [Berichtsindex](README.md) und in der [Projektanleitung](../README.md) eingeordnet.
 
 Stand: 13.11.2026, nach den Wiederholungen bis 20:40 Uhr Ortszeit.
 

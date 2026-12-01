@@ -15,35 +15,38 @@ Auch Produktivität (Standard: 6 Bestellungen pro Mitarbeiterstunde), Rollen,
 
 ## Bedienung
 
-Im Projektordner starten:
+Mit **Start.bat** starten. In **Schichtplanung** einen Plan erstellen oder eine
+Schnell-Demo laden und bei Bedarf benennen und speichern. Unter **Plan anpassen
+& Ausfälle** den Bereich **Krankheitsausfall bearbeiten** öffnen.
+Unter **Meine gespeicherten Schichtpläne** den aktuellen oder benannten
+gespeicherten Plan auswählen. Dieser wird automatisch geladen; die zusätzliche
+Auswahl **Andere Planversion öffnen** ist nur für weitere Arbeitsversionen nötig.
+Ein historischer Teilplan wird nicht automatisch als Ausgangsplan verwendet.
 
-```powershell
-.\.venv\Scripts\python.exe -m streamlit run app.py
-```
+Person(en), **Meldedatum**/**Meldezeit**, **Ausfall ab Datum**/**Ausfall ab Uhrzeit**
+und **Ausfall bis Datum**/**Ausfall bis Uhrzeit** einstellen.
+Zeiten liegen auf dem 15-Minuten-Raster, lokal in Europe/Berlin. Bei einem
+Ausfall über Mitternacht das richtige Enddatum wählen. Ein Ausfall darf nicht
+vor dem Meldezeitpunkt beginnen und muss geplante Arbeitsanteile betreffen.
+Erweiterte Zusagen und Randdienste nur entsprechend tatsächlich vorhandener
+Bestätigung angeben.
 
-In der Seitenleiste **Ausfall-Neuplanung** wählen und **Ausgangsplan laden**
-anklicken. Standard ist der gespeicherte Phase-3.2-Plan vom 16.–22.11.2026.
-Alternativ kann ein gerade erstellter Plan aus der normalen Schichtplanung
-verwendet werden. Die Seite prüft Änderungen an Datenbank, Modell, Profil
-und gespeichertem Ausgangsplan und verwirft veraltete Zwischenergebnisse.
+**Ausfall-Neuplanung starten** erstellt den Vorschlag. Die Ansicht vergleicht
+den Ausgangsplan, den Ausfall ohne Ersatz und den Vorschlag. Vorhandene Lücken
+bleiben von zusätzlichen Krankheitslücken getrennt. Geänderte Dienste sind
+nicht automatisch neue Ersatzpersonen.
 
-Meldezeitpunkt, Ausfallbeginn und Ausfallende eingeben. Zeiten liegen auf dem
-15-Minuten-Raster, lokal in Europe/Berlin. Mehrdeutige oder nicht existierende
-Zeitumstellungszeitpunkte werden abgelehnt. Der Meldezeitpunkt muss innerhalb
-der bestehenden Planwoche liegen; ein Ausfall darf nicht rückwirkend beginnen.
+**Planvorschlag speichern** sichert den geprüften Ausfallvorschlag separat;
+er wird dadurch nicht zum Ausgangsplan und erscheint nicht als zusätzlicher
+benannter Wochenplan. **Technische Nachweise und Exporte öffnen** bietet
+JSON-/CSV-Downloads und **Vollständigen Prüfbericht lokal speichern**.
+Die [vollständige Anleitung](../README.md#manuelle-bearbeitung-und-krankheitsausfall)
+beschreibt die heutige Bedienung.
 
-Eine oder mehrere Personen auswählen. Fest zugesagte zukünftige Dienste können
-zusätzlich geschützt werden. Bereits begonnene oder abgeschlossene Dienste
-sind automatisch unveränderlich. Optional lassen sich bekannte Dienste der
-Nachbarwochen als Plan-JSON mit `plan`-Zeilen aus einem bisherigen Export angeben.
-Nur vollständig bestätigten Kontext als vollständig markieren; fehlende Wochen
-werden nicht mit einer erfundenen Historie aufgefüllt.
+## Historische technische Nachweise
 
-**Ausfall simulieren und Ersatz suchen** berechnet beide Vergleichsmethoden.
-Die Oberfläche zeigt Ursprungslücken, den Zustand direkt nach der Erkrankung,
-den neuen Plan, Änderungen, Kosten, Rechenzeiten und verbleibende Rollenlücken.
-JSON und CSV lassen sich herunterladen. **Vergleich unter reports/phase4 speichern**
-legt einen eigenen neuen Ordner an. Ältere Berichte werden nicht überschrieben.
+Die nachfolgenden Standardszenarien und Messungen betreffen den dokumentierten
+Entwicklungsstand. Sie sind keine automatisch gewählten UI-Ausgangspläne.
 
 ## Zwei reproduzierbare Standardszenarien
 

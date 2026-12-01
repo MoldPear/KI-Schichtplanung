@@ -1,4 +1,11 @@
-# Abschlussvalidierung C10
+# Historische Abschlussvalidierung: Angepasster Personalbestand (173 Mitarbeitende)
+
+Dieser Bericht beschreibt den damaligen isolierten Versuch, keine aktuelle
+Streamlit-Bedienung. Insbesondere bezieht sich die unten noch fehlende Bestätigung
+der zweiten Woche auf diesen Prüfzeitpunkt. Für die heute unterstützte Woche,
+Installation und Bedienung gilt die [Projektanleitung](../../../../README.md).
+Ältere Kürzel sind dort unter [Technische Zuordnung](../../../../README.md#technische-zuordnung)
+erklärt. Messwerte und technische Dateinamen bleiben historische Nachweise.
 
 Die Standardaktivierung bleibt zurückgestellt. Für die zweite Woche fehlt ein bestätigter Wochenkontext. In der geprüften Woche bleiben Mindest- und Rollenlücken.
 

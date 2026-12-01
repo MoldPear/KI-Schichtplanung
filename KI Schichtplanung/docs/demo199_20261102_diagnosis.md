@@ -1,8 +1,14 @@
-# Demo199: Diagnose für 02.–08.11.2026
+# Erweiterter Personalbestand (199 Mitarbeitende): Diagnose für 02.–08.11.2026
+
+**Datierte Diagnose für die ausdrücklich genannte Testwoche.** Die hier
+beschriebenen Eingabewidersprüche sind keine allgemeine Aussage über andere
+Wochen. Die Schnell-Demo für 23.–29.11.2026 ist ein gesonderter geprüfter Lauf.
+Aktuelle Bedienung und [technische Zuordnung](../README.md#technische-zuordnung)
+stehen in der [Projektanleitung](../README.md).
 
 ## Ergebnis
 
-Mit den aktuellen Demo199-Eingaben und **zwingenden vertraglichen Wochenuntergrenzen**
+Mit den aktuellen Eingaben für den Erweiterten Personalbestand (199 Mitarbeitende) und **zwingenden vertraglichen Wochenuntergrenzen**
 ist diese Woche widersprüchlich. Das lässt sich ohne Solver nachweisen. Genehmigte
 Abwesenheiten werden im Programm an ihren tatsächlichen Kalendertagen berücksichtigt.
 Die synthetischen Gutschriften, Reserven und Randdienste werden dagegen aus der
@@ -85,7 +91,7 @@ Verletzung der harten, einschließlich Gutschriften/Reserve geprüften Untergren
 
 ## Bedienung und Voraussetzungen
 
-- Die Vorlage ab 23.11.2026 ist als erfolgreich geprüfter Demo199-Test belegbar.
+- Die Vorlage ab 23.11.2026 ist als erfolgreich geprüfter Test mit erweitertem Personalbestand belegbar.
 - Für 02.11. sind fachlich bestätigte, zu den tatsächlichen Abwesenheiten passende
   Wochenangaben erforderlich. Zusätzliche Kräfte können die persönliche Untergrenze
   einer gesperrten Person nicht erfüllen. Gutschriften dürfen nicht erfunden werden.

@@ -1,4 +1,9 @@
-C10-PERSONALSTAMMDATEN: NEUE EXCEL UND NATIVER IMPORTTEST
+Angepasster Personalbestand (173 Mitarbeitende): historischer Excel- und Importtest
+
+Historischer technischer Nachweis vom 21.11.2026, keine aktuelle Installations-
+oder Bedienanleitung. Alte lokale Pfade und technische Kennungen unten bleiben
+zur Zuordnung der ursprünglichen Ausgaben erhalten. Die aktuelle Projektanleitung
+steht unter ../../../../../README.md; ihre Technische Zuordnung erklärt die Kürzel.
 
 E:\NAK Sem 5 KI und Management\KI Schichtplanung\experiments\controlled_20261119\final_personnel_runs\20261119T222046_209031Z\c10_excel_20261121\Personalstammdaten_für_vier_Restaurants_C10_203_954.xlsx
 

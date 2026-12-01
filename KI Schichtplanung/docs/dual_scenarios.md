@@ -1,42 +1,52 @@
 # Drei Planungsszenarien in Streamlit
 
-Aktueller Stand: In der Seitenleiste stehen **Original173**, **angepasstes C10
-mit 173 Personen** und **synthetisches 199er-Szenario** zur Auswahl. Das Dashboard
-vergleicht die dokumentierten Testresultate für 23.–29.11.2026 (79,91 %, 90,56 %,
-100 %) mit ausdrücklich getrennten Personalannahmen. Diese Werte sind historische
-Prüfergebnisse; aktuelle Plankennzahlen werden nur aus einer neuen Berechnung
-angezeigt. Die folgenden älteren Abschnitte dokumentieren auch den bisherigen
-Zwei-Szenarien-Stand und dessen Prüfung.
+Für die aktuelle Bedienung gilt die [Projektanleitung](../README.md).
+Die drei Bestände heißen **Ursprünglicher Personalbestand (173 Mitarbeitende)**,
+**Angepasster Personalbestand (173 Mitarbeitende)** und **Erweiterter
+Personalbestand (199 Mitarbeitende)**. Ältere Kürzel sind einmal in der
+[technischen Zuordnung](../README.md#technische-zuordnung) erklärt.
+Die Auswahl steht in der Schichtplanung im Hauptbereich, sonst in der Seitenleiste;
+die Nachfrageprognose übernimmt den zuletzt gewählten Bestand.
 
-Das zusätzliche C10-Szenario verwendet ausschließlich die vorhandene versionierte
+Die dokumentierten historischen Referenzmessungen für 23.–29.11.2026 betragen
+79,91 %, 90,56 % und 100 %. Sie werden nicht automatisch als aktuelle
+Dashboard-Kennzahlen angezeigt. Aktuelle Plankennzahlen stammen entweder aus einer
+Neuberechnung oder aus einer beim Laden erneut geprüften Schnell-Demo.
+Unterschiedliche Personalannahmen verhindern einen isolierten Methodenvergleich.
+
+## Technische Einordnung
+
+Das zusätzliche Szenario mit angepasstem Personalbestand verwendet die vorhandene versionierte
 Personalbasis `integration_20261121/run_final_30s/c10_test.sqlite` und den geprüften
 Kontext `reusable_weeks/context_23.json`. Dieser enthält die 12 Reservebuchungen
 (57 h), 110,25 h Gutschriften und 607 bekannte Vorwochenbuchungen. Die Woche
 23.–29.11.2026, Random Forest, Produktivität 6, Mindestbesetzung 2 und weiche
 Vertragsuntergrenzen sind festgelegt; es werden keine Annahmen auf neue Wochen
 übertragen. Die Oberfläche zeigt den simulierten Planungszeitpunkt explizit an.
-Der Button berechnet über den bestehenden C10-Planungsdienst einen neuen Plan;
+Der Button **Wochenplan erstellen** berechnet über den bestehenden Planungsdienst einen neuen Plan;
 ein Ergebnisplan wird nicht als Startlösung eingelesen. Vorwochenbuchungen sind
-ausschließlich Randbedingungen. Die Krankheits-Neuplanung verwendet den soeben
-berechneten Plan, nicht den historischen Phase-3.2-Plan des Originals.
+ausschließlich Randbedingungen. Die Krankheits-Neuplanung verwendet den ausgewählten aktuellen oder ausdrücklich
+gespeicherten Wochenplan. Ein historischer Teilplan wird nicht automatisch gewählt.
 
 Für einen frischen Clone liefert `data/demo/c10.sqlite` eine bereinigte Kopie
-derselben vorhandenen C10-Personalversion. Ohne lokale Importdatenbank verwendet
-Original173 `data/demo/planning.sqlite`; Demo199 liest seine zusätzliche
+derselben vorhandenen Version angepasster Personalprofile. Ohne lokale Importdatenbank verwendet
+der Ursprüngliche Personalbestand (173 Mitarbeitende) `data/demo/planning.sqlite`;
+der Erweiterte Personalbestand (199 Mitarbeitende) liest seine zusätzliche
 Personalvorlage weiterhin aus `config/demo199.json`. Die vorhandenen trainierten
 Modelle und ausgewählte Ansichtsberichte gehören zum vorbereiteten Git-Stand.
-Installation und Start stehen in der [README](../README.md#programm-starten).
+Installation und Start stehen in der [README](../README.md#schnellstart-unter-windows).
 
-Original173 und 199 behalten ihre bisherige freie Wochenwahl. Grundplan,
+Der Ursprüngliche Personalbestand (173 Mitarbeitende) und der Erweiterte
+Personalbestand (199 Mitarbeitende) behalten ihre freie Wochenwahl. Grundplan,
 Neuplanung und Parameter werden für alle drei Modi getrennt verwaltet.
 Personalansichten zeigen jeweils die ausgewählte Personalversion; historische
 Pläne, Nachfrage, Evaluation und Datenqualität bleiben gemeinsame Originalquellen.
-Die erweiterten bisherigen Funktionen einschließlich frei konfigurierbarer
-C10-Vorschau bleiben unter Original173 erreichbar. Am Optimierungsverfahren
+Die frühere frei konfigurierbare Personalvorschau ist keine Auswahl in den fünf
+normalen Hauptbereichen; der technische Altpfad ist keine aktuelle Bedienanleitung. Am Optimierungsverfahren
 und an Original- oder geprüften Eingabedateien wurde nichts verändert.
 
-Die neue Integration wird mit einem echten Streamlit-AppTest geprüft: frische
-C10-Planung (0 s iterativer Neuaufbau, 2 s CP-Budget zur Ressourcenbegrenzung),
+Die damalige Integration wurde mit einem echten Streamlit-AppTest geprüft: frische
+Planung mit angepasstem Personalbestand (0 s iterativer Neuaufbau, 2 s CP-Budget zur Ressourcenbegrenzung),
 Excel-Export, tatsächlicher Ausfall, Reparatur (1 s je Phase) und Hin-/Rückwechsel
 über alle drei Modi. Dieser Funktionstest ist keine erneute Bestätigung des
 historischen 90,56-%-Werts mit dessen vollem Suchbudget. Die referenzierten
@@ -46,10 +56,10 @@ Prüfergebnisse bleiben separat gekennzeichnet.
 .\.venv\Scripts\python.exe -m pytest tests/test_three_scenarios.py tests/test_dual_scenarios_ui.py tests/test_scenario_inputs.py tests/test_replanning.py -q
 ```
 
-Integrationsprüfung: **121 betroffene Tests bestanden**, davon 92 Szenario-,
+Historische Integrationsprüfung: **121 betroffene Tests bestanden**, davon 92 Szenario-,
 Eingabe-, UI- und Neuplanungsprüfungen einschließlich des neuen echten
-C10-Durchlaufs sowie 29 Kompatibilitätsprüfungen für bisherige Seiten,
-Originalplanung, Prognose und C10-Vorschau. Sequenziell mit vier logischen
+Durchlaufs mit angepasstem Personalbestand sowie 29 Kompatibilitätsprüfungen für bisherige Seiten,
+Originalplanung, Prognose und frühere Personalvorschau. Sequenziell mit vier logischen
 CPU-Kernen und je einem Thread für numerische Bibliotheken ausgeführt.
 Nachweise: `reports/three_scenarios_ui.xml` und
 `reports/three_scenarios_compatibility.xml`. Die 9.243 geschützten Originaldaten-,
@@ -62,61 +72,51 @@ Start im Projektordner:
 .\.venv\Scripts\python.exe -m streamlit run app.py
 ```
 
-In der Seitenleiste den Personalbestand wählen. Standard ist **Originaler
-Personalbestand · 173 Mitarbeitende**. **Synthetischer Demo-Modus · 199
-Mitarbeitende** ergänzt die dokumentierten 26 Testkräfte. Beide verwenden
-dieselbe Nachfragebasis und unabhängig berechnete Wochenpläne.
-
 ## Bedienung
 
-1. **Nachfrageprognose**: Unter „Freie Wochenprognose für die Planung“ einen
-   Montag wählen. Die bisherigen Modell-, Nachfrage- und Evaluationsansichten
-   bleiben darunter erhalten.
-2. **Automatische Schichtplanung**: Montag, Bedarfsmethode, Produktivität,
-   Mindestbesetzung und Vertragsmodus wählen, dann **Schichtplan erstellen**.
-   Zum Wiederholen der dokumentierten Woche den simulierten Planungszeitpunkt
-   aktivieren und **23.11.2026** wählen. Der Demo-Modus startet bereits mit
-   dieser ausdrücklich simulierten Testwoche.
-3. Die Kennzahlen zeigen tatsächliche Abdeckung, nominale Plankosten, Personalstunden,
-   Mindestbesetzungs-, Kassen- und Küchenlücken. Zeitlimits und ungedeckter Bedarf
-   werden niemals als Vollbesetzung ausgegeben.
-4. **Ausfall-Neuplanung** öffnen, **Aktueller Plan aus der Schichtplanung** wählen
-   und laden. Person(en), Meldetermin und Krankheitszeitraum einstellen.
-   **Ausfall simulieren und Ersatz suchen** berechnet die Reparatur.
-   Bestehende Lücken, Krankheitsanteile, Reserven und Änderungen bleiben sichtbar.
-5. Excel-, JSON- und CSV-Downloads bleiben verfügbar. Die bisherigen erweiterten
-   Funktionen einschließlich C10-Importvorschau und optionaler Tests für
-   Öffnungszeiten/Pflichtrollen befinden sich im Original-Szenario unter
-   **Erweiterte Planung / bisherige Funktionen**.
+1. In **Schichtplanung** den Personalbestand unter **Planungsszenario** wählen.
+2. Unter **Ausführung** entweder **Neuen Plan berechnen** und anschließend
+   **Wochenplan erstellen** wählen oder **Schnell-Demo** und **Schnell-Demo laden**.
+3. Unter **Name des Schichtplans** einen verständlichen Namen eingeben und
+   **Planvorschlag speichern** wählen. Der [Speicherablauf](../README.md#eigene-pläne-speichern-und-wieder-öffnen)
+   beschreibt Wiederöffnen, lokale Speicherung und Versionen.
+4. Unter **Plan anpassen & Ausfälle** die gewünschte Bearbeitung wählen:
+   **Offene Schicht besetzen** oder **Krankheitsausfall bearbeiten**.
+   Ausgangsplan über **Meine gespeicherten Schichtpläne** auswählen.
+   Die [Anleitung zum Krankheitsausfall](../README.md#manuelle-bearbeitung-und-krankheitsausfall)
+   nennt die aktuellen Felder und den Button **Ausfall-Neuplanung starten**.
+
+Die alten Hauptmenüs und Entwicklungsfunktionen in früheren Testprotokollen
+sind keine aktuellen Navigationsschritte. Für neue Rechner gilt die
+[Windows-Installation](../README.md#schnellstart-unter-windows).
 
 ## Eingaben und Grenzen
 
-- Der Original-Modus verwendet exakt die 173 Personen der unveränderten
-  Original-Stammdatentabellen. Die C10-Regeln gelten für die Schichtplanung,
-  zusätzliche Qualifikationen oder Verfügbarkeiten der separaten C10-Personalvorschau
+- Der Ursprüngliche Personalbestand (173 Mitarbeitende) verwendet exakt die 173 Personen der unveränderten
+  Original-Stammdatentabellen. Die Regeln für angepasste Personalprofile gelten für die Schichtplanung,
+  zusätzliche Qualifikationen oder Verfügbarkeiten der separaten früheren Vorschau angepasster Personalprofile
   werden nicht übernommen. Es gibt keine erfundenen Reserve- oder Zeitbuchungen.
-  Die bisherige datierte Personalvorschau mit ihrem bestätigten Kontext bleibt
-  unter den erweiterten Funktionen unabhängig nutzbar.
+  Die datierte Personalvorschau bleibt ein technischer Altpfad und gehört nicht zur normalen Bedienung.
 - `config/demo199.json` enthält ausschließlich Eingaben aus dem dokumentierten
   199-Personen-Versuch, keinen fertigen Dienstplan und keine Zielabdeckung.
   Enthalten sind Personalattribute, Qualifikationen, Verfügbarkeiten, vereinbarte
   Arbeitsuntergrenzen, synthetische Freistellungsannahmen, Zeitgutschriften,
   57 Stunden gehaltene Reserve und vier eingehende Dienste am Wochenrand.
   Die 173 bestehenden IDs erhalten hier die dokumentierten synthetischen
-  Qualifikations-/Einwilligungs-Overlays der isolierten C10-Personalvorschau;
-  diese werden im Original-Szenario ausdrücklich nicht verwendet.
+  Qualifikations-/Einwilligungs-Overlays der isolierten früheren Vorschau angepasster Personalprofile;
+  diese werden im Ursprünglichen Personalbestand (173 Mitarbeitende) ausdrücklich nicht verwendet.
   Die Annahmen und Änderungen sind in der Oberfläche einsehbar.
 - Die Demo-Vorlage wird ausdrücklich als synthetische Annahme auf andere Wochen
   übertragen. Testverträge, zeitgebundene Demo-Freigaben und Buchungen werden
   zusammen neu datiert. Originale Abwesenheiten und Verträge bleiben unverändert.
-- Jeder Klick erzeugt Kandidaten und einen neuen C10-Plan. Bei verbleibenden
+- Nur **Wochenplan erstellen** startet eine Neuberechnung. **Schnell-Demo laden** prüft und lädt den archivierten Plan. Bei verbleibenden
   Demo-Lücken läuft die geprüfte Nachoptimierung einschließlich Verlegung auf
   andere Wochentage auch außerhalb des bisher beschränkten Kandidatenpfads.
   Dafür werden zulässige Wochenmuster je Person erzeugt und gemeinsam ausgewählt.
   Die Auswahl berücksichtigt auch Kasse und Küche; LP-Schattenpreise steuern
   die Suche nach weiteren Mustern für verbleibende Engpässe. Dienste können
   ergänzt oder entfernt werden, persönliche Regeln bleiben zwingend.
-  Anschließend schließt die getestete C10-Nachoptimierung verbleibende
+  Anschließend schließt die getestete Nachoptimierung verbleibende
   Uhrzeit- und Wochentagslücken. Nur tatsächlich belegte Viertelstunden zählen.
   Vollständige Ergebnisse werden zusätzlich durch CP-SAT bestätigt.
 - 100 % ist ein Ergebnis für konkrete Eingaben, keine Garantie für jede Woche,
@@ -131,8 +131,9 @@ dieselbe Nachfragebasis und unabhängig berechnete Wochenpläne.
 ## Trennung und Tests
 
 Getrennte Arbeitsbereiche in der Streamlit-Sitzung halten Grundplan, geladenen
-Ausgangsplan und Reparatur je Szenario. Der Demo-Modus bietet keinen gespeicherten
-Original-Plan an. Parameter- und Revisionssignaturen verwerfen veraltete Anzeigen.
+Ausgangsplan und Reparatur je Szenario. Gespeicherte Pläne eines Personalbestands
+werden nicht als Pläne eines anderen angeboten. Parameter- und
+Revisionssignaturen verwerfen veraltete Anzeigen.
 Originaldateien, SQLite-Quellen, Modelle und historische Berichte bleiben erhalten.
 Ausfallberichte werden nur auf Klick in neuen Ordnern erzeugt.
 
@@ -148,7 +149,13 @@ Excel-Ausgabe, unabhängige Personal- und Besetzungsprüfung sowie SHA-256-Gleic
 der Originaldaten und Modelle. Ergebnisse erfolgreicher Läufe liegen unter
 `reports/dual_scenarios/`. Rechenzeit: mehrere Minuten je Planung.
 
-## Wiederaufnahme am 26.11.2026
+## Historische Entwicklungs- und Prüfnachweise
+
+Die folgenden Abschnitte halten datierte Ergebnisse fest. Formulierungen wie
+„aktuell“ beziehen sich dort auf den genannten Prüftag. Alte UI- und
+Git-Angaben sind keine Anweisungen für den heutigen Stand.
+
+### Wiederaufnahme am 26.11.2026
 
 - Vorhanden sind beide Planungswege, freie Wochenprognose, Exporte und
   Krankheits-Neuplanung. Der gespeicherte erfolgreiche Original-Test weist
@@ -253,7 +260,7 @@ jeweils einem OMP-/MKL-/OpenBLAS-/NumExpr-Thread gestartet):
 .\.venv\Scripts\python.exe -m pytest --ignore=tests/test_dual_scenarios_e2e.py -q --tb=short --junitxml=reports/current_full_regression.xml
 ```
 
-## Warum Original173 79,91 % statt der früheren C10-Werte erreicht
+## Warum der Ursprüngliche Personalbestand (173 Mitarbeitende) 79,91 % erreicht
 
 Die gespeicherten Eingaben und Ergebnisse wurden am 26.11.2026 ohne neuen
 Solverlauf verglichen. **Die Personalzahl ist gleich, die Personalbasis nicht.**
@@ -267,7 +274,7 @@ Der geeignetste Vergleich ist der gespeicherte Lauf
 betrifft. Die oft genannten 91,14 % stammen hingegen vom 16.–22.11.2026 mit
 4.198 benötigten Stunden; das Mittel von drei Seeds lag dort bei 91,03 %.
 
-| Vergleichspunkt | Aktuelles Original173 | Früherer C10-Lauf derselben Woche |
+| Vergleichspunkt | Ursprünglicher Personalbestand (173 Mitarbeitende) | Angepasster Personalbestand (173 Mitarbeitende), damaliger Lauf |
 | --- | --- | --- |
 | Woche | 23.–29.11.2026 | 23.–29.11.2026 |
 | Planungszeitpunkt | 18.11.2026, 12 Uhr Berlin | identisch |
@@ -281,7 +288,7 @@ betrifft. Die oft genannten 91,14 % stammen hingegen vom 16.–22.11.2026 mit
 | Reserve | keine | 12 synthetische Buchungen mit zusammen 57 h |
 | Zeitgutschriften | keine | 110,25 h bei 10 Personen |
 | Nachbarwoche | keine bestätigten Randdienste | bekannte synthetische Vorwoche; 1.488 Kandidaten wegen Wochenrand ausgeschlossen |
-| Regelprofil | C10 | sämtliche Werte im gespeicherten Policy-Dictionary identisch |
+| Regelprofil | Angepasster Personalbestand (173 Mitarbeitende) | sämtliche Werte im gespeicherten Policy-Dictionary identisch |
 | Kandidaten | 105.046 laut aktuellem Laufprotokoll | 142.468 im gespeicherten Eingabesnapshot |
 | Suche | drei frische Starts, Seed 53, iterativer Neuaufbau in Gruppen bis 6 Personen, CP je Restaurant, Rollenoptimierung | derselbe grundlegende Ablauf |
 | Suchbudgets | 60 s Neuaufbau + 40 s CP, auf vier Restaurants verteilt | identisch; ein CP-Worker je Teilmodell |
@@ -296,7 +303,7 @@ ihre Nutzung zusätzlich ein. Die Kategorien veränderter Personen überschneide
 sich und dürfen nicht zu einer Gesamtpersonenzahl addiert werden.
 
 **Direkter Gegenbeleg zur Vergleichbarkeit:** Der frühere Plan mit 597 Diensten
-besteht weiterhin das aktuelle unabhängige C10-Audit in seinem eigenen Kontext.
+besteht weiterhin das aktuelle unabhängige Ressourcen-Audit in seinem eigenen Kontext.
 Wendet man dagegen die Original-Personalbasis auf genau dieselben Dienste an,
 scheitern 154 Dienste bereits einzeln an der Eignungsprüfung: 91 an Verfügbarkeit,
 50 an Qualifikation, 8 an Nachtfreigabe und 5 an Wochenendfreigabe. Gezählt wird
@@ -332,7 +339,7 @@ ist kein belegter Algorithmusregressionsfall. Kandidatenfilter, ursprünglicher
 Personallader und Prognosemodell-Code sind gegenüber den archivierten
 Quell-Hashes unverändert. Das Regelmodul selbst hat seitdem Änderungen; deshalb
 wird keine vollständige Quellidentität behauptet, sondern Policy-Gleichheit und
-die erneute Gültigkeit des archivierten C10-Plans.
+die erneute Gültigkeit des archivierten Plans mit angepasstem Personalbestand.
 
 **Ergebnis:** Nachgewiesene unterschiedliche Testbedingungen erklären, warum die
 beiden Prozentwerte nicht direkt vergleichbar sind. Es wurde kein
@@ -340,7 +347,7 @@ Implementierungsfehler nachgewiesen, daher kein Produktivcode und keine
 Originaldaten geändert. Ohne einen neuen kontrollierten Vergleichslauf lässt
 sich nicht jeder Anteil der 448,5 Stunden kausal isolieren; insbesondere ist
 79,91 % keine bewiesene Obergrenze für die Originaldaten. Eine Ersetzung des
-Originalpersonals durch die C10-Version wäre eine Änderung des Szenarios,
+Originalpersonals durch die Version angepasster Personalprofile wäre eine Änderung des Szenarios,
 keine Fehlerbehebung.
 
 Maschinenlesbarer Vergleich:

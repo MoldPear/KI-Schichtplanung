@@ -1,5 +1,11 @@
 # Gezielte Verbesserung der Ausfall-Neuplanung
 
+**Technischer Entwicklungsbericht vom 16.11.2026.** Die nachfolgend verglichenen
+Suchstrategien beschreiben den damaligen Planungsweg. In der heutigen normalen
+Krankheitsbearbeitung hängt die Strategieauswahl vom Regelprofil ab und wird
+nicht für jeden Personalbestand angeboten. Für Navigation und Bedienung gilt
+die [aktuelle Anleitung](../README.md#manuelle-bearbeitung-und-krankheitsausfall).
+
 Stand: 16.11.2026. Die Verbesserung betrifft ausschließlich die CP-SAT-Suche.
 Rohdaten, Prognosemodell, Kandidatenraum, Personalregeln und die Prioritäten der
 Planung bleiben unverändert. Vorherige Ergebnisse werden nicht überschrieben.

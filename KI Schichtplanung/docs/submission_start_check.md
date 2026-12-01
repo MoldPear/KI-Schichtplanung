@@ -1,5 +1,12 @@
 # Abgabe- und Startprüfung
 
+**Historischer Installationsnachweis vom 29.11.2026.** Die damals fehlenden
+optionalen Planarchive und unversionierten UI-Dateien beschreiben den damaligen
+Ausgangspunkt. Im inzwischen geprüften Projektstand sind die Schnell-Demos
+vorhanden. Für eine neue Installation gelten die [aktuelle Projektanleitung](../README.md#schnellstart-unter-windows)
+und die [Demo-Dateiliste](../data/demo/README.md). Dieser Bericht belegt eine
+damalige frische Projektkopie, keine neue Installation bei der Dokumentationsprüfung.
+
 Geprüft am 29.11.2026 unter Windows mit Python 3.12.14, 64 Bit.
 Ausgangspunkt ist HEAD `9d3c8db` einschließlich der bereits vor dieser Aufgabe
 vorhandenen, noch unversionierten UI-Reparaturen.
@@ -48,7 +55,7 @@ Browserfensters wurde nicht separat automatisiert.
 | Frische Abgabekopie ohne `.venv` | `.venv` durch den Starter erfolgreich erstellt; alle 64 Lock-Pakete installiert |
 | Zweiter Start in dieser Kopie mit `PIP_NO_INDEX=1` | Erfolgreich ohne Installation; vorhandene Umgebung wiederverwendet |
 | Echter Server der frischen Kopie auf Port 8505 | Health-Endpunkt HTTP 200 mit `ok`; Startseite HTTP 200 |
-| Szenarioaufbau | Original173: 173, C10: 173, Demo199: 199; Kandidaten und Bedarfe vorhanden |
+| Szenarioaufbau | Ursprünglicher Personalbestand (173 Mitarbeitende): 173, Angepasster Personalbestand (173 Mitarbeitende): 173, Erweiterter Personalbestand (199 Mitarbeitende): 199; Kandidaten und Bedarfe vorhanden |
 | Sämtliche Streamlit-Ansichten | In allen drei Szenarien ohne App-Fehler gerendert |
 | Modelle | Beide vorhandenen Modelle ladbar; Manifest und Datenfingerprints passend |
 | Eingabeintegrität | 15 erfasste Daten-, Modell- und Konfigurationsdateien ohne SHA-256-Abweichung |
@@ -65,7 +72,7 @@ Die separate Testkopie lag unter einem Pfad mit Leerzeichen und Umlaut:
 `.cache/Abgabe frisch/Prüfung KI Schichtplanung`.
 Sie enthielt 188 verteilbare Dateien des aktuellen Arbeitsstands: Anwendungscode,
 Starter, Tests, Konfigurationen, Demo-Datenbanken, Modelle und Ansichtsberichte.
-Der benötigte C10-Kontext `context_23.json` wurde mitgeführt. Lokale Rohdaten,
+Der benötigte Wochenkontext des Angepassten Personalbestands (173 Mitarbeitende) `context_23.json` wurde mitgeführt. Lokale Rohdaten,
 weitere Entwicklungsarchive, lokale Importdatenbanken und die bestehende
 Projekt-`.venv` wurden nicht übernommen. Die Anwendung musste deshalb die
 versionierten Demo-Datenbanken verwenden.
@@ -112,5 +119,4 @@ wurden weder entfernt noch überschrieben. Kein Commit, kein Push und keine
 Für die tatsächliche Weitergabe müssen Starter, Bootstrap und die bisher noch
 unversionierten UI-Hilfsdateien Bestandteil des vollständigen Abgabestands sein.
 Virtuelle Umgebungen, Caches und lokale Arbeitsversionen gehören nicht ins
-Abgabepaket. Optionale Schnell-Demo-Referenzpläne fehlen weiterhin; die reguläre
-Planberechnung bleibt verfügbar.
+Abgabepaket. Zum damaligen Prüfzeitpunkt fehlten optionale Schnell-Demo-Referenzpläne. Für den heutigen Dateisatz gilt die aktuelle Demo-Dateiliste.

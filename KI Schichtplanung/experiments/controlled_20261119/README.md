@@ -1,5 +1,12 @@
 # Kontrolliertes synthetisches Experiment (keine produktive Übernahme)
 
+**Historische technische Versuchsanleitung vom 19.11.2026, keine Anleitung zur
+aktuellen Streamlit-Oberfläche.** Für Installation, die drei Personalbestände,
+Planverwaltung und Krankheitsausfall gilt die [Projektanleitung](../../README.md).
+Die [technische Zuordnung](../../README.md#technische-zuordnung) erläutert die
+älteren Szenariokürzel. Datierte Versuchsvarianten und ihre Ergebnisse sind von
+den heutigen Auswahlmöglichkeiten zu unterscheiden.
+
 Alle Programme und Ausgaben dieses Experiments bleiben in diesem Ordner.
 Originalquellen, SQLite, Modelle, produktive Konfiguration, bestehende Tests und
 Berichte werden nicht verändert. Der Runner prüft diese Dateien vor/nach jedem
@@ -361,12 +368,12 @@ Verfügbarkeitssensitivität bis zu 64 weitere gemessen bedarfsbezogene Fenster.
 M0167 hält Mittwoch 19–23 Uhr als Reserve; seine Obergrenze bleibt bei 9h,
 also passen höchstens 5 reguläre Stunden daneben. Eine vorhandene dreistündige
 M0033-Mittwochreserve wird bei gleicher Stundenzahl auf 12–15 Uhr ausgerichtet.
-Das erste Szenario C9 wird frisch mit Greedy-Start gerechnet. C10 entfernt
+Die erste Experimentvariante `C9` wird frisch mit Greedy-Start gerechnet. Die bereinigte Variante entfernt
 entbehrliche Änderungen einschließlich der älteren Experimentannahmen gegenüber
 der ORIGINAL-Excel, reduziert Obergrenzen und bestätigt den bereinigten Datensatz
 mit dem nachgewiesen zulässigen C9-Plan als zusätzlichem CP-Warmstart.
-Diese zusätzliche Suchhistorie wird ausdrücklich ausgewiesen; C10 ist kein
-unabhängiger Vergleich mit gleichem kumulativem Rechenbudget. In C10 heißt die
+Diese zusätzliche Suchhistorie wird ausdrücklich ausgewiesen; die bereinigte Variante ist kein
+unabhängiger Vergleich mit gleichem kumulativem Rechenbudget. In dieser Variante heißt die
 Delta-Datei deshalb `changes_from_original.json`. Ergebnisse stehen getrennt
 in `final_personnel_runs/<UTC>`. Keine Variante wird produktiv übernommen.
 

@@ -1,5 +1,12 @@
 # Streamlit-Start und manuelle Planbearbeitung
 
+**Historischer Implementierungs- und Testbericht.** Die unten beschriebenen
+fehlenden Module und damaligen Freigabefunktionen sind keine aktuelle
+Bedienanleitung. Benennen, ausdrücklich speichern und nach Sitzungsende
+wieder öffnen erfolgt heute über den [Speicherablauf](../README.md#eigene-pläne-speichern-und-wieder-öffnen).
+Krankheitsvorschläge bleiben von benannten Wochenplänen getrennt. Das Speichern
+stellt keine betriebliche Freigabe dar.
+
 ## Ursache und Ausgangszustand
 
 Geprüfter HEAD: `9d3c8db59f2942dce245c247ccb6d7d80048c0a0`
@@ -63,8 +70,8 @@ und keine Optimierungsalgorithmen, Personalstammdaten oder Modelle geändert.
   ungültige Dienste, Randdienstschutz, Freigabesperren, lokale Speicherung und
   erneutes Laden, Szenariogrenzen, Excel-Metadaten, echte Krankheitsreparatur
   aus einer gespeicherten Arbeitsversion, UI-Bearbeitung und Übergabe an die
-  Neuplanung, Wochenabgrenzung der Kennzahlen und C10-Zeitgutschriften. Auch ein
-  echtes vorbereitetes C10-Problem mit 173 Personen, Kandidatenraum, Reserve und
+  Neuplanung, Wochenabgrenzung der Kennzahlen und Zeitgutschriften im angepassten Personalbestand. Auch ein
+  echtes vorbereitetes Planungsproblem mit angepasstem Personalbestand mit 173 Personen, Kandidatenraum, Reserve und
   Randwochenkontext lässt sich unverändert speichern und wieder laden.
 - Der abschließende gemeinsame Import-/Arbeitsversionslauf besteht mit 16 Tests.
   Nachweise: `.cache/manual_repair_regression.xml`,
@@ -72,7 +79,7 @@ und keine Optimierungsalgorithmen, Personalstammdaten oder Modelle geändert.
 - Weitere 23 Integrationstests in `test_three_scenarios.py`,
   `test_c10_streamlit.py`, `test_replan_search.py`, `test_phase4_integration.py`
   und `test_git_hygiene.py` bestanden ohne übersprungene Tests (409,91 Sekunden).
-  Sie prüfen die echte C10-Planung mit anschließender Ausfall-Neuplanung in
+  Sie prüfen die echte Planung mit angepasstem Personalbestand mit anschließender Ausfall-Neuplanung in
   Standard- und Vorschauansicht, Szenariowechsel, Suchstrategien und echte
   Einzel-/Mehrfachausfälle aus dem gespeicherten Originalplan. Die unabhängigen
   Reparaturprüfungen bestehen; vorhandene Ausgangslücken werden nicht verdeckt.

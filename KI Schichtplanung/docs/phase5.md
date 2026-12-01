@@ -1,5 +1,12 @@
 # Phase 5: systematische Evaluation
 
+**Technische Versuchsanleitung, keine zusätzliche Hauptseite der Anwendung.**
+Die normalen Bereiche und den Start beschreibt die [Projektanleitung](../README.md).
+Vorhandene Evaluationen sind über **Daten & Personal → Datenqualität →
+Evaluation und wissenschaftliche Nachweise öffnen** erreichbar. Die folgenden
+Befehle erzeugen neue technische Messläufe und sind für die normale Nutzung
+oder Installation nicht erforderlich.
+
 Die Evaluation verwendet die bestehenden Funktionen und unveränderten Daten,
 Modelle und Regeln. Sie trainiert nichts neu und schreibt ausschließlich in
 einen **neuen** Laufordner unter `reports/phase5/`.

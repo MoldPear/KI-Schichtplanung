@@ -1,9 +1,13 @@
-# Kontrollierte C10-Integration
+# Kontrollierte Integration angepasster Personalprofile
 
-Die bisherige Strategie und `config/planning.json` bleiben Standard. C10 wird
-nicht in die produktive Datenbank importiert und nicht automatisch aktiviert.
-Die Streamlit-Auswahl **C10 – isolierte Vorschau** benötigt eine separate,
-geprüfte Testdatenbank. Ein historischer Replay ist ausdrücklich auswählbar.
+**Historischer technischer Integrationsbericht.** Die hier dokumentierte
+isolierte Vorschau und ihre Woche 16.–22.11.2026 sind kein Menüpunkt der
+heutigen normalen Oberfläche. Die reguläre Auswahl heißt in dieser Anleitung
+**Angepasster Personalbestand (173 Mitarbeitende)** und ist an den gesonderten,
+geprüften Wochenkontext für 23.–29.11.2026 gebunden. Aktuelle Bedienung und
+[technische Zuordnung](../README.md#technische-zuordnung) stehen in der
+[Projektanleitung](../README.md). Die folgenden Architektur- und Versuchsdaten
+bleiben historische Nachweise; sie aktivieren keine neue Personalversion.
 
 ## Architektur
 
@@ -11,8 +15,7 @@ geprüfte Testdatenbank. Ein historischer Replay ist ausdrücklich auswählbar.
   Metadaten in einen neuen Datenbankklon. Die ursprünglichen Mitarbeitenden,
   Historie und Bestellungen bleiben darin unverändert. `personnel_versions`
   enthält die neue vollständige Personalversion mit denselben 173 IDs.
-- `load_employees(database, as_of=...)`: vor 16.11.2026 ursprünglicher Bestand,
-  danach C10. Historische Regeln werden nicht rückwirkend überschrieben.
+- `load_employees(database, as_of=...)`: vor 16.11.2026 ursprüngliche Profile, danach die damaligen angepassten Profile. Historische Regeln werden nicht rückwirkend überschrieben.
 - Metadaten ergänzen die zeilenbezogene Gültigkeit von Qualifikationen und
   Verfügbarkeiten. Neue Sonntagsfenster werden vor dem Gültigkeitsbeginn nicht
   als Übertrag aus der Vorwoche verwendet.
@@ -29,7 +32,7 @@ geprüfte Testdatenbank. Ein historischer Replay ist ausdrücklich auswählbar.
 - Reserve ist ein gebuchtes Zeit-/Ruhebudget. Sie zählt im Grundplan nicht zur
   Besetzung. Aktivierung bei Ausfall zählt denselben Dienst genau einmal.
   Urlaubsgutschriften verbrauchen ebenfalls das Wochenbudget.
-- C10-Vertretung: zuerst Ergänzungen, danach höchstens zwei zeitlich begrenzte
+- Vertretung mit angepassten Personalprofilen: zuerst Ergänzungen, danach höchstens zwei zeitlich begrenzte
   Änderungen aus höchstens acht geeigneten Grunddiensten. Begonnene, geschützte,
   erkrankte und Abrufdienste bleiben erhalten. Krankheitszeit deckt keinen Bedarf.
   Jede Viertelstunde und Pflichtrolle erhält mindestens das Niveau des geprüften
@@ -46,9 +49,9 @@ Mit der vorhandenen Projektumgebung, beispielsweise:
 ```
 
 Das Zielverzeichnis muss neu sein. Der Lauf importiert die fertige
-C10-Excel mit 203 logischen Änderungen/954 Zellen, erstellt eine separate
+Excel-Datei mit angepassten Personalprofilen mit 203 logischen Änderungen/954 Zellen, erstellt eine separate
 Testdatenbank, misst einen frischen Lauf und eine ausdrücklich mit dem alten
-C10-Incumbent gestartete Bestätigung. Beide Vergleiche haben unterschiedliche
+bestehenden Plan mit angepassten Personalprofilen gestartete Bestätigung. Beide Vergleiche haben unterschiedliche
 Suchhistorien. Es folgen die drei Ausfälle M0001, M0136 und
 M0136/M0138/M0139, jeweils Mittwoch 12:00 bis Donnerstag 12:00, Meldung 10:00.
 
@@ -64,7 +67,7 @@ Die 57h-Reserve und die Urlaubsgutschriften wurden ausschließlich für
 Reserve-/Urlaubskontext. Der Import verweigert die Nutzung derselben Buchungen
 für spätere Wochen. Ein alter RF-Modellhorizont wird nicht künstlich verlängert.
 
-C10 bleibt synthetisch und unvollständig. Schulungen, Bereitschaften,
+Der Angepasste Personalbestand (173 Mitarbeitende) bleibt synthetisch und unvollständig. Schulungen, Bereitschaften,
 Nachbarwochen, externe Arbeit, Feiertage und individuelle Freigaben sind nicht
 belegt. Ein reproduzierter Experimentwert ist weder ein globaler
 Optimalitätsnachweis noch eine Betriebsfreigabe. Eine Aktivierung erfordert

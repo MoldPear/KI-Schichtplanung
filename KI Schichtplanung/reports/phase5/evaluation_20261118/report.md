@@ -1,5 +1,11 @@
 # Phase 5 – Systematische Evaluation
 
+**Historischer Auswertungsbericht vom 18.11.2026.** „Aktuell“ und „neue Läufe“
+beziehen sich im folgenden Originalbericht auf diesen Zeitpunkt, nicht auf den
+heutigen Projektstand. Für Start und Bedienung gilt die
+[Projektanleitung](../../../README.md); bei dieser Dokumentationsprüfung wurde
+keine Evaluation wiederholt.
+
 Auswertung des bestehenden Prototyps für vier Restaurants mit den aktuellen synthetischen Daten. Alle nachfolgenden Messwerte stammen aus neuen Läufen. Frühere Berichte, Modelle, Rohdaten und Regeln wurden nicht überschrieben.
 
 ## Was wurde verglichen?

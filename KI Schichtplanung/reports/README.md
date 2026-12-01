@@ -1,11 +1,23 @@
-# Welche Berichte sind aktuell?
+# Berichte und historische Prüfnachweise
 
-Stand der Einordnung: 13.11.2026. Alle Nachfragewerte und Planungsergebnisse sind
+Die aktuelle Bedienungsanleitung steht in der [Projekt-README](../README.md).
+Die drei Bestände heißen Ursprünglicher Personalbestand (173 Mitarbeitende),
+Angepasster Personalbestand (173 Mitarbeitende) und Erweiterter Personalbestand
+(199 Mitarbeitende). Ältere Kürzel sind einmal unter
+[Technische Zuordnung](../README.md#technische-zuordnung) erklärt.
+
+Für die datierte breite Regression vom 30.11.2026 gilt der
+[abschließende Testbericht](../docs/regression_release_20261130.md) mit seinen
+Auslassungen. Die späteren gezielten Prognose-/Diagrammtests ersetzen keine
+Gesamtsuite. Bei dieser Dokumentationsprüfung wurden keine Tests neu ausgeführt.
+Ältere Menü-, Datei- und Git-Angaben beschreiben den damaligen Stand.
+
+Einordnung aktualisiert am 01.12.2026; die folgende Liste enthält historische Nachweise. Alle Nachfragewerte und Planungsergebnisse sind
 synthetisch. Das Nachfragewachstum bleibt eine synthetische Annahme.
 
 | Ablage | Einordnung |
 |---|---|
-| [test_results.md](test_results.md) | Aktuell: zweimal 221/221 Tests bestanden; F04-Untersuchung abgeschlossen. |
+| [test_results.md](test_results.md) | Historischer Stand vom 13.11.2026: zweimal 221/221 Tests bestanden; kein aktueller Gesamtteststand. |
 | [F04-Diagnose](../docs/f04_solver_diagnosis.md) | Standby-Nachweis, sechs kontrollierte Wiederholungen und Einschätzung zu Phase 4. Lokale Einzelprotokolle unter `data/processed/f04_diagnosis_20261113T190909Z/`. |
 | `maintenance_tests.xml` | **HISTORISCHER TESTSTAND:** 217/218 bestanden; enthält den anschließend untersuchten Standby-Ausreißer. Unverändert erhalten. |
 | `maintenance_before_tests.xml` | Historischer Nachweis der sechs vor der Korrektur reproduzierten Fehler. |
@@ -29,3 +41,5 @@ Die vollständige Begründung der Testkorrekturen steht in
 Dieser Index und `test_results.md` sind bewusst gepflegte Dokumentation.
 Automatische Ausgaben in den übrigen Berichtsdateien werden nicht versehentlich
 mit Git veröffentlicht. Manche Integrationstests benötigen sie trotzdem lokal.
+
+Für Start, Planverwaltung und Krankheitsausfall gilt die aktuelle Projektanleitung. Optionale lokale Trainings- und Prüfexporte sind nicht mit den erforderlichen Demo-Dateien und Referenzplänen gleichzusetzen.

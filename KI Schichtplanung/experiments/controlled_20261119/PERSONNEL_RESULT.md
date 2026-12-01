@@ -1,19 +1,26 @@
 # Geprüfter synthetischer Personalstand
 
+**Historischer Versuchsbericht vom 19.11.2026, keine aktuelle Bedienanleitung.**
+Die technischen Varianten in der Tabelle sind damalige Experimente mit
+angepassten Profilen. Sie sind von den drei heutigen Personalbeständen und deren
+geprüfter Planwoche zu unterscheiden. Aktuelle Bedienung und
+[technische Zuordnung](../../README.md#technische-zuordnung) stehen in der
+[Projektanleitung](../../README.md). Messwerte bleiben unverändert.
+
 11 Personalszenarien, 12 Planvarianten, 148 unabhängig geprüfte Exporte,
 48 bestandene Regressionstests. Genau dieselben 173 IDs; 143 Personen im
 empfohlenen Grundplan. k=6, Prognosen und Öffnungszeiten unverändert.
 
 Empfohlener weiterer Prüfstand: `operational_personnel_runs/20261119T223646_210170Z/R11_operational_selection`.
-Er verwendet die bereinigten C10-Personaldaten und eine überprüfte Kombination
-bereits gerechneter Filialpläne: F01/F03 aus C9, F02/F04 aus C10. Keine neuen
+Er verwendet die bereinigten angepassten Personalprofile und eine überprüfte Kombination
+bereits gerechneter Filialpläne: F01/F03 aus `C9`, F02/F04 aus `C10`. Keine neuen
 Solveraufrufe für die Auswahl; keine globale Optimalität.
 
 | Plan | Gesamtdeckung | Mengenlücke | KASSE | KUECHE | Minimum |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | Gespeicherte Ausgangsbasis | 83,84% | 678,5h | 44,5h | 38h | 60,5h |
-| C9, frische Wochenplanung | 90,17% | 412,5h | 12h | 13,5h | 8,5h |
-| C10, mengenstärkste Bestätigung | 90,67% | 391,5h | 11h | 17h | 10h |
+| Experimentvariante `C9`, frische Wochenplanung | 90,17% | 412,5h | 12h | 13,5h | 8,5h |
+| Experimentvariante `C10`, mengenstärkste Bestätigung | 90,67% | 391,5h | 11h | 17h | 10h |
 | R11, Betriebsabwägung | 90,19% | 412h | 12h | 12,5h | 8,5h |
 | Greedy mit denselben R11-Daten | 88,63% | 477,5h | 11h | 14h | 10h |
 
