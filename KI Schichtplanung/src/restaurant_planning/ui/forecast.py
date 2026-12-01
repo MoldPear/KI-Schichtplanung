@@ -11,6 +11,7 @@ from restaurant_planning.pipeline import ROOT
 from restaurant_planning.forecasting.data import load_data,fingerprint
 from restaurant_planning.forecasting.model import forecast
 from restaurant_planning.capacity import CapacityAssumptions,derive_staff
+from .forecast_windows import show_orders,show_staffing,show_schedule,window_data
 
 
 @st.cache_resource
@@ -57,10 +58,12 @@ def render_forecast_experts(selected):
             predictions=pd.read_csv(output/'evaluation_predictions.csv',parse_dates=['timestamp'])
             plot=predictions[predictions.split==month]
             if selected!='Alle': plot=plot[plot.branch_id==selected]
-            curves=plot.groupby(['timestamp','model']).predicted_orders.sum().unstack()
-            curves['synthetisch_beobachtet']=plot[plot.model=='random_forest'].groupby('timestamp').orders.sum()
-            chart(curves)
-            st.caption('Bei „Alle“ zeigt die Grafik die Summe der vier Restaurants je Zeitfenster; die Metriken oben bleiben je Restaurant/Fenster.')
+            observed=plot[plot.model=='random_forest'].copy()
+            observed['predicted_orders']=observed.orders
+            observed['model']='synthetisch_beobachtet'
+            show_schedule(schedule)
+            show_orders(pd.concat([plot,observed],ignore_index=True),schedule,series='model')
+            st.caption('Je Restaurant und Vierstundenfenster: Prognoseverfahren und synthetisch beobachtete Gesamtmenge. Keine Interpolation zwischen Fenstern.')
             with st.expander('Technische Modellmerkmale und Einflussgrößen'):
                 importance=pd.read_csv(output/'feature_importance.csv')
                 chart(importance.head(10).set_index('feature')[['validation_permutation_mae_increase']],kind='bar',
@@ -90,20 +93,24 @@ def render_forecast_experts(selected):
                 frame=frame[frame.timestamp>=pd.Timestamp(start)]
                 if selected!='Alle': frame=frame[frame.branch_id==selected]
                 frame=derive_staff(frame,assumptions)
-                chart(frame.pivot(index='timestamp',columns='branch_id',values='predicted_orders'))
+                show_schedule(schedule)
+                show_orders(frame,schedule)
                 st.subheader('Abgeleiteter Personalbedarf')
                 st.caption('Aus Bestellprognose, angenommener Produktivität und Mindestbesetzung berechnet. Dies ist noch kein Dienstplan.')
-                chart(frame.pivot(index='timestamp',columns='branch_id',values='required_staff'),x_label='Datum',y_label='Benötigte Personen je Restaurant')
-                visible=['timestamp','branch_id','predicted_orders','open_hours','required_staff','staff_hours','horizon_day','predicted_lag_count']
+                show_staffing(frame,schedule)
+                display=window_data(frame,schedule)
+                visible=['timestamp','window_end','branch_id','Öffnung','Schließzeit','Fensterstatus','predicted_orders','open_hours','required_staff','staff_hours','horizon_day','predicted_lag_count']
                 with st.expander('Prognose und Personalbedarf als Tabelle'):
-                    show_table(frame[visible],hide_index=True)
+                    show_table(display[visible],hide_index=True)
                 st.caption('Besetzung = max(Mindestbesetzung, aufgerundete Bestellungen / (Kapazität × offene Stunden)); geschlossen = 0. Berechnung verwendet ungerundete Prognosen. Besetzung gilt konstant für den geöffneten Teil des Fensters. Öffnungszeiten stammen aus den importierten synthetischen Annahmen.')
-                st.download_button('Prognose & Bedarf als CSV',frame.to_csv(index=False).encode('utf-8-sig'),'nachfrage_bedarf_szenario.csv','text/csv')
+                st.download_button('Prognose & Bedarf als CSV',display.to_csv(index=False).encode('utf-8-sig'),'nachfrage_bedarf_szenario.csv','text/csv')
                 observed=current if selected=='Alle' else current[current.branch_id==selected]
-                historical=observed.groupby('timestamp').orders.sum().rename('synthetisch_beobachtet')
-                prediction=frame.groupby('timestamp').predicted_orders.sum().rename('prognostiziert')
+                historical=observed.rename(columns={'orders':'predicted_orders'}).copy()
+                historical['Datenreihe']='synthetisch beobachtet'
+                prediction=frame.copy()
+                prediction['Datenreihe']='prognostiziert'
                 st.subheader('Historie und Zukunft')
-                chart(pd.concat([historical,prediction],axis=1))
+                show_orders(pd.concat([historical,prediction],ignore_index=True),schedule,series='Datenreihe')
         with analysis:
             st.subheader('Nachfrageprofile aus vorhandenen Auswertungen')
             for filename in ('restaurants','weekend','monthly','weekday_hour','peaks'):
@@ -122,7 +129,7 @@ def render_forecast_experts(selected):
             frame['difference_equivalent_4h']=frame.staff_equivalent_4h-frame.historical_plan_equivalent_4h
             if selected!='Alle': frame=frame[frame.branch_id==selected]
             st.caption('Oktober-Testprognose vs. historische Planreferenz. Beide Besetzungen werden als Personalstunden / 4h verglichen. Planbesetzung ist kein optimaler Personalbedarf. Bruttozeiten ohne Pausen; Fenster mit ungeklärten Zeitumstellungen bleiben im Stundenvergleich leer.')
-            chart(frame.groupby('timestamp')[['staff_equivalent_4h','historical_plan_equivalent_4h']].sum(min_count=1),x_label='Datum',y_label='Besetzung je 4-Stunden-Fenster')
+            chart(frame.groupby('timestamp')[['staff_equivalent_4h','historical_plan_equivalent_4h']].sum(min_count=1),kind='bar',x_label='Vierstundenfenster',y_label='Personalstunden / 4 Stunden')
             show_table(frame[['timestamp','branch_id','predicted_orders','required_staff','staff_equivalent_4h','historical_plan_equivalent_4h','difference_equivalent_4h','historical_time_uncertain']],hide_index=True)
         with st.expander('Modellparameter und Reproduktion'):
             st.caption('Training bis August, Validierung September, Test Oktober 2026. '

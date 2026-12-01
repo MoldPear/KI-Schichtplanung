@@ -59,6 +59,33 @@ Die geprüfte Laufzeit ist Python 3.12, 64 Bit. Die Modelle benötigen
 4. **Schichtplanung** – Wochenplan neu berechnen oder einen geprüften Schnell-Demo-Plan laden.
 5. **Plan anpassen & Ausfälle** – gespeicherte Pläne öffnen, offene Schichten besetzen oder eine Krankmeldung neu planen.
 
+Die Nachfrageprognose liefert **Gesamtbestellungen je Vierstundenfenster**, keine
+punktgenauen Bestellraten. Ein gemeinsames Liniendiagramm verbindet diese Werte
+für die vier Restaurants mit festen Farben und einer Legende unter der Grafik.
+Die Linien stellen keine kontinuierlichen Bestelleingänge dar; es werden keine
+zusätzlichen stündlichen oder viertelstündlichen Bestellwerte erzeugt.
+Nord ist 24/7 geöffnet, Ost 06:00–02:00, Mitte 07:00–23:00 und Süd 07:00–01:00 Uhr.
+Tooltips nennen das genaue Vierstundenfenster und seine geöffneten Stunden;
+Tabelle/CSV nennen zusätzlich die genauen Öffnungs- und Schließanteile.
+Ein positives Fenster 00:00–04:00 bei Ost betrifft ausschließlich 00:00–02:00;
+bei Süd ausschließlich 00:00–01:00. Vollständig geschlossene Fenster sind null.
+
+Der separat dargestellte Personalbedarf ist eine Kapazitätsannahme: aufgerundete
+Bestellungen / (Produktivität × offene Stunden), mindestens die Mindestbesetzung
+bei Öffnung. Ein gemeinsames Stufendiagramm zeigt den Bedarf konstant im offenen
+Fensteranteil und null während der Schließzeit. Stufen wechseln an den bekannten
+Fenster-, Öffnungs- und Schließgrenzen; es werden keine Zwischenwerte interpoliert.
+Beide Diagramme beschriften die Zeitachse mit Tagen. Auch die Planungsweg-Grafik verbindet keine Besetzungswerte
+über geschlossene Abschnitte hinweg.
+
+Die Öffnungszeitenprüfung vom 01.12.2026 ergab ein **Darstellungsproblem, keinen
+Berechnungsfehler** im vorhandenen Vierstundenraster: Modellmerkmale, Nullsetzung,
+Teilfenster und Bedarfsraster berücksichtigen die genannten Öffnungszeiten bereits.
+Es wurden weder Prognose-/Bedarfswerte noch Training, historische synthetische
+Bestellungen, Referenzpläne, Personalstammdaten oder Suchverfahren verändert.
+Die geprüften Referenzpläne behalten damit ihre bisherige Berechnungsgrundlage.
+Gezielte Regression: `tests/test_forecast_opening_hours.py`.
+
 Die normale automatische Planung plant alle vier Restaurants gemeinsam. Der
 Filialfilter ändert die Ansicht, nicht den Optimierungsumfang.
 

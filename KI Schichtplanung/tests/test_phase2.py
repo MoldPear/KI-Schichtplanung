@@ -7,6 +7,7 @@ import numpy as np
 import pandas as pd
 import pytest
 from restaurant_planning.pipeline import ROOT
+from restaurant_planning.paths import planning_database
 from restaurant_planning.forecasting.data import load_data,validate_data,scheduled_hours,fingerprint
 from restaurant_planning.forecasting.model import training_matrix,forecast
 from restaurant_planning.forecasting.training import split_data,metrics
@@ -15,7 +16,7 @@ from restaurant_planning.capacity import CapacityAssumptions,staff_required,deri
 
 @pytest.fixture(scope='module')
 def demand():
-    return load_data((ROOT/'data/processed/planning.sqlite').resolve())
+    return load_data(planning_database().resolve())
 
 
 @pytest.fixture(scope='module')
@@ -146,7 +147,17 @@ def test_saved_model_and_metadata(demand):
     assert meta['training_target_max']=='2026-08-31 20:00:00'
     assert meta['max_horizon_days']==31 and saved['model'].random_state==42
     frame=forecast(saved['model'],saved['history'],saved['schedule'],saved['forecast_origin'],1)
-    exported=pd.read_csv(ROOT/'reports/phase2/future_forecast_default_capacity.csv')
+    assert len(frame)==24
+    assert frame.loc[frame.open_hours==0,'predicted_orders'].eq(0).all()
+
+
+def test_optional_local_forecast_export():
+    path=ROOT/'reports/phase2/future_forecast_default_capacity.csv'
+    if not path.is_file():
+        pytest.skip('Optionaler lokaler Trainingsexport ist nicht Teil der kuratierten Demo-Dateien')
+    saved=joblib.load(ROOT/'models/demand_production.joblib')
+    frame=forecast(saved['model'],saved['history'],saved['schedule'],saved['forecast_origin'],1)
+    exported=pd.read_csv(path)
     np.testing.assert_allclose(frame.predicted_orders,exported.predicted_orders[:24],rtol=1e-12)
 
 

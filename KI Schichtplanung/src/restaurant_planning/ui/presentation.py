@@ -32,7 +32,7 @@ LABELS = {
     'method': 'Verfahren', 'status': 'Status', 'branch_id': 'Restaurant', 'filiale_id': 'Restaurant-ID',
     'stammfiliale_id': 'Stammrestaurant', 'employee_id': 'Personal-ID', 'mitarbeiter_id': 'Personal-ID',
     'employee': 'Personal-ID', 'name': 'Name', 'vorname': 'Vorname', 'nachname': 'Nachname',
-    'timestamp': 'Zeitpunkt', 'date': 'Datum', 'start': 'Beginn', 'end': 'Ende',
+    'timestamp': 'Zeitpunkt', 'window_end': 'Fensterende', 'date': 'Datum', 'start': 'Beginn', 'end': 'Ende',
     'start_local': 'Beginn (Ortszeit)', 'end_local': 'Ende (Ortszeit)', 'start_time': 'Beginn',
     'end_time': 'Ende', 'start_hour': 'Uhrzeit', 'hour': 'Uhrzeit', 'weekday': 'Wochentag',
     'weekday_name': 'Wochentag', 'month': 'Monat', 'is_weekend': 'Wochenende',

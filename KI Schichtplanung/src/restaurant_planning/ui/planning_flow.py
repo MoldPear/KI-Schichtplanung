@@ -102,8 +102,9 @@ def render_flow(problem,result,key):
                  alt.Tooltip('Ende:T',title='Ende',format='%H:%M'),
                  alt.Tooltip('Prognose (Bestellungen / 4 h):Q',format=',.2f')]).properties(height=150)
     quarters['Zeit']=pd.to_datetime(quarters['start'])
-    lines=alt.Chart(quarters).transform_fold(['required','assigned'],as_=['Reihe','Personen']).mark_line(interpolate='step-after').encode(
+    lines=alt.Chart(quarters).transform_fold(['required','assigned'],as_=['Reihe','Personen']).mark_rule().encode(
         x=alt.X('Zeit:T',title='Uhrzeit',axis=alt.Axis(format='%H:%M')),
+        x2='end:T',
         y=alt.Y('Personen:Q',title='Personen',scale=alt.Scale(zero=True)),
         color=alt.Color('Reihe:N',scale=alt.Scale(domain=['required','assigned'],range=['#12304A','#00A6A6']),
                         legend=alt.Legend(labelExpr="datum.label === 'required' ? 'Personalbedarf' : 'Planbesetzung'")),

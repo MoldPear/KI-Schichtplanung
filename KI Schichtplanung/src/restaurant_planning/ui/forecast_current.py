@@ -5,10 +5,12 @@ import streamlit as st
 from .presentation import show_error
 from restaurant_planning.paths import ROOT,planning_database
 from restaurant_planning.optimization.scenarios import forecast_week
-from restaurant_planning.capacity import CapacityAssumptions,derive_staff,load_capacity_assumptions
+from restaurant_planning.capacity import derive_staff,load_capacity_assumptions
 from .forecast import load_bundle
-from .theme import chart,number
+from .theme import number
 from .tables import display_table
+from .forecast_windows import show_orders, show_staffing, show_schedule, window_data
+from restaurant_planning.forecasting.data import load_data
 
 
 def period_forecast(start,end):
@@ -69,9 +71,11 @@ def render(selected):
         st.metric('Prognostizierte Bestellungen',number(frame.predicted_orders.sum(),0))
         st.metric('Abgeleiteter Personalbedarf',number(frame.staff_hours.sum(),2,' Personalstunden'))
         labels=st.session_state.get('_restaurant_labels',{})
-        chart(frame.pivot(index='timestamp',columns='branch_id',values='predicted_orders').rename(columns=labels),x_label='Prognosezeitraum',y_label='Bestellungen je 4 Stunden')
+        _,schedule=load_data(planning_database())
+        show_schedule(schedule)
+        show_orders(frame,schedule,labels)
         st.subheader('Benötigte Mitarbeitende während der Öffnung')
-        chart(frame.pivot(index='timestamp',columns='branch_id',values='required_staff').rename(columns=labels),y_label='Personen je Restaurant')
+        show_staffing(frame,schedule,labels)
         st.write('Random Forest schätzt die Bestellmenge anhand historischer Muster. Aus der prognostizierten Nachfrage wird mit der festgelegten Produktivität der benötigte Personalbedarf abgeleitet.')
         st.caption(f'Kapazität: {number(assumptions.orders_per_employee_hour)} Bestellungen je Personalstunde · Mindestbesetzung: {assumptions.minimum_staff}.')
         st.caption('Bei Öffnung: Personalbedarf = aufgerundete Bestellungen ÷ (Produktivität × Öffnungsstunden), mindestens die Mindestbesetzung. Bei Schließung: kein Bedarf.')
@@ -80,6 +84,7 @@ def render(selected):
             example=opened.iloc[0]
             st.caption(f"Beispiel {labels.get(example.branch_id,example.branch_id)}, {example.timestamp:%d.%m. %H:%M}: {number(example.predicted_orders,1)} Bestellungen ÷ ({number(assumptions.orders_per_employee_hour)} × {number(example.open_hours,2)} Öffnungsstunden) → aufgerundet, mindestens {assumptions.minimum_staff}: {int(example.required_staff)} Personen.")
         with st.expander('Tabelle und CSV-Export'):
-            display_table(frame[['timestamp','branch_id','predicted_orders','open_hours','required_staff','staff_hours']])
-            st.download_button('Prognose & Bedarf als CSV',frame.to_csv(index=False).encode('utf-8-sig'),'prognose_bedarf.csv','text/csv')
+            display=window_data(frame,schedule,labels)
+            display_table(display[['timestamp','window_end','Restaurant','Öffnung','Schließzeit','Fensterstatus','predicted_orders','open_hours','required_staff','staff_hours']])
+            st.download_button('Prognose & Bedarf als CSV',display.to_csv(index=False).encode('utf-8-sig'),'prognose_bedarf.csv','text/csv')
     else: st.caption('Zeitraum wählen und Prognose berechnen.')
